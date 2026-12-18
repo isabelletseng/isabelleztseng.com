@@ -1009,7 +1009,22 @@ class Component extends DCLogic {
     }
     return String(x.b || '').split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p) => ({ isP: true, segs: [{ isT: true, t: p }] }));
   }
+  patrolSync() {
+    if (typeof document === 'undefined' || this._psync) return;
+    this._psync = true;
+    const t0 = performance.now();
+    const tick = () => {
+      const p = document.querySelector('.door .patrol');
+      if (p && !p.classList.contains('fed')) {
+        const ph = (performance.now() - t0) % 14000;
+        [p, p.querySelector('.pflip')].forEach((el) => { if (!el || !el.getAnimations) return; el.getAnimations().forEach((a) => { if (Math.abs((a.currentTime || 0) % 14000 - ph) > 40) a.currentTime = ph; }); });
+      }
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
   ocInit() {
+    this.patrolSync();
     if (typeof document === 'undefined') return;
     document.querySelectorAll('.pcake').forEach((c) => { if (!c._b) { c._b = 1; c.addEventListener('pointerdown', (e) => this.cakeDrag(e)); c.addEventListener('dragstart', (e) => e.preventDefault()); } });
     document.querySelectorAll('canvas.ocv').forEach((cv) => { if (!cv._oc) { cv._oc = 1; this.ocView(cv); } });
@@ -1156,8 +1171,9 @@ class Component extends DCLogic {
         out.push(JSON.parse(new TextDecoder().decode(pt)));
       } catch (e) { }
     }
-    if (!out.length) { this.setState({ sbusy: 0, serr: 'Sorry.', scake: 0, spw: '' }); return; }
-    this._spend = out; this.setState({ sbusy: 0, scake: 1, spw: '', serr: '' });
+    const clr = () => { try { const i = document.querySelector('.door input'); if (i) i.value = ''; } catch (e) { } };
+    if (!out.length) { clr(); this.setState({ sbusy: 0, serr: 'Nice try, buddy.', scake: 0, spw: '' }); return; }
+    this._spend = out; clr(); this.setState({ sbusy: 0, scake: 1, spw: '', serr: '' });
   }
   async sSeal() {
     const s = this.state || {};
