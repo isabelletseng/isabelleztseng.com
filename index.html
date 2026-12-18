@@ -1034,13 +1034,12 @@ class Component extends DCLogic {
       if (st.sroast || st.sride || st.swas || st.sexc || (this._seqUntil && Date.now() < this._seqUntil)) return;
       e.preventDefault();
       c.classList.remove('hurt'); void c.offsetWidth; c.classList.add('hurt'); clearTimeout(this._hurtT); this._hurtT = setTimeout(() => c.classList.remove('hurt'), 520);
-      clearTimeout(this._hitsT); this._hitsT = setTimeout(() => { this._hits = 0; }, 4000);
-      this._hits = (this._hits || 0) + 1;
-      if (this._hits >= 5) {
-        this._hits = 0; (this._roastT || []).forEach(clearTimeout); this._roastT = [];
+      this._wrong = (this._wrong || 0) + 1;
+      if (this._wrong >= 3) {
+        this._wrong = 0; (this._roastT || []).forEach(clearTimeout); this._roastT = [];
         const set = (ms, v) => this._roastT.push(setTimeout(() => this.setState(v), ms));
         set(480, { sroast: 1, serr: 'Did the chicken or the egg come first?' }); set(2900, { sroast: 2 }); set(5000, { sroast: 3 }); set(5900, { sroast: 0, serr: '' });
-        this._seqUntil = Date.now() + 5950;
+        this._seqUntil = Date.now() + 5900;
       }
     });
     let act = 0, last = performance.now();
