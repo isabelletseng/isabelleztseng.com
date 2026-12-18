@@ -132,6 +132,8 @@ section[id]{scroll-margin-top:160px}
 .chipIn{animation:chipIn .6s ease}@keyframes chipIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .secret math{font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math,serif;font-style:normal;color:#FDF6E9}.secret p[data-ml] math{font-size:1.15em}.secret span[data-ml] math{font-size:1.05em}
 html,body{overflow-anchor:none}
+.door .patrol .chick.hurt{animation:mcHit .45s cubic-bezier(.2,.7,.3,1)}.door .patrol .chick.hurt img{filter:brightness(.85) sepia(1) saturate(7) hue-rotate(-45deg)}
+@keyframes mcHit{0%{translate:0 0}25%{translate:-18px -12px}60%{translate:-22px 0}100%{translate:0 0}}
 .door .patrol{pointer-events:none;user-select:none;-webkit-user-select:none;position:absolute;bottom:8px;left:4%;animation:patrol 14s linear infinite}
 .door .pflip{display:block;animation:pflip 14s steps(1,end) infinite}
 @keyframes patrol{0%{left:4%}50%{left:calc(96% - 96px)}100%{left:4%}}
@@ -1178,7 +1180,11 @@ class Component extends DCLogic {
       } catch (e) { }
     }
     const clr = () => { try { const i = document.querySelector('.door input'); if (i) i.value = ''; } catch (e) { } };
-    if (!out.length) { clr(); this.setState({ sbusy: 0, serr: 'Nice try, buddy.', scake: 0, spw: '' }); return; }
+    if (!out.length) {
+      clr(); this.setState({ sbusy: 0, serr: 'Nice try, buddy.', scake: 0, spw: '' });
+      setTimeout(() => { const c = document.querySelector('.door .patrol .chick'); if (!c) return; c.classList.remove('hurt'); void c.offsetWidth; c.classList.add('hurt'); clearTimeout(this._hurtT); this._hurtT = setTimeout(() => c.classList.remove('hurt'), 520); }, 0);
+      return;
+    }
     this._spend = out; clr(); this.setState({ sbusy: 0, scake: 1, spw: '', serr: '' });
   }
   async sSeal() {
