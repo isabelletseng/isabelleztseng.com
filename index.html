@@ -1,0 +1,1398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<title>Isabelle Tseng — Research &amp; Music</title>
+<meta name="description" content="Isabelle Tseng studies mathematics and economics at Princeton and is a composer and violinist.">
+<link rel="icon" type="image/png" href="assets/e9ee733ef6c7a14cb38f828d143b2197.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bellefair&amp;family=Archivo:wght@400;500;600&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Roboto:wght@300;400;500;700&amp;family=Roboto+Mono:wght@400&amp;family=Noto+Serif+SC:wght@400&amp;display=swap">
+<style>
+body{margin:0;background:#EAF2E5}
+a{color:#465A33;text-decoration:none}a:hover{color:#2E3B22}
+h1,h2{font-family:Lora,Georgia,serif;font-weight:700}
+.disp{font-family:Bellefair,"Cormorant Garamond",Georgia,serif;font-weight:400;text-transform:uppercase}
+.lbl{font-family:Archivo,Roboto,sans-serif;font-weight:500;text-transform:uppercase}h3{font-family:Lora,Georgia,serif;font-weight:600}
+pre,.mono{font-family:"Roboto Mono",ui-monospace,monospace}
+.vt{writing-mode:vertical-rl;text-orientation:upright}
+button{font:inherit;cursor:pointer}
+input[type=range]{accent-color:#465A33;width:100%;height:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 26px;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;border:1px solid #2E3B22;color:#2E3B22;background:transparent}
+.btn:hover{background:#2E3B22;color:#FDF6E9}
+.work:hover{background:#FBFDF8}
+@keyframes stamp{from{transform:scale(1.8) rotate(-12deg);opacity:0}}
+@keyframes lift{0%,65%{opacity:1}100%{opacity:0}}
+.splash{animation:lift 2.2s ease both}.stamp{animation:stamp .7s .2s cubic-bezier(.2,.9,.3,1.3) both}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.reel{overflow-x:auto!important;scrollbar-width:none;-webkit-overflow-scrolling:touch;cursor:grab;overscroll-behavior-x:contain}.reel::-webkit-scrollbar{display:none}.reel.dragging{cursor:grabbing;user-select:none}.reel.dragging a{pointer-events:none}
+@media (prefers-reduced-motion: reduce){.splash,.stamp,.track{animation:none}.reel{overflow-x:auto}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-7px) rotate(2deg)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-10deg)}75%{transform:rotate(10deg)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes note{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes rv{from{opacity:0;transform:translateY(28px)}}
+.in1{animation:rise .8s 1.3s cubic-bezier(.2,.7,.2,1) both}.in2{animation:rise .8s 1.5s cubic-bezier(.2,.7,.2,1) both}.in3{animation:rise .8s 1.7s cubic-bezier(.2,.7,.2,1) both}
+section[id]{scroll-margin-top:84px}
+.chick{position:relative;display:inline-block;flex:none}.chick img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.chick .fl{transform-origin:49% 90%}.chick .fr{transform-origin:69% 90%}
+.chickbar .chick .fl{transform-origin:32% 90%}.chickbar .chick .fr{transform-origin:58% 90%}.chick .bd{transform-origin:50% 88%}
+@keyframes stepL{0%,50%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(-2%,-4%) rotate(-9deg)}}
+@keyframes stepR{0%,50%,100%{transform:translate(0,0) rotate(0)}75%{transform:translate(2%,-4%) rotate(9deg)}}
+@keyframes waddle{0%,50%,100%{transform:rotate(0) translateY(0)}25%{transform:rotate(-4deg) translateY(-2.5%)}75%{transform:rotate(4deg) translateY(-2.5%)}}
+.logo:hover .chick .fl,.chick:hover .fl,.chick.walk .fl{animation:stepL .5s ease-in-out infinite}
+.logo:hover .chick .fr,.chick:hover .fr,.chick.walk .fr{animation:stepR .5s ease-in-out infinite}
+.logo:hover .chick .bd,.chick:hover .bd,.chick.walk .bd{animation:waddle .5s ease-in-out infinite}
+.chickbar{position:fixed;left:0;top:62px;z-index:25;width:18px;height:26px;cursor:grab;touch-action:none;transform:translateX(0)}
+.chickbar:active{cursor:grabbing}
+.chickbar>.chick{opacity:0;transition:opacity .7s ease,transform .2s}.chickbar.on>.chick{opacity:1}.chickbar.on.pop>.chick{animation:cbHop .6s cubic-bezier(.3,.7,.4,1) both}.chickbar.on.turn>.chick{animation:cbTurn .5s cubic-bezier(.3,.7,.4,1)}
+@keyframes cbHop{0%{opacity:0;translate:0 4px;scale:1.1 .75}30%{opacity:1;translate:0 -11px;scale:.92 1.1}55%{translate:0 0;scale:1.12 .86}75%{translate:0 -3px;scale:.97 1.03}100%{translate:0 0;scale:1 1}}
+@media (prefers-reduced-motion: reduce){.chickbar.on>.chick{animation:none}}
+.js-prog .prog{animation:none!important;transform:scaleX(var(--p,0))!important}
+.js-prog .chickbar{animation:none!important}
+@keyframes cbTurn{0%{translate:0 0;scale:1 1}12%{translate:0 0;scale:1.12 .85}45%{translate:0 -15px;scale:.94 1.08}75%{translate:0 0;scale:1.1 .88}88%{translate:0 -2px;scale:1 1}100%{translate:0 0;scale:1 1}}
+@media (prefers-reduced-motion: reduce){.chickbar.turn>.chick{animation:none!important}}
+@keyframes stepLs{0%,50%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(-16%,-18%) rotate(-24deg)}}
+@keyframes stepRs{0%,50%,100%{transform:translate(0,0) rotate(0)}75%{transform:translate(16%,-18%) rotate(24deg)}}
+@keyframes hopS{0%,50%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-6%) rotate(-3deg)}75%{transform:translateY(-6%) rotate(3deg)}}
+.chickbar .chick.walk .fl{animation:stepLs .3s ease-in-out infinite!important}
+.chickbar .chick.walk .fr{animation:stepRs .3s ease-in-out infinite!important}
+.chickbar .chick.walk .bd{animation:hopS .3s ease-in-out infinite!important}
+.chickbar .chick{display:block;transition:transform .2s,opacity .35s ease;transform-origin:38.7% 100%}.chickbar .chick.back{transform:scaleX(-1)}
+.pchick g{transform-box:fill-box}
+.pc-l1,.pc-l2{transform-origin:50% 0}
+.pchick.walk .pc-l1{animation:pleg .34s ease-in-out infinite}.pchick.walk .pc-l2{animation:pleg .34s ease-in-out infinite reverse}
+.pchick.walk .pc-body{animation:phop .34s ease-in-out infinite}
+@keyframes pleg{0%,100%{transform:rotate(-24deg)}50%{transform:rotate(24deg)}}
+@keyframes phop{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.4px)}}
+@supports (animation-timeline: scroll()){.chickbar{animation:cbar linear both;animation-timeline:scroll(root)}}
+@keyframes cbar{from{transform:translateX(-7px)}to{transform:translateX(calc(100vw - 7px))}}
+.walkov{position:fixed;inset:0;z-index:30;background:rgba(234,242,229,.9);display:flex;align-items:center;justify-content:center;pointer-events:none;animation:wov 1.15s ease both}
+@keyframes wov{0%{opacity:0}14%,72%{opacity:1}100%{opacity:0}}
+.walkgo{display:block;animation:wgo 1.15s linear both}@keyframes wgo{from{transform:translateX(-70px)}to{transform:translateX(70px)}}
+@media (prefers-reduced-motion: reduce){.walkov{display:none}}
+.bob{display:block;animation:bob 4.5s ease-in-out infinite}.shelf img{transition:transform .3s}.pebble:hover{transform:translateY(-6px) rotate(-6deg)}.shelf img:hover{animation:wiggle .5s ease-in-out}.bob:hover{animation:wiggle .5s ease-in-out}
+.caret{display:inline-block;width:.55em;height:1.05em;margin-left:4px;vertical-align:-2px;background:#465A33;animation:blink 1.1s steps(1) infinite}
+.note{display:inline-block;animation:note 1.6s ease-in-out infinite}
+.pane{animation:rise .55s cubic-bezier(.2,.7,.2,1) both}
+.track>a{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}.track>a:hover{transform:translateY(-8px);box-shadow:0 14px 28px rgba(46,59,34,.16)}
+.track img{transition:transform .6s}.track>a:hover img{transform:scale(1.04)}
+.lp{transition:transform .3s,box-shadow .3s}.lp:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(46,59,34,.18)}
+.btn{transition:background .25s,color .25s,letter-spacing .25s}.btn:hover{letter-spacing:.24em}
+[role=tab]{transition:color .3s,border-color .3s}
+p a{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s}p a:hover{background-size:100% 1px}
+.work{transition:background .3s,padding-left .3s}.work:hover{padding-left:8px}
+.prog{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#465A33;transform-origin:0 50%;transform:scaleX(0)}
+@supports (animation-timeline: view()){
+.prog{animation:grow linear both;animation-timeline:scroll(root)}
+section h2,article,figure,.work,.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+}
+@media (prefers-reduced-motion: reduce){.chick img,.splash,.stamp,.track,.in1,.in2,.in3,.bob,.shelf img,.caret,.note,.pane,.prog,section h2,article,figure,.work,.rv{animation:none!important}.reel{overflow-x:auto}.track>a:hover,.track>a:hover img{transform:none}}
+@media (max-width: 640px){
+[role=tab] .disp{font-size:19px!important;letter-spacing:.12em!important}
+[role=tab]{padding:16px 4px!important}
+nav[aria-label=Main]{gap:0 12px!important;font-size:10px!important;letter-spacing:.08em!important;flex-wrap:nowrap!important;white-space:nowrap}
+nav[aria-label=Main] a{padding:8px 0!important}
+header .disp{font-size:17px!important;letter-spacing:.18em!important}
+header .chick{width:44px!important;height:44px!important}
+section > div{padding-left:20px!important;padding-right:20px!important}
+h2{font-size:clamp(26px,7.5vw,34px)!important}
+article > div[style*="92px"],article > div[style*="234px"]{padding-left:12px!important}
+#root input[type=search]{width:100%!important;box-sizing:border-box}
+pre{white-space:pre-wrap!important;overflow-wrap:anywhere}
+}
+[style*="grid-template-columns"] > *{min-width:0}
+a.nl{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#71AF7D;text-underline-offset:3px;transition:color .15s,text-decoration-color .15s}a.nl:hover{color:#465A33;text-decoration-color:#465A33}
+.hs{transition:opacity 1.4s ease-in-out}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<div class="chickbar" aria-hidden="true" title="Drag to scroll"><span class="chick" style="width: 18px; height: 26px"><img class="bd" src="assets/73fc521e08eb4e6fa0f2aae8b8d728e6.png" alt=""><img class="fl" src="assets/9e3876bb0fe4670df3ba65f528227efb.png" alt=""><img class="fr" src="assets/620e2da56efb63d365457349be886a08.png" alt=""></span></div>
+<template id="tpl">
+<div style="min-height: 100vh; background: #EAF2E5; color: #2E3B22; font-family: Roboto, system-ui, sans-serif; font-size: 16px; line-height: 1.7; position: relative">
+<div class="splash" aria-hidden="true" style="position: fixed; inset: 0; z-index: 20; background: #EAF2E5; display: flex; align-items: center; justify-content: center; opacity: 0; pointer-events: none"><span class="stamp" style="display: inline-flex"><span class="chick walk" aria-hidden="true" style="width: 170px; height: 170px"><img class="bd" src="assets/e9ee733ef6c7a14cb38f828d143b2197.png" alt=""><img class="fl" src="assets/712f7ec4cc27381e829c561b3013ca57.png" alt=""><img class="fr" src="assets/aae9218c8943a1b37cf478e5d205de9c.png" alt=""></span></span></div>
+
+<sc-if value="{{isWalking}}" hint-placeholder-val="{{ false }}"><div class="walkov" aria-hidden="true"><span class="walkgo"><span class="chick walk" style="width: 130px; height: 130px"><img class="bd" src="assets/e9ee733ef6c7a14cb38f828d143b2197.png" alt=""><img class="fl" src="assets/712f7ec4cc27381e829c561b3013ca57.png" alt=""><img class="fr" src="assets/aae9218c8943a1b37cf478e5d205de9c.png" alt=""></span></span></div></sc-if>
+<header style="position: sticky; top: 0; z-index: 10; background: #EAF2E5; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid #CFDEC6">
+<span class="prog" aria-hidden="true"></span>
+<div style="max-width: 1240px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center">
+<a href="#top" onClick="{{goHome}}" class="logo" style="display: flex; align-items: center; gap: 14px; color: #2E3B22"><span class="chick {{walkCls}}" aria-hidden="true" style="width: 56px; height: 56px"><img class="bd" src="assets/e9ee733ef6c7a14cb38f828d143b2197.png" alt=""><img class="fl" src="assets/712f7ec4cc27381e829c561b3013ca57.png" alt=""><img class="fr" src="assets/aae9218c8943a1b37cf478e5d205de9c.png" alt=""></span><span style="display: flex; flex-direction: column; line-height: 1.2"><span class="disp" style="font-size: 24px; letter-spacing: .24em">Isabelle Tseng</span><span class="lbl" style="font-size: 10px; letter-spacing: .36em; color: #75685A">Research · Music</span></span></a>
+<nav aria-label="Main" class="lbl" style="display: flex; flex-wrap: wrap; gap: 2px 28px; font-size: 12px; letter-spacing: .2em">
+<a href="#work" onClick="{{goEcon}}" style="padding: 12px 0; color: {{navE}}">Research</a>
+<a href="#work" onClick="{{goMusic}}" style="padding: 12px 0; color: {{navM}}">Music</a>
+<a href="#upto" onClick="{{goWorks}}" style="padding: 12px 0; color: {{navW}}">Works</a>
+<a href="#explore" onClick="{{goHome}}" style="padding: 12px 0; color: #2E3B22">Explore</a>
+<a href="#contact" style="padding: 12px 0; color: #2E3B22">Contact</a>
+</nav>
+</div>
+</header>
+<sc-if value="{{isHome}}" hint-placeholder-val="{{ true }}">
+<!-- HERO -->
+<section id="top" style="position: relative; background: #DDEAD6; overflow: hidden">
+<svg aria-hidden="true" width="100%" height="100%" style="position: absolute; inset: 0; pointer-events: none"><defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="#C9D9C0"></circle></pattern></defs><rect x="52%" y="18%" width="40%" height="56%" fill="url(#dots)" opacity="0.7"></rect></svg>
+<div style="position: relative; display: flex; flex-wrap: wrap; align-items: stretch; min-height: 640px">
+<div style="flex: 0.9 1 420px; min-width: 0; position: relative; min-height: 520px">
+<div class="hs hs1" aria-hidden="{{hsHid1}}" style="position: absolute; inset: 0; opacity: {{hsOp1}}"><img src="assets/138111009aa0e2205d11950ed58fe0d0.jpg" alt="Isabelle Tseng, photographed by Emily Zhou" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; -webkit-mask-image: linear-gradient(to right, #000 62%, transparent 100%); mask-image: linear-gradient(to right, #000 62%, transparent 100%)"><p style="position: absolute; left: 16px; bottom: 12px; margin: 0; padding: 3px 8px; font-size: 11px; letter-spacing: .06em; color: #FDF6E9; background: rgba(46,59,34,.55)">Photo: Emily Zhou</p></div>
+<div class="hs hs2" aria-hidden="{{hsHid2}}" style="position: absolute; inset: 0; opacity: {{hsOp2}}"><img src="assets/798c9b35d034c798695e5e4e1efd0db5.jpg" alt="Isabelle Tseng in a stone chapel, photographed by Emily Zhou" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 32%; -webkit-mask-image: linear-gradient(to right, #000 62%, transparent 100%); mask-image: linear-gradient(to right, #000 62%, transparent 100%)"><p style="position: absolute; left: 16px; bottom: 12px; margin: 0; padding: 3px 8px; font-size: 11px; letter-spacing: .06em; color: #FDF6E9; background: rgba(46,59,34,.55)">Photo: Emily Zhou</p></div>
+<div class="hs hs3" aria-hidden="{{hsHid3}}" style="position: absolute; inset: 0; opacity: {{hsOp3}}"><img src="assets/6f70aa8ab4fa0acb38a257914ee32ed5.jpg" alt="Isabelle Tseng in a park in autumn, photographed by Eddie Kong" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; -webkit-mask-image: linear-gradient(to right, #000 62%, transparent 100%); mask-image: linear-gradient(to right, #000 62%, transparent 100%)"><p style="position: absolute; left: 16px; bottom: 12px; margin: 0; padding: 3px 8px; font-size: 11px; letter-spacing: .06em; color: #FDF6E9; background: rgba(46,59,34,.55)">Photo: Eddie Kong</p></div>
+</div>
+<div style="flex: 1 1 400px; min-width: 0; position: relative; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right; padding: 96px 6vw 140px 32px; box-sizing: border-box">
+<h1 class="disp in1" style="margin: 0; font-size: clamp(34px, 4.2vw, 60px); line-height: 1.15; letter-spacing: .2em; color: #2E3B22; font-weight: 400">Isabelle <br>Tseng</h1>
+<p class="lbl in2" style="margin: 22px 0 0; font-size: 12px; letter-spacing: .26em; line-height: 2; color: #75685A"><span style="color: #465A33">/</span> Mathematics &amp; economics @ Princeton<br>Composer · Violinist<span class="caret" aria-hidden="true"></span></p>
+</div>
+</div>
+<div style="position: relative; background: rgba(234,242,229,0.94); border-top: 1px solid #CFDEC6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px">
+<span class="lbl" style="font-size: 12px; letter-spacing: .24em; color: #465A33"><span class="note">♪</span> Next up</span>
+<span aria-hidden="true" style="width: 1px; height: 34px; background: #C9D9C0"></span>
+<span style="flex: 1 1 300px; min-width: 0"><span style="font-family: Lora, Georgia, serif; font-size: 19px"><em>analog.</em> — world premiere</span><span class="lbl" style="display: block; font-size: 11px; letter-spacing: .16em; color: #75685A">15 Jan 2027 · 7:00 pm · Americas Society, New York</span></span>
+<a href="https://www.as-coa.org/events/composers-now-second-stage-commissions" class="lbl" style="font-size: 12px; letter-spacing: .2em; padding: 12px 6px; color: #2E3B22">Learn more</a>
+<a href="#events" onClick="{{goMusic}}" class="btn" style="padding: 11px 20px">All events</a>
+</div>
+</div>
+</section>
+
+<!-- BIOGRAPHY -->
+<section id="bio" style="background: #EAF2E5">
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 32px 80px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: flex-start">
+<div style="flex: 999 1 620px; min-width: 0">
+<h2 class="disp" style="margin: 0 0 36px; font-size: 40px; letter-spacing: .2em; font-weight: 400">Biography</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 48px">
+<div style="border-top: 2px solid #465A33; padding-top: 14px"><p style="margin: 0 0 6px; font-size: 11px; font-weight: 500; letter-spacing: .28em; text-transform: uppercase; color: #465A33">Research</p><p style="margin: 0; font-family: Lora, Georgia, serif; font-size: 19px; line-height: 1.7; color: #3D3A2E">Isabelle Tseng studies mathematics at Princeton University and conducts research in economics. She is interested in how expectations of technological change shape investment, how forward-looking decisions interact through competition and financial markets, and the econometric methods needed to study them rigorously. Her research has taken her to the Federal Reserve Banks of New York and Dallas.</p></div>
+<div style="border-top: 2px solid #7A6146; padding-top: 14px"><p style="margin: 0 0 6px; font-size: 11px; font-weight: 500; letter-spacing: .28em; text-transform: uppercase; color: #7A6146">Music</p><p style="margin: 0; font-family: Lora, Georgia, serif; font-size: 19px; line-height: 1.7; color: #3D3A2E">Isabelle Tseng is an award-winning composer from Florida whose music presents stories through emotional perspective and bridges cultures through shared human experience, for which she has been recognized by organizations such as ASCAP and Luna Composition Lab, with her works having been performed by award-winning ensembles, such as Imani Winds, International Contemporary Ensemble, or Ensemble for These Times (E4TT), and in festivals hosted by the American Composers Orchestra, Boston University Tanglewood Institute, and Mannes School of Music, and others. Isabelle is also an accomplished violinist. She has performed in festivals including the BUTI Young Artists Orchestra, All-National Symphony Orchestra, the Honor Orchestra of America, and was awarded First Prize at the 2022 New York International Young Musician Competition.</p></div>
+</div>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#work" onClick="{{goEcon}}" class="btn">Research</a>
+<a href="#work" onClick="{{goMusic}}" class="btn">Music</a>
+</div>
+</div>
+<figure class="rv" style="flex: 0 1 190px; margin: 0; align-self: center"><img src="assets/11ab973e16dff008ad7f36ba890bebe4.png" alt="Calligraphy scroll beginning with 曾, the character of the Tseng family name" style="width: 100%; height: auto; display: block"></figure>
+</div>
+</section>
+
+<!-- EXPLORE -->
+<section id="explore" aria-labelledby="exh" style="border-top: 1px solid #CFDEC6; border-bottom: 1px solid #CFDEC6; background: #E1ECDA">
+<div style="max-width: 1240px; margin: 0 auto; padding: 44px 32px 18px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px">
+<h2 id="exh" class="disp" style="margin: 0; font-size: 34px; letter-spacing: .2em; font-weight: 400">Explore</h2>
+<p style="margin: 0; font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: #75685A">Papers · figures · posters · recordings</p>
+</div>
+<div class="reel" style="overflow: hidden; padding: 14px 0 48px">
+<div class="track" style="display: flex; gap: 22px; width: max-content; padding-left: 32px">
+<sc-for list="{{tiles}}" as="t" hint-placeholder-count="12">
+<a href="{{t.href}}" target="{{t.tgt}}" rel="noopener" onClick="{{t.go}}" style="flex: none; width: {{t.w}}; display: flex; flex-direction: column; background: #FBFDF8; border: 1px solid #C2D3B8; color: #2E3B22">
+<div style="position: relative; height: 250px; overflow: hidden; background: {{t.bg}}; display: flex; align-items: {{t.al}}; justify-content: center"><img src="{{t.src}}" alt="{{t.alt}}" style="width: 100%; height: 100%; object-fit: {{t.fit}}; object-position: top"><sc-if value="{{t.play}}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="position: absolute; left: 14px; bottom: 14px; width: 42px; height: 42px; border-radius: 50%; background: rgba(70,90,51,.92); color: #FDF6E9; display: flex; align-items: center; justify-content: center; font-size: 14px">▶</span></sc-if></div>
+<div style="padding: 12px 16px 14px; border-top: 1px solid #DBE7D3"><p style="margin: 0; font-size: 10px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: {{t.c}}">{{t.tag}}</p><p style="margin: 4px 0 0; font-family: Lora, Georgia, serif; font-size: 16px; line-height: 1.3">{{t.title}}</p></div>
+</a>
+</sc-for>
+<div aria-hidden="true" style="display: flex; gap: 22px">
+<sc-for list="{{tiles}}" as="t" hint-placeholder-count="12">
+<div style="flex: none; width: {{t.w}}; display: flex; flex-direction: column; background: #FBFDF8; border: 1px solid #C2D3B8">
+<div style="height: 250px; overflow: hidden; background: {{t.bg}}"><img src="{{t.src}}" alt="" style="width: 100%; height: 100%; object-fit: {{t.fit}}; object-position: top"></div>
+<div style="padding: 12px 16px 14px; border-top: 1px solid #DBE7D3"><p style="margin: 0; font-size: 10px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: {{t.c}}">{{t.tag}}</p><p style="margin: 4px 0 0; font-family: Lora, Georgia, serif; font-size: 16px; line-height: 1.3">{{t.title}}</p></div>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+<!-- WORK -->
+</sc-if>
+<sc-if value="{{isSide}}" hint-placeholder-val="{{ false }}">
+<div id="work" style="position: relative; top: -70px"></div>
+<section aria-label="Research or music" style="max-width: 1240px; margin: 0 auto; padding: 56px 32px 0">
+<div role="tablist" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-bottom: 1px solid #2E3B22">
+<button role="tab" aria-selected="{{selE}}" onClick="{{goEcon}}" style="padding: 22px 8px; border: 0; border-bottom: 3px solid {{barE}}; margin-bottom: -2px; background: transparent; color: {{tabE}}; text-align: left; display: flex; align-items: baseline; gap: 14px"><span class="disp" style="font-size: 30px; letter-spacing: .18em">Research</span></button>
+<button role="tab" aria-selected="{{selM}}" onClick="{{goMusic}}" style="padding: 22px 8px; border: 0; border-bottom: 3px solid {{barM}}; margin-bottom: -2px; background: transparent; color: {{tabM}}; text-align: left; display: flex; align-items: baseline; gap: 14px"><span class="disp" style="font-size: 30px; letter-spacing: .18em">Music</span></button>
+</div>
+</section>
+<sc-if value="{{isEcon}}" hint-placeholder-val="{{ true }}">
+<!-- ECON INTRO -->
+<section class="pane">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px 8px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1.3 1 460px; min-width: 0">
+<p style="margin: 0; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: #465A33">/ Research</p>
+<h2 style="margin: 12px 0 0; font-size: 40px; line-height: 1.15">Expectations, investment and the economics of AI</h2>
+<p style="margin: 20px 0 0; color: #3D3A2E">My research follows two connected directions. The first is how firms form views of future profitability and allocate capital amid innovation, shifting demand and competition, from AI infrastructure to U.S. lithium and batteries. The second is the econometric and computational methods needed to study these questions rigorously, from estimating heterogeneous firm responses to neural-network solutions of nonlinear models.</p>
+<p style="margin: 12px 0 0; color: #544C3E; font-size: 14px">Interests: macroeconomics and finance; heterogeneous firms; expectations and asset prices; computational methods for structural models; the economics of AI.</p>
+<p style="margin: 18px 0 0; color: #3D3A2E">If you would like to talk about my research, including work in progress not listed here, I am happy to chat. Reach out to me at <a href="mailto:isabelletseng@princeton.edu">isabelletseng@princeton.edu</a>.</p>
+</div>
+<dl style="flex: 1 1 380px; min-width: 0; margin: 0; border-top: 1px solid #2E3B22; font-size: 14px">
+<div style="padding: 14px 0; border-bottom: 1px solid #CFDEC6"><dt style="font-weight: 500">Federal Reserve Bank of New York</dt><dd style="margin: 2px 0 0; color: #544C3E">Research Intern, Labor and Product Markets · 2026</dd></div>
+<div style="padding: 14px 0; border-bottom: 1px solid #CFDEC6"><dt style="font-weight: 500">Federal Reserve Bank of Dallas</dt><dd style="margin: 2px 0 0; color: #544C3E">Research Intern, Energy, with Dr. Michael Plante · 2025</dd></div>
+<div style="padding: 14px 0; border-bottom: 1px solid #CFDEC6"><dt style="font-weight: 500">Princeton University</dt><dd style="margin: 2px 0 0; color: #544C3E">Research Assistant to Professor Aleksei Oskolkov · 2026–</dd></div>
+<div style="padding: 14px 0; border-bottom: 1px solid #CFDEC6"><dt style="font-weight: 500">The Economist</dt><dd style="margin: 2px 0 0; color: #544C3E">Research Assistant to Sondre Solstad · 2025–</dd></div>
+</dl>
+</div>
+</section>
+<!-- RESEARCH -->
+<section id="research">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 32px">
+<div>
+<div style="display: flex; align-items: baseline; gap: 16px">
+<h2 style="margin: 0; font-size: 34px;">Research</h2>
+</div>
+<p style="margin: 8px 0 0; color: #75685A; font-size: 14px">Papers, research notes and published work</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<label for="q" style="font-size: 13px; color: #75685A">Search</label>
+<input id="q" type="search" placeholder="search works…" value="{{q}}" onChange="{{setQ}}" style="font: inherit; font-size: 13px; padding: 10px 12px; border: 1px solid #C9D9C0; background: #FBFDF8; color: #2E3B22; width: 200px">
+<sc-for list="{{chips}}" as="c" hint-placeholder-count="3">
+<button class="chip" onClick="{{c.pick}}" style="font-size: 13px; padding: 10px 14px; border: 1px solid #465A33; background: {{c.bg}}; color: {{c.fg}}">{{c.label}}</button>
+</sc-for>
+</div>
+</div>
+<p style="margin: 0 0 12px; font-size: 12px; color: #75685A">{{countLine}}</p>
+
+<div style="border-top: 1px solid #2E3B22">
+<sc-for list="{{works}}" as="w" hint-placeholder-count="4">
+<article class="work" style="display: flex; flex-wrap: wrap; gap: 28px; padding: 28px 12px; border-bottom: 1px solid #CFDEC6">
+<div aria-hidden="true" style="flex: 0 0 240px; height: 160px; background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box">
+<sc-if value="{{w.isAI}}" hint-placeholder-val="{{ false }}"><img src="assets/f8505b18c33b1f51dad7c681dbe23206.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: top"></sc-if>
+
+<sc-if value="{{w.isBattery}}" hint-placeholder-val="{{ false }}"><img src="assets/8540f1c2dd44e943fec6fa2f68284513.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: top"></sc-if>
+<sc-if value="{{w.isLi}}" hint-placeholder-val="{{ false }}"><img src="assets/5f6cca44c8279539524c86e9d0b8bdb5.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: top"></sc-if>
+<sc-if value="{{w.isRL}}" hint-placeholder-val="{{ false }}"><img src="assets/82bf0de9465371f935aa5f0313b089e9.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: top"></sc-if><sc-if value="{{w.isSpline}}" hint-placeholder-val="{{ false }}"><svg width="180" height="110" viewBox="0 0 180 110"><path d="M10 100 H170 M10 100 V10" stroke="#BFD0B5" fill="none"></path><path d="M14 80 C40 20 60 20 80 55 S130 95 166 30" stroke="#465A33" stroke-width="2.5" fill="none"></path><g fill="#2E3B22"><circle cx="14" cy="80" r="3"></circle><circle cx="47" cy="34" r="3"></circle><circle cx="80" cy="55" r="3"></circle><circle cx="120" cy="82" r="3"></circle><circle cx="166" cy="30" r="3"></circle></g></svg></sc-if></div>
+<div style="flex: 1 1 420px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em">
+<span style="color: #465A33">[{{w.tag}}]</span>
+<span style="color: #75685A">{{w.year}}</span>
+</div>
+<h3 style="margin: 8px 0 0; font-size: 20px; line-height: 1.35;">{{w.title}}</h3>
+<p style="margin: 6px 0 0; font-size: 13px; color: #7A6146">{{w.meta}}</p>
+<p style="margin: 10px 0 0; font-size: 14px; color: #544C3E; max-width: 720px">{{w.blurb}}</p>
+<sc-if value="{{w.hasLink}}" hint-placeholder-val="{{ true }}"><a href="{{w.link}}" style="display: inline-block; margin-top: 12px; font-size: 13px; padding: 6px 0">{{w.cta}} →</a></sc-if>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+</sc-if>
+<sc-if value="{{isMusic}}" hint-placeholder-val="{{ false }}">
+<!-- MUSIC INTRO -->
+<section class="pane">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0">
+<p style="margin: 0; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: #7A6146">/ Composer &amp; Violinist</p>
+<h2 style="margin: 12px 0 0; font-size: 40px; line-height: 1.15">Music that bridges cultures through shared human experience</h2>
+<p style="margin: 20px 0 0; color: #3D3A2E">Isabelle Tseng is an award-winning composer from Gainesville, Florida, whose work focuses on spoken, cultural and musical language. Her music has been recognized by ASCAP, Luna Composition Lab and <a href="https://www.composersnow.org/news/announcing-second-stage-2026-commissioned-composers">Composers Now</a>, and performed by the Kronos Quartet, Imani Winds, the International Contemporary Ensemble, Sō Percussion, Ensemble for These Times and Clara Warnaar, and at festivals hosted by the American Composers Orchestra, Boston University Tanglewood Institute and Mannes School of Music.</p>
+<p style="margin: 14px 0 0; color: #3D3A2E">She is Composer-in-Residence and Assistant Music Director of the Princeton Opera Company and Composer-in-Residence of the Opus Chamber Ensemble, and was Composer-in-Residence of Princeton Chinese Theater, for which she wrote <em>棋王 Chess King</em>. She writes for the concert hall, theater and film, and has studied composition with Thomas Weaver, Dr. Steven Mackey, Dr. Whitney George and Dr. Edwin Hillier, with mentorship from Dr. Veronika Krausas and Dr. Seunghee Lee and masterclasses with Dr. Reena Esmail, Missy Mazzoli, Ellen Reid, the Kronos Quartet and Imani Winds.</p>
+<p style="margin: 14px 0 0; color: #3D3A2E">As a violinist she has performed with the BUTI Young Artists Orchestra, the All-National Symphony Orchestra and the Honor Orchestra of America, played in masterclasses for Midori, served as concertmaster of the Florida Symphony Youth Orchestra, and plays in the Princeton University Orchestra.</p>
+<p style="margin: 18px 0 0; color: #3D3A2E">For commissions, performances or anything about my music, reach out to me at <a href="mailto:isabelletsengmusic@gmail.com" style="color: #6A5440">isabelletsengmusic@gmail.com</a>.</p>
+</div>
+<figure style="flex: 1.2 1 480px; min-width: 0; margin: 0">
+<img src="assets/d33ae433e5f948cc7a769ae3a6aacfac.jpg" alt="Isabelle Tseng" style="width: 100%; height: auto; display: block; border: 1px solid #C2D3B8">
+</figure>
+</div>
+</section>
+<!-- UPCOMING -->
+<section id="upcoming" style="background: #465A33; color: #FDF6E9">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 0 1 260px">
+<h2 style="margin: 4px 0 0; font-size: 30px;">Recent performances</h2>
+<p style="margin: 10px 0 0; color: #B9AC96; font-size: 13px">2026 · as violinist</p>
+</div>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-wrap: wrap; gap: 28px">
+<div style="flex: 999 1 420px; min-width: 0; border-top: 1px solid #465A33">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 20px 0; border-bottom: 1px solid #465A33"><span style="flex: 0 0 120px; font-size: 22px; font-weight: 700; color: #EDCE76">11.20–21</span><span style="flex: 1 1 260px"><span style="display: block; font-size: 16px">Princeton University Orchestra</span><span style="font-size: 12px; color: #B9AC96">7:30pm ET · Richardson Auditorium, Alexander Hall</span></span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 20px 0; border-bottom: 1px solid #465A33"><span style="flex: 0 0 120px; font-size: 22px; font-weight: 700; color: #EDCE76">10.09–10</span><span style="flex: 1 1 260px"><span style="display: block; font-size: 16px">Princeton University Orchestra</span><span style="font-size: 12px; color: #B9AC96">7:30pm ET · Richardson Auditorium, Alexander Hall</span></span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 20px 0; border-bottom: 1px solid #465A33"><span style="flex: 0 0 120px; font-size: 22px; font-weight: 700; color: #EDCE76">04.07</span><span style="flex: 1 1 260px"><span style="display: block; font-size: 16px">Daniel Liu&#39;s Senior Recital</span><span style="font-size: 12px; color: #B9AC96">7:30pm ET · Taplin Auditorium · Brahms, Horn Trio in E-flat major</span></span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 20px 0; border-bottom: 1px solid #465A33"><span style="flex: 0 0 120px; font-size: 22px; font-weight: 700; color: #EDCE76">04.17–18</span><span style="flex: 1 1 260px"><span style="display: block; font-size: 16px">Princeton University Orchestra</span><span style="font-size: 12px; color: #B9AC96">7:30pm ET · Richardson Auditorium, Alexander Hall</span></span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 20px 0; border-bottom: 1px solid #465A33"><span style="flex: 0 0 120px; font-size: 22px; font-weight: 700; color: #EDCE76">04.30</span><span style="flex: 1 1 260px"><span style="display: block; font-size: 16px">Anna Lim&#39;s Studio Class</span><span style="font-size: 12px; color: #B9AC96">4pm ET · Forbes College Common Room · Ysaÿe, Sonata No. 4 in E minor</span></span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CATALOG -->
+<section id="catalog" style="background: #E4EEDE; border-top: 1px solid #CFDEC6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 28px">
+<div>
+<div style="display: flex; align-items: baseline; gap: 16px">
+<h2 style="margin: 0; font-size: 34px;">Works</h2>
+</div>
+<p style="margin: 8px 0 0; color: #75685A; font-size: 13px">Select a title to read its program note</p>
+</div>
+<div role="group" aria-label="Filter works" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{wchips}}" as="c" hint-placeholder-count="4">
+<button onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="font-size: 13px; padding: 10px 14px; border: 1px solid #465A33; background: {{c.bg}}; color: {{c.fg}}">{{c.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="border-top: 1px solid #2E3B22">
+<sc-for list="{{catalog}}" as="w" hint-placeholder-count="8">
+<article style="border-bottom: 1px solid #CFDEC6; background: {{w.bg}}">
+<button onClick="{{w.toggle}}" aria-expanded="{{w.exp}}" style="width: 100%; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 24px; padding: 20px 12px; background: transparent; border: 0; text-align: left; color: #2E3B22">
+<span style="flex: 0 0 56px; font-size: 13px; color: #7A6146">{{w.year}}</span>
+<span style="flex: 1 1 260px; font-size: 19px; font-weight: 700; letter-spacing: -0.01em">{{w.title}} <span style="font-family: 'Noto Serif SC', 'Songti SC', 'STSong', serif; font-weight: 400; font-size: 16px; letter-spacing: .06em; color: #75685A; margin-left: 6px">{{w.cn}}</span></span>
+<span style="flex: 1 1 260px; font-size: 13px; color: #544C3E">{{w.instr}}</span>
+<span style="flex: 0 0 80px; font-size: 13px; color: #75685A">{{w.dur}}</span>
+<span aria-hidden="true" style="flex: 0 0 20px; font-size: 16px; color: #465A33">{{w.sign}}</span>
+</button>
+<sc-if value="{{w.open}}" hint-placeholder-val="{{ false }}">
+<div style="padding: 0 12px 32px 92px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<sc-if value="{{w.hasYt}}" hint-placeholder-val="{{ false }}">
+<a href="{{w.yt}}" style="display: block; position: relative; max-width: 720px; color: #FBFDF8"><img src="{{w.ytImg}}" alt="{{w.ytLabel}}" style="width: 100%; display: block"><span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center"><span style="width: 64px; height: 64px; border-radius: 50%; background: #937858; display: flex; align-items: center; justify-content: center; font-size: 22px; padding-left: 4px; box-sizing: border-box">▶</span></span><span class="lbl" style="position: absolute; left: 0; bottom: 0; right: 0; padding: 10px 14px; font-size: 11px; letter-spacing: .2em; background: linear-gradient(transparent, rgba(34,44,25,.85))">▶ Watch · {{w.ytLabel}}</span></a>
+</sc-if>
+<sc-if value="{{w.hasVideo}}" hint-placeholder-val="{{ false }}">
+<video controls preload="metadata" src="{{w.video}}" style="width: 100%; max-width: 720px; display: block; background: #465A33"></video>
+</sc-if>
+<sc-if value="{{w.hasAudio}}" hint-placeholder-val="{{ false }}">
+<div style="background: #465A33; padding: 14px 16px 12px; max-width: 720px"><p class="lbl" style="margin: 0 0 8px; font-size: 11px; letter-spacing: .2em; color: #EDCE76">♪ Listen · {{w.audLabel}}</p><audio controls preload="metadata" src="{{w.audio}}" style="width: 100%; display: block; height: 40px"></audio></div>
+</sc-if>
+<sc-if value="{{w.hasNote}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 14px; line-height: 1.75; color: #33402A; white-space: pre-line">{{w.note}}</p>
+</sc-if>
+<sc-if value="{{w.noNote}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-size: 13px; color: #75685A">Program note forthcoming.</p>
+</sc-if>
+<sc-if value="{{w.hasRec}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-size: 13px; color: #465A33">★ {{w.rec}}</p>
+</sc-if>
+<sc-if value="{{w.hasPerf}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-size: 13px; color: #7A6146">performed by {{w.perf}}</p>
+</sc-if>
+<sc-if value="{{w.hasLinks}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{w.links}}" as="l" hint-placeholder-count="2">
+<a href="{{l.h}}" style="font-size: 12px; padding: 8px 12px; border: 1px solid {{l.b}}; color: {{l.c}}">{{l.i}} {{l.t}}</a>
+</sc-for>
+</div>
+</sc-if>
+</div>
+<sc-if value="{{w.hasScore}}" hint-placeholder-val="{{ false }}"><figure style="flex: 0 1 300px; margin: 0"><img src="{{w.score}}" alt="First page of music from the score" style="width: 100%; display: block; border: 1px solid #C2D3B8; background: #FBFDF8"><figcaption style="margin-top: 6px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #75685A">/ from the score</figcaption></figure></sc-if>
+</div>
+</sc-if>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px">
+<p style="margin: 0; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: #465A33"><span style="color: #465A33">/</span> Media</p>
+<h2 style="margin: 10px 0 40px; font-size: 40px">Commissions, premieres &amp; press</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr)); gap: 24px">
+<article style="background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; flex-direction: column"><a href="https://www.as-coa.org/events/composers-now-second-stage-commissions" class="lp" style="width: 100%; aspect-ratio: 16 / 9; min-width: 0; overflow: hidden; overflow-wrap: break-word; background: #937858; color: #FBFDF8; display: flex; flex-direction: column; justify-content: space-between; padding: 16px 20px; box-sizing: border-box; text-decoration: none"><span class="mono" style="font-size: 11px; letter-spacing: .04em; opacity: .85; display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #EDCE76; display: inline-block"></span>as-coa.org/events</span><span style="display: block"><span style="display: block; font-family: Lora, Georgia, serif; font-weight: 700; font-size: 18px; line-height: 1.2">Composers Now: Second Stage Commissions</span><span class="lbl" style="display: block; margin-top: 8px; font-size: 10px; letter-spacing: .22em; opacity: .85">Americas Society · Jan 15, 2027</span></span></a><div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #465A33">2026 commission</p><h3 style="margin: 0; font-size: 19px; line-height: 1.3">Composers Now Second Stage Commission</h3><p style="margin: 0; font-size: 13px; color: #544C3E">One of three composers selected for 2026 · <em>analog.</em> premieres Fri, Jan 15, 2027, 7 pm, at the Americas Society, New York</p><div style="display: flex; flex-wrap: wrap; gap: 2px 18px"><a href="https://www.as-coa.org/events/composers-now-second-stage-commissions" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">event &amp; RSVP →</a><a href="https://www.composersnow.org/news/announcing-second-stage-2026-commissioned-composers" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">announcement →</a><a href="https://www.composersnow.org/programs-initiatives-type/second-stage" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">Second Stage →</a><a href="https://www.composersnow.org/" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">composersnow.org →</a></div></div></article>
+<article style="background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; flex-direction: column"><a href="https://www.kennedy-center.org/whats-on/festivals-series/sounds-of-us/" class="lp" style="width: 100%; aspect-ratio: 16 / 9; min-width: 0; overflow: hidden; overflow-wrap: break-word; display: block; overflow: hidden; background: #fff; position: relative"><img src="assets/c6613d8ba2d0c8039e39bf13ad536857.jpg" alt="Sounds of US festival page, Kennedy Center" style="width: 100%; height: 100%; object-fit: cover; object-position: left center; display: block"><span class="mono" style="position: absolute; left: 10px; bottom: 8px; font-size: 11px; background: rgba(255,255,255,.9); color: #2E3B22; padding: 2px 8px">kennedy-center.org</span></a><div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #465A33">Kennedy Center · Fortas Chamber Music</p><h3 style="margin: 0; font-size: 19px; line-height: 1.3"><em>Jouska</em> for <em>Sounds of US</em></h3><p style="margin: 0; font-size: 13px; color: #544C3E">Commissioned by Jennifer Koh and the ARCO Collaborative · performance postponed, date TBD</p><div style="display: flex; flex-wrap: wrap; gap: 2px 18px"><a href="https://www.kennedy-center.org/whats-on/festivals-series/sounds-of-us/" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">Sounds of US →</a><a href="https://isabelleztseng.com/wp-content/uploads/2026/03/fortas-season-announcement-25-26-final.pdf" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">season (pdf) →</a></div></div></article>
+<article style="background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; flex-direction: column"><a href="https://www.youtube.com/watch?v=zCzpy_G6Ba4" style="display: block; position: relative; aspect-ratio: 16 / 9; background: #465A33; overflow: hidden"><img src="assets/2224f10fc0b161f3932c403febd2d929.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover"><span aria-hidden="true" style="position: absolute; left: 14px; bottom: 14px; width: 40px; height: 40px; border-radius: 50%; background: rgba(70,90,51,.92); color: #FDF6E9; display: flex; align-items: center; justify-content: center; font-size: 13px">▶</span></a><div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #465A33">Luna Composition Lab · 2023</p><h3 style="margin: 0; font-size: 19px; line-height: 1.3"><em>Bumbershoot</em></h3><p style="margin: 0; font-size: 13px; color: #544C3E">NEW MOONS: world premieres by Luna Fellows · Stiefel Hall, Mannes School of Music</p><div style="display: flex; flex-wrap: wrap; gap: 2px 18px"><a href="https://open.spotify.com/track/4QAeKSRfJtupPOmDcNTl7y" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">Spotify →</a><a href="https://music.apple.com/us/album/bumbershoot/1706369231?i=1706369234" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">Apple Music →</a></div></div></article>
+<article style="background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; flex-direction: column"><a href="https://www.youtube.com/watch?v=9uJ2uRfnR7c" style="display: block; position: relative; aspect-ratio: 16 / 9; background: #465A33; overflow: hidden"><img src="assets/5756bbf548760956d291ac9a2d071fa3.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover"><span aria-hidden="true" style="position: absolute; left: 14px; bottom: 14px; width: 40px; height: 40px; border-radius: 50%; background: rgba(70,90,51,.92); color: #FDF6E9; display: flex; align-items: center; justify-content: center; font-size: 13px">▶</span></a><div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #465A33">2024 winner · E4TT Call for Scores</p><h3 style="margin: 0; font-size: 19px; line-height: 1.3"><em>Ringlorn</em> on “Quest”</h3><p style="margin: 0; font-size: 13px; color: #544C3E">Music by Women and Non-binary Composers · Jan 20, 2024 · Center for New Music</p><div style="display: flex; flex-wrap: wrap; gap: 2px 18px"></div></div></article>
+<article style="background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; flex-direction: column"><a href="https://www.youtube.com/watch?v=dW59bgLhQcw" style="display: block; position: relative; aspect-ratio: 16 / 9; background: #465A33; overflow: hidden"><img src="assets/094e97cc8544772c7c2218e16e9d63a2.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover"><span aria-hidden="true" style="position: absolute; left: 14px; bottom: 14px; width: 40px; height: 40px; border-radius: 50%; background: rgba(70,90,51,.92); color: #FDF6E9; display: flex; align-items: center; justify-content: center; font-size: 13px">▶</span></a><div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #465A33">Royal College of Music Opera Studio · 2025</p><h3 style="margin: 0; font-size: 19px; line-height: 1.3"><em>The Cunning Little Vixen</em></h3><p style="margin: 0; font-size: 13px; color: #544C3E">Nov 24–29, 2025 · Britten Theatre</p><div style="display: flex; flex-wrap: wrap; gap: 2px 18px"><a href="https://issuu.com/royalcollegeofmusic/docs/the_cunning_little_vixen_2025_programme" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">programme →</a><a href="https://observer.co.uk/music/classical/article/the-rcms-cunning-little-vixen-is-beguiling" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">Observer →</a><a href="https://www.opera-now.com/content/reviews/janacek-the-cunning-little-vixen-at-the-royal-college-of-music-live-review" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">Opera Now →</a></div></div></article>
+<article style="background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; flex-direction: column"><div style="aspect-ratio: 16 / 9; background: #465A33; display: flex; justify-content: center; overflow: hidden"><img src="assets/cfbe620977f62133cc431e4b81aef8bc.jpg" alt="" style="height: 100%; object-fit: contain"></div><div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #465A33">Princeton Opera Company</p><h3 style="margin: 0; font-size: 19px; line-height: 1.3"><em>Gianni Schicchi</em></h3><p style="margin: 0; font-size: 13px; color: #544C3E">Mar 27 &amp; 28, 2026 · Richardson Auditorium</p><div style="display: flex; flex-wrap: wrap; gap: 2px 18px"></div></div></article>
+<article style="background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; flex-direction: column"><div style="aspect-ratio: 16 / 9; background: #465A33; display: flex; justify-content: center; overflow: hidden"><img src="assets/3bc26ae78182947ae6a47c36de05ebbb.jpg" alt="" style="height: 100%; object-fit: contain"></div><div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #465A33">Princeton University Chapel</p><h3 style="margin: 0; font-size: 19px; line-height: 1.3">Bach for Solo Strings</h3><p style="margin: 0; font-size: 13px; color: #544C3E">Bach Birthday Concert · Mar 31, 2026</p><div style="display: flex; flex-wrap: wrap; gap: 2px 18px"></div></div></article>
+<article style="background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; flex-direction: column"><a href="https://concerts.princeton.edu/events/25-26-dies-irae-patkop/" class="lp" style="width: 100%; aspect-ratio: 16 / 9; min-width: 0; overflow: hidden; overflow-wrap: break-word; background: #465A33; color: #FDF6E9; display: flex; flex-direction: column; justify-content: space-between; padding: 14px 18px; box-sizing: border-box; text-decoration: none"><span class="mono" style="font-size: 11px; letter-spacing: .04em; opacity: .85; display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #EDCE76; display: inline-block"></span>concerts.princeton.edu</span><span style="display: block"><span style="display: block; font-family: Lora, Georgia, serif; font-weight: 700; font-size: 18px; line-height: 1.2">Patricia Kopatchinskaja: Dies Irae</span><span class="lbl" style="display: block; margin-top: 8px; font-size: 10px; letter-spacing: .22em; opacity: .85">Princeton University Chapel · Mar 26, 2026</span></span></a><div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #465A33">Princeton University Chapel</p><h3 style="margin: 0; font-size: 19px; line-height: 1.3">Dies Irae with Patricia Kopatchinskaja</h3><p style="margin: 0; font-size: 13px; color: #544C3E">Mar 26, 2026</p><div style="display: flex; flex-wrap: wrap; gap: 2px 18px"><a href="https://concerts.princeton.edu/events/25-26-dies-irae-patkop/" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">event page →</a></div></div></article>
+<article style="background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; flex-direction: column"><a href="https://www.youtube.com/watch?v=oCAXe7PwJVQ" style="display: block; position: relative; aspect-ratio: 16 / 9; background: #465A33; overflow: hidden"><img src="assets/551c71a408f9c3396765aec2e13179e0.jpg" alt="" style="width: 100%; height: 100%; object-fit: contain"><span aria-hidden="true" style="position: absolute; left: 14px; bottom: 14px; width: 40px; height: 40px; border-radius: 50%; background: rgba(70,90,51,.92); color: #FDF6E9; display: flex; align-items: center; justify-content: center; font-size: 13px">▶</span></a><div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #465A33">Interview · E4TT podcast</p><h3 style="margin: 0; font-size: 19px; line-height: 1.3"><em>For Good Measure</em>: Lunar Module</h3><p style="margin: 0; font-size: 13px; color: #544C3E">Episodes 140–142 with Dr. Nanette McGuinness, on <em>Ringlorn</em>, mentorship and what comes next</p><div style="display: flex; flex-wrap: wrap; gap: 2px 18px"><a href="https://www.buzzsprout.com/1903729/episodes/16550129" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">part 1 →</a><a href="https://www.buzzsprout.com/1903729/episodes/16550195" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">part 2 →</a><a href="https://www.buzzsprout.com/1903729/episodes/16550212" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">part 3 →</a></div></div></article>
+</div>
+</div>
+</section>
+<!-- FOREST -->
+<section id="forest" style="background: #E1ECDA; border-top: 1px solid #CFDEC6; border-bottom: 1px solid #CFDEC6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 420px; min-width: 0">
+<h2 style="margin: 6px 0 0; font-size: 34px;">Forest of Animals</h2>
+<p style="margin: 6px 0 0; font-size: 13px; color: #7A6146">instrument design · STC 204 · fall 2026</p>
+<p style="margin: 22px 0 0; color: #3D3A2E">A proposed accordion whose bellows act as shared lungs for a forest of artificial animal voices — songbird, cat, frog and owl. Each removable cartridge pairs its own vibrating source with its own vocal-tract filter, while chord levers borrow <a href="https://dmitri.tymoczko.com" style="color: inherit; text-decoration: underline; text-decoration-color: #71AF7D; text-underline-offset: 3px" target="_blank" rel="noopener">Professor Dmitri Tymoczko</a>&#39;s geometric approach to voicing, from <a href="https://dmitri.mycpanel.princeton.edu/geometry-of-music.html" style="color: inherit; text-decoration: underline; text-decoration-color: #71AF7D; text-underline-offset: 3px" target="_blank" rel="noopener"><em>A Geometry of Music</em></a> and <a href="https://dmitri.mycpanel.princeton.edu/tonality-an-owners-manual.html" style="color: inherit; text-decoration: underline; text-decoration-color: #71AF7D; text-underline-offset: 3px" target="_blank" rel="noopener"><em>Tonality: An Owner&#39;s Manual</em></a>. Each voice follows a 44-slice vocal-tract model, the tract cut into 44 cross-sections from the glottis to the lips, inspired by a lab I did.</p>
+<a href="mailto:isabelletsengmusic@gmail.com?subject=Proposal%20request%3A%20Forest%20of%20Animals" style="display: inline-block; margin-top: 16px; font-size: 13px; padding: 6px 0">request the proposal →</a>
+</div>
+<figure style="flex: 1 1 520px; min-width: 0; margin: 0"><img src="assets/c93f771ac017a833692a936bf55951e4.png" alt="Isabelle&#39;s sketch of the Forest of Animals accordion" style="width: 100%; height: auto; display: block; mix-blend-mode: multiply"><figcaption style="font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #75685A; margin-top: 6px">/ the bellows as shared lungs</figcaption></figure>
+</div>
+
+<!-- synth -->
+<div style="margin-top: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 28px">
+<div style="background: #FBFDF8; border: 1px solid #C2D3B8">
+<div style="display: flex; gap: 8px; align-items: center; padding: 12px 16px; border-bottom: 1px solid #C2D3B8; font-size: 12px; color: #75685A">
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #EDCE76"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #EDCE76"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #71AF7D"></span>
+<span style="margin-left: 8px">source_filter.py — Y(f) = S(f)·H(f)</span>
+</div>
+<div style="padding: 24px">
+<div role="group" aria-label="Animal voice" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{animals}}" as="a" hint-placeholder-count="4">
+<button onClick="{{a.pick}}" aria-pressed="{{a.on}}" style="padding: 10px 14px; font-size: 13px; border: 1px solid #7A6146; background: {{a.bg}}; color: {{a.fg}}">{{a.label}}</button>
+</sc-for>
+</div>
+<p style="margin: 14px 0 16px; font-size: 13px; color: #544C3E">{{note}}</p>
+<label for="f0" style="display: flex; justify-content: space-between; font-size: 13px"><span>source pitch f₀</span><span style="color: #7A6146">{{f0s}}</span></label>
+<input id="f0" type="range" min="80" max="4000" step="1" value="{{f0}}" onChange="{{setF0}}">
+<label for="L" style="display: flex; justify-content: space-between; font-size: 13px; margin-top: 6px"><span>tract length L</span><span style="color: #7A6146">{{Ls}}</span></label>
+<input id="L" type="range" min="4" max="40" step="0.5" value="{{L}}" onChange="{{setL}}">
+
+<div aria-hidden="true" style="position: relative; margin-top: 18px; height: 150px; border-bottom: 1px solid #2E3B22; border-left: 1px solid #C2D3B8; overflow: hidden">
+<sc-for list="{{hcurve}}" as="h" hint-placeholder-count="100"><div style="position: absolute; bottom: 0; left: {{h.x}}; width: 1.05%; height: {{h.h}}; background: #DDEAD6"></div></sc-for>
+<sc-for list="{{fmarks}}" as="m" hint-placeholder-count="3"><div style="position: absolute; top: 0; bottom: 0; left: {{m.x}}; border-left: 1px dashed #937858"><span style="position: absolute; top: 2px; left: 4px; font-size: 10px; color: #937858">{{m.t}}</span></div></sc-for>
+<sc-for list="{{harms}}" as="b" hint-placeholder-count="12"><div style="position: absolute; bottom: 0; left: {{b.x}}; width: 5px; margin-left: -2px; height: {{b.h}}; background: {{b.bg}}"></div></sc-for>
+</div>
+<div style="position: relative; height: 16px; font-size: 10px; color: #75685A; margin-top: 3px">
+<sc-for list="{{fticks}}" as="t" hint-placeholder-count="5"><span style="position: absolute; left: {{t.x}}; transform: translateX({{t.tx}}); white-space: nowrap">{{t.t}}</span></sc-for>
+</div>
+<p style="margin: 2px 0 0; font-size: 11px; color: #75685A">bars: harmonics of the source after the tract (dB) · shaded: the tract filter H(f) · dashed: resonances F1–F3</p>
+<pre style="margin: 16px 0 0; padding: 14px; background: #465A33; color: #FDF6E9; font-family: 'Roboto Mono', monospace; font-size: 12px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; box-sizing: border-box; overflow-x: auto">{{sfcode}}</pre>
+<button onClick="{{play}}" style="margin-top: 16px; padding: 12px 20px; font-size: 13px; background: #7A6146; color: #FDF6E9; border: 0">▶ play voice</button>
+<span style="margin-left: 10px; font-size: 11px; color: #75685A">toy model: a buzzy source shaped by the tract resonances above</span>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div style="background: #FBFDF8; border: 1px solid #C2D3B8">
+<div style="padding: 12px 16px; border-bottom: 1px solid #C2D3B8; font-size: 12px; color: #75685A">voicing.py — intrinsic-scale spacing, after <a href="https://dmitri.tymoczko.com" style="color: inherit; text-decoration: underline; text-decoration-color: #71AF7D; text-underline-offset: 3px" target="_blank" rel="noopener">Professor Dmitri Tymoczko</a> · <a href="https://dmitri.mycpanel.princeton.edu/geometry-of-music.html" style="color: inherit; text-decoration: underline; text-decoration-color: #71AF7D; text-underline-offset: 3px" target="_blank" rel="noopener">A Geometry of Music</a></div>
+<div style="padding: 24px">
+<p style="margin: 0 0 14px; font-size: 13px; line-height: 1.6; color: #544C3E">Separate the pitch collection from the voicing. A chord&#39;s own notes, repeated in every octave, form its <em>intrinsic scale</em>. Shift every voice up or down one step of that scale and the notes change, but the spacing, counted in scale steps, does not.</p>
+<div role="group" aria-label="Collection" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px">
+<sc-for list="{{colls}}" as="q" hint-placeholder-count="3"><button onClick="{{q.pick}}" aria-pressed="{{q.on}}" style="font: inherit; font-size: 12px; padding: 8px 12px; border: 1px solid #C2D3B8; background: {{q.bg}}; color: {{q.fg}}">{{q.label}}</button></sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px; border: 1px solid #C2D3B8; background: #F4F8F1">
+<button onClick="{{shDown}}" aria-label="Shift down one step of the scale" style="font: inherit; font-size: 13px; padding: 10px 14px; border: 1px solid #465A33; background: #FBFDF8; color: #2E3B22; cursor: pointer">▼ down a step</button>
+<div style="flex: 1 1 200px; text-align: center"><div style="font-family: Lora, Georgia, serif; font-size: 19px; font-weight: 600; color: #2E3B22">{{chordLabel}}</div><div style="font-size: 11px; letter-spacing: .1em; color: #75685A; margin-top: 2px">{{chordSub}}</div></div>
+<button onClick="{{shUp}}" aria-label="Shift up one step of the scale" style="font: inherit; font-size: 13px; padding: 10px 14px; border: 1px solid #465A33; background: #FBFDF8; color: #2E3B22; cursor: pointer">up a step ▲</button>
+</div>
+<p style="margin: 20px 0 6px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #75685A">On the piano · semitones {{semi}}</p>
+<div aria-hidden="true" style="position: relative; height: 40px; border-top: 1px solid #C2D3B8; border-bottom: 1px solid #C2D3B8">
+<sc-for list="{{dots}}" as="d" hint-placeholder-count="4">
+<span style="position: absolute; top: 10px; left: {{d.x}}; width: 18px; height: 18px; margin-left: -9px; border-radius: 50%; background: #465A33; transition: left .35s ease"></span>
+</sc-for>
+</div>
+<div style="position: relative; height: 14px; font-size: 10px; color: #75685A; margin-top: 4px"><sc-for list="{{pianoLab}}" as="pl" hint-placeholder-count="4"><span style="position: absolute; left: {{pl.x}}; transform: translateX(-50%)">{{pl.t}}</span></sc-for></div>
+<p style="margin: 18px 0 6px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #75685A">On the chord&#39;s own scale ({{coll}}) · steps {{chordPat}}</p>
+<div aria-hidden="true" style="position: relative; height: 78px; border-top: 1px solid #C2D3B8; border-bottom: 1px solid #C2D3B8; overflow: hidden">
+<sc-for list="{{gaps}}" as="g" hint-placeholder-count="3">
+<span style="position: absolute; top: 14px; left: {{g.l}}; width: {{g.w}}; height: 10px; border: 1.5px solid #7A6146; border-bottom: 0; box-sizing: border-box; transition: left .35s ease, width .35s ease"></span>
+<span style="position: absolute; top: 5px; left: {{g.c}}; transform: translate(-50%, -50%); padding: 0 5px; background: #FBFDF8; font-size: 11px; font-weight: 600; color: #7A6146; transition: left .35s ease">+{{g.n}}</span>
+</sc-for>
+<sc-for list="{{rungs}}" as="r" hint-placeholder-count="13">
+<span style="position: absolute; top: 30px; left: {{r.x}}; width: {{r.sz}}; height: {{r.sz}}; transform: translate(-50%, 0); border-radius: 50%; border: 1.5px solid {{r.bd}}; background: {{r.bg}}; box-sizing: border-box"></span>
+<span style="position: absolute; top: 56px; left: {{r.x}}; transform: translateX(-50%); font-size: 10px; color: {{r.fg}}; font-weight: {{r.fw}}">{{r.name}}</span>
+</sc-for>
+</div>
+<p style="margin: 12px 0 0; font-size: 12px; color: #7A6146">{{chordNote}}</p>
+</div>
+</div>
+<figure style="margin: 0; background: #FBFDF8; border: 1px solid #C2D3B8; padding: 16px">
+<img class="sk" src="assets/5cb41c9deb01d9a03dfc14d9d723d4af.png" alt="Hand-drawn comparison of four voice cartridges: songbird, owl, cat and frog, each with a spring buffer, valve, vocal organ and filter" style="width: 100%; height: auto; display: block">
+<figcaption style="font-size: 12px; color: #75685A; margin-top: 6px">Fig. 5 — four cartridges, one architecture</figcaption>
+</figure>
+</div>
+</div>
+
+<!-- tube model -->
+<div id="tube" style="margin-top: 28px; background: #FBFDF8; border: 1px solid #C2D3B8">
+<div style="display: flex; gap: 8px; align-items: center; padding: 12px 16px; border-bottom: 1px solid #C2D3B8; font-size: 12px; color: #75685A">
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #EDCE76"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #EDCE76"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #71AF7D"></span>
+<span style="margin-left: 8px">tube.py — 44 cross-sections, a nasal branch at the velum · inspired by a lab I did</span>
+</div>
+<div style="padding: 24px">
+<p style="margin: 0 0 16px; font-size: 13px; line-height: 1.65; color: #544C3E">A full tube model: the vocal tract is cut into 44 short sections, glottis to lips, each with its own cross-sectional area, and sound waves are passed section to section, partly reflecting wherever the area changes. A second tube, the nose, branches off at the velum. Close the lips with the velum shut and nothing comes out (a “b” waiting to happen); open the velum and the sound escapes through the nose as an “m”.</p>
+<canvas id="tubeCanvas" aria-label="Cross-sections of the vocal tract and nasal branch" role="img" style="display: block; width: 100%; height: 220px; background: #F4F8F1; border: 1px solid #DBE7D3"></canvas>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 10px 24px; margin-top: 16px">
+<label style="display: block; font-size: 13px"><span style="display: flex; justify-content: space-between"><span>lips</span><span style="color: #7A6146">{{tbLipsS}}</span></span><input type="range" min="0" max="1" step="0.01" value="{{tbLips}}" onChange="{{tbSetLips}}" style="width: 100%"></label>
+<label style="display: block; font-size: 13px"><span style="display: flex; justify-content: space-between"><span>velum (nose)</span><span style="color: #7A6146">{{tbVelS}}</span></span><input type="range" min="0" max="1" step="0.01" value="{{tbVel}}" onChange="{{tbSetVel}}" style="width: 100%"></label>
+<label style="display: block; font-size: 13px"><span style="display: flex; justify-content: space-between"><span>tongue</span><span style="color: #7A6146">{{tbTongueS}}</span></span><input type="range" min="0" max="1" step="0.01" value="{{tbTongue}}" onChange="{{tbSetTongue}}" style="width: 100%"></label>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px">
+<button onClick="{{tbPlayHold}}" style="font: inherit; font-size: 13px; padding: 10px 16px; border: 0; background: #7A6146; color: #FDF6E9; cursor: pointer">▶ play this shape</button>
+<button onClick="{{tbBa}}" style="font: inherit; font-size: 13px; padding: 10px 14px; border: 1px solid #7A6146; background: #FBFDF8; color: #6A5440; cursor: pointer">“ba” · lips close, nose shut</button>
+<button onClick="{{tbMa}}" style="font: inherit; font-size: 13px; padding: 10px 14px; border: 1px solid #7A6146; background: #FBFDF8; color: #6A5440; cursor: pointer">“ma” · lips close, nose open</button>
+<button onClick="{{tbBird}}" style="font: inherit; font-size: 13px; padding: 10px 14px; border: 1px solid #7A6146; background: #FBFDF8; color: #6A5440; cursor: pointer">songbird · tweet</button>
+<button onClick="{{tbMeow}}" style="font: inherit; font-size: 13px; padding: 10px 14px; border: 1px solid #7A6146; background: #FBFDF8; color: #6A5440; cursor: pointer">cat · m-ee-ow</button>
+</div>
+<p style="margin: 12px 0 0; font-size: 12px; line-height: 1.6; color: #7A6146">{{tbNote}}</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- HONORS -->
+<section id="activities" style="background: #E4EEDE; border-top: 1px solid #CFDEC6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px">
+<p style="margin: 0; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: #465A33">/ Activities</p>
+<h2 style="margin: 10px 0 40px; font-size: 40px">Commissions, activities &amp; honors</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 48px 56px">
+<div style="min-width: 0"><p class="lbl" style="margin: 0 0 10px; font-size: 11px; letter-spacing: .26em; color: #465A33">Commissions &amp; residencies</p><ol style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #2E3B22; font-size: 15px; line-height: 1.55"><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #465A33">2027</span><span style="flex: 1 1 240px">Princeton Opera Company — new opera commission (premiere spring 2027)</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #465A33">2026</span><span style="flex: 1 1 240px"><a href="https://www.composersnow.org/news/announcing-second-stage-2026-commissioned-composers">Composers Now Second Stage</a> — <em>analog.</em> (premiere Jan 15, 2027, Americas Society)</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #465A33">2025</span><span style="flex: 1 1 240px">Jennifer Koh &amp; ARCO Collaborative — <em>Jouska</em>, for the Kennedy Center&#39;s <a href="https://www.kennedy-center.org/whats-on/festivals-series/sounds-of-us/">Sounds of US</a> (postponed)</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #465A33">2025–26</span><span style="flex: 1 1 240px">Theater music for <em>Rhinoceros in Love</em> and a score for the film <em>Networking</em></span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #465A33">2024</span><span style="flex: 1 1 240px">Princeton Chinese Theater, Composer-in-Residence — <em>Chess King</em></span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #465A33">2023</span><span style="flex: 1 1 240px">Luna Composition Lab — <em>Bumbershoot</em>, premiered at Mannes School of Music</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #465A33">2023</span><span style="flex: 1 1 240px">Florida Symphony Youth Orchestras — <em>White Bone</em></span></li></ol></div>
+<div style="min-width: 0"><p class="lbl" style="margin: 0 0 10px; font-size: 11px; letter-spacing: .26em; color: #7A6146">Performing &amp; activities</p><ol style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #2E3B22; font-size: 15px; line-height: 1.55"><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #7A6146">2026</span><span style="flex: 1 1 240px">Princeton University Orchestra — Richardson Auditorium, Apr, Oct &amp; Nov</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #7A6146">2026</span><span style="flex: 1 1 240px">Assistant Music Director, Princeton Opera Company — <em>Gianni Schicchi</em> (transcription)</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #7A6146">2026–</span><span style="flex: 1 1 240px">Composer-in-Residence, Opus Chamber Ensemble</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #7A6146">2026</span><span style="flex: 1 1 240px"><em>Dies Irae</em> with Patricia Kopatchinskaja and the Bach Birthday Concert, Princeton University Chapel</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #7A6146">2025</span><span style="flex: 1 1 240px"><em>The Cunning Little Vixen</em>, Royal College of Music Opera Studio, Britten Theatre</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #7A6146">2024</span><span style="flex: 1 1 240px"><em>Quest</em> — <em>Ringlorn</em> performed by E4TT, Center for New Music, San Francisco</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #7A6146">2024</span><span style="flex: 1 1 240px">Guest, E4TT podcast <a href="https://www.buzzsprout.com/1903729/episodes/16550212"><em>For Good Measure</em></a></span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #7A6146">2023</span><span style="flex: 1 1 240px">Boston University Tanglewood Institute — <em>Gardyloo</em> premiered at faculty concerts; Young Artists Orchestra</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #7A6146">2021–22</span><span style="flex: 1 1 240px">NAfME All-National Symphony Orchestra; Honor Orchestra of America</span></li></ol></div>
+</div>
+<div style="margin-top: 48px; max-width: 760px"><div style="min-width: 0"><p class="lbl" style="margin: 0 0 10px; font-size: 11px; letter-spacing: .26em; color: #937858">Selected honors</p><ol style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #2E3B22; font-size: 15px; line-height: 1.55"><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #937858">2024</span><span style="flex: 1 1 240px">Winner, E4TT Call for Scores</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #937858">2023</span><span style="flex: 1 1 240px">Winner, ASCAP Morton Gould Young Composer Awards</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #937858">2023</span><span style="flex: 1 1 240px">Winner, Ocala Symphony Orchestra Young Artists Competition</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #937858">2022–23</span><span style="flex: 1 1 240px">Fellow, Luna Composition Lab</span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 22px; padding: 13px 0; border-bottom: 1px solid #CFDEC6"><span style="flex: 0 0 64px; font-size: 12px; letter-spacing: .1em; color: #937858">2022</span><span style="flex: 1 1 240px">First Prize, New York International Young Musician Competition</span></li></ol></div></div>
+</div>
+</section>
+</sc-if>
+</sc-if>
+<sc-if value="{{isWorks}}" hint-placeholder-val="{{ false }}">
+<section id="upto" class="pane" style="background: #EAF2E5">
+<div style="max-width: 1100px; margin: 0 auto; padding: 88px 32px 96px">
+<p style="margin: 0; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: #465A33">/ Works</p>
+<h2 class="disp" style="margin: 10px 0 10px; font-size: clamp(30px, 4vw, 44px); letter-spacing: .16em; font-weight: 400">What I&#39;ve been up to</h2>
+<p style="margin: 0 0 28px; color: #544C3E; font-size: 15px">Recent research and music, newest first. Select an item to read more.</p>
+<div role="group" aria-label="Filter" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px">
+<sc-for list="{{upChips}}" as="c" hint-placeholder-count="3"><button onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="font-size: 13px; padding: 9px 14px; border: {{c.bd}}; background: {{c.bg}}; color: {{c.fg}}; font-family: {{c.ff}}">{{c.label}}</button></sc-for>
+</div>
+<sc-if value="{{isSecret}}" hint-placeholder-val="{{ false }}">
+<div class="secret" style="border: 1px dashed #2E3B22; background: #2E3B22; color: #DBE7D3; padding: 30px 30px 32px; margin-bottom: 8px; font-family: 'Roboto Mono', ui-monospace, monospace">
+<p style="margin: 0 0 14px; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: #EDCE76">{{sx.status}}</p>
+<sc-if value="{{sx.locked}}" hint-placeholder-val="{{ true }}">
+<pre class="cipher" aria-hidden="true" style="margin: 0 0 18px; white-space: pre-wrap; word-break: break-all; font-size: 12px; line-height: 1.7; color: #71AF7D">{{sx.noise}}</pre>
+<p style="margin: 0 0 16px; font-size: 13px; line-height: 1.7; color: #C9D9C0">{{sx.lockText}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<input type="password" autocomplete="off" aria-label="Passphrase" placeholder="passphrase" value="{{sx.pw}}" onChange="{{sx.setPw}}" onKeyDown="{{sx.key}}" style="font: inherit; font-size: 13px; padding: 10px 12px; border: 1px solid #71AF7D; background: #33402A; color: #FDF6E9; flex: 1 1 220px; max-width: 320px">
+<button onClick="{{sx.unlock}}" style="font: inherit; font-size: 13px; padding: 10px 16px; border: 1px solid #EDCE76; background: transparent; color: #EDCE76">{{sx.btn}}</button>
+</div>
+<p style="margin: 12px 0 0; min-height: 1em; font-size: 12px; color: #EDCE76">{{sx.err}}</p>
+</sc-if>
+<sc-if value="{{sx.open}}" hint-placeholder-val="{{ false }}">
+<sc-for list="{{sx.entries}}" as="e" hint-placeholder-count="1">
+<article style="padding: 0 0 22px; margin: 0 0 22px; border-bottom: 1px dashed #52673E">
+<p style="margin: 0 0 6px; font-size: 11px; letter-spacing: .14em; color: #EDCE76">{{e.d}}</p>
+<h3 style="margin: 0 0 10px; font-family: Lora, Georgia, serif; font-size: 20px; font-weight: 600; color: #FDF6E9">{{e.t}}</h3>
+<sc-for list="{{e.ps}}" as="q" hint-placeholder-count="1"><p style="margin: 0 0 10px; font-family: Roboto, system-ui, sans-serif; font-size: 15px; line-height: 1.75; color: #DBE7D3">{{q.p}}</p></sc-for>
+</article>
+</sc-for>
+<button onClick="{{sx.lock}}" style="font: inherit; font-size: 12px; padding: 8px 14px; border: 1px solid #EDCE76; background: transparent; color: #EDCE76">lock again</button>
+</sc-if>
+<sc-if value="{{sx.seal}}" hint-placeholder-val="{{ false }}">
+<div style="margin-top: 26px; padding-top: 22px; border-top: 1px dashed #71AF7D; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: #71AF7D">seal a new entry · stays on this device until you copy it</p>
+<input aria-label="Date" placeholder="date (e.g. Dec 17, 2026)" value="{{sx.wd}}" onChange="{{sx.setWd}}" style="font: inherit; font-size: 13px; padding: 9px 12px; border: 1px solid #52673E; background: #33402A; color: #FDF6E9">
+<input aria-label="Title" placeholder="title" value="{{sx.wt}}" onChange="{{sx.setWt}}" style="font: inherit; font-size: 13px; padding: 9px 12px; border: 1px solid #52673E; background: #33402A; color: #FDF6E9">
+<textarea aria-label="Entry" placeholder="write… (blank line = new paragraph)" rows="8" onChange="{{sx.setWb}}" style="font: inherit; font-size: 13px; padding: 10px 12px; border: 1px solid #52673E; background: #33402A; color: #FDF6E9; resize: vertical">{{sx.wb}}</textarea>
+<input type="password" autocomplete="new-password" aria-label="Passphrase to seal with" placeholder="passphrase to seal with" value="{{sx.wp}}" onChange="{{sx.setWp}}" style="font: inherit; font-size: 13px; padding: 9px 12px; border: 1px solid #52673E; background: #33402A; color: #FDF6E9; max-width: 320px">
+<div><button onClick="{{sx.doSeal}}" style="font: inherit; font-size: 13px; padding: 9px 16px; border: 1px solid #71AF7D; background: transparent; color: #71AF7D">seal it</button></div>
+<sc-if value="{{sx.hasOut}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 6px 0 0; font-size: 12px; color: #C9D9C0">Sealed. Only someone with the passphrase can read this — send the block below to be added to the site.</p>
+<textarea readonly aria-label="Sealed entry" rows="5" style="font: inherit; font-size: 11px; padding: 10px 12px; border: 1px solid #71AF7D; background: #1F2918; color: #71AF7D; word-break: break-all">{{sx.out}}</textarea>
+<div><button onClick="{{sx.copy}}" style="font: inherit; font-size: 12px; padding: 8px 14px; border: 1px solid #EDCE76; background: transparent; color: #EDCE76">{{sx.copied}}</button></div>
+</sc-if>
+</div>
+</sc-if>
+</div>
+</sc-if>
+<div style="border-top: {{upBorder}}">
+<sc-for list="{{upto}}" as="u" hint-placeholder-count="6">
+<article style="border-bottom: 1px solid #CFDEC6; background: {{u.bg}}">
+<button onClick="{{u.toggle}}" aria-expanded="{{u.exp}}" style="width: 100%; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 22px; padding: 18px 12px; background: transparent; border: 0; text-align: left; color: #2E3B22">
+<span style="flex: 0 0 84px; font-size: 12px; letter-spacing: .08em; color: #75685A">{{u.when}}</span>
+<span class="lbl" style="flex: 0 0 116px; font-size: 10px; letter-spacing: .18em; line-height: 1.5; color: {{u.c}}">{{u.tagl}}</span>
+<span style="flex: 1 1 280px; font-family: Lora, Georgia, serif; font-size: 18px; font-weight: 600">{{u.title}}</span>
+<span aria-hidden="true" style="flex: 0 0 18px; font-size: 16px; color: #465A33">{{u.sign}}</span>
+</button>
+<sc-if value="{{u.open}}" hint-placeholder-val="{{ false }}">
+<div style="padding: 0 12px 24px 234px; display: flex; flex-direction: column; gap: 12px; max-width: 860px">
+<p style="margin: 0; font-size: 15px; line-height: 1.75; color: #3D3A2E">{{u.text}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{u.links}}" as="l" hint-placeholder-count="1"><a href="{{l.h}}" style="font-size: 12px; padding: 8px 12px; border: 1px solid {{u.c}}; color: {{u.c}}">{{l.t}} →</a></sc-for>
+<a href="{{u.href}}" onClick="{{u.go}}" style="font-size: 12px; padding: 8px 12px; border: 1px solid #2E3B22; color: #2E3B22">More on the {{u.side}} page →</a>
+</div>
+</div>
+</sc-if>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+</sc-if>
+<!-- CONTACT -->
+<section id="contact" style="background: #465A33; color: #FDF6E9">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: #EDCE76">/ Contact</p>
+<h2 class="disp" style="margin: 10px 0 22px; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.25; letter-spacing: .14em; font-weight: 400">Research, commissions &amp; collaborations</h2>
+<p style="margin: 0; font-size: 15px; line-height: 2"><span style="color: #B9AC96; display: inline-block; width: 90px">Research</span><a href="mailto:isabelletseng@princeton.edu" style="color: #FDF6E9; border-bottom: 1px solid rgba(253,246,233,.5)">isabelletseng@princeton.edu</a><br><span style="color: #B9AC96; display: inline-block; width: 90px">Music</span><a href="mailto:isabelletsengmusic@gmail.com" style="color: #FDF6E9; border-bottom: 1px solid rgba(253,246,233,.5)">isabelletsengmusic@gmail.com</a></p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://www.instagram.com/itseng2005/" class="btn" style="border-color: #FDF6E9; color: #FDF6E9">Instagram · @itseng2005</a>
+</div>
+</div>
+</section>
+<footer style="background: #465A33; color: #B9AC96; border-top: 1px solid #3B4A2C; font-size: 12px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center">
+<span>© 2026 Isabelle Tseng</span>
+<span class="mono" style="color: #EDCE76">designed &amp; coded by Isabelle Tseng</span>
+</div>
+</footer>
+</div>
+</template>
+<script>
+(function(){
+window.__EXT = {"094e97cc8544772c7c2218e16e9d63a2": ".jpg", "11ab973e16dff008ad7f36ba890bebe4": ".png", "14f39f1e2d8f6c2dac4a723184c15073": ".jpg", "1d80f0816b1d783c7b527f7296aff217": ".mp4", "1f94bfbebe4247bf96bdbbfbdddd07c7": ".jpg", "2224f10fc0b161f3932c403febd2d929": ".jpg", "2c19dbbbd5b567060bafb008394edcb9": ".png", "3bc26ae78182947ae6a47c36de05ebbb": ".jpg", "3bfe26b7cb9e5f302b8b8f6a185d1aa4": ".jpg", "551c71a408f9c3396765aec2e13179e0": ".jpg", "5756bbf548760956d291ac9a2d071fa3": ".jpg", "5cb41c9deb01d9a03dfc14d9d723d4af": ".png", "5f6cca44c8279539524c86e9d0b8bdb5": ".jpg", "67dbd32f32b384ae410edd136904e04e": ".png", "82bf0de9465371f935aa5f0313b089e9": ".jpg", "8540f1c2dd44e943fec6fa2f68284513": ".jpg", "87cfa9c4adcba89a820d4a28263a174a": ".png", "b828e9e637531253ed7870b246023070": ".mp4", "c6613d8ba2d0c8039e39bf13ad536857": ".jpg", "c93f771ac017a833692a936bf55951e4": ".png", "cfbe620977f62133cc431e4b81aef8bc": ".jpg", "d33ae433e5f948cc7a769ae3a6aacfac": ".jpg", "d6c9c7ddf97f116cc12549ebc93f84f3": ".mp4", "e51bf03ec92f64fe8b36834ce99f8a74": ".mp4", "e9ee733ef6c7a14cb38f828d143b2197": ".png", "f28170d8f1034d97eaa2a08dcecddb16": ".mp4", "f71239262f1f2380188c6733c02211c9": ".png", "f8505b18c33b1f51dad7c681dbe23206": ".jpg", "138111009aa0e2205d11950ed58fe0d0": ".jpg", "6ff701897c5fddda21aa41b7a00d769d": ".png", "7136345e3492e10f344ffdc5f5b01121": ".png", "595afc778ad4bb0fed5340365d59e9ad": ".png", "112ef4c5a5b914532887d6aad173c747": ".png", "86efac8f7df0a33c9281d3bf7bc4da76": ".png", "cccbc7a43d2e0fcf9491029af974e399": ".png", "73fc521e08eb4e6fa0f2aae8b8d728e6": ".png", "6f70aa8ab4fa0acb38a257914ee32ed5": ".jpg", "798c9b35d034c798695e5e4e1efd0db5": ".jpg", "712f7ec4cc27381e829c561b3013ca57": ".png", "aae9218c8943a1b37cf478e5d205de9c": ".png", "9e3876bb0fe4670df3ba65f528227efb": ".png", "620e2da56efb63d365457349be886a08": ".png"};
+window.__SPLIT = {"1d80f0816b1d783c7b527f7296aff217": 4, "b828e9e637531253ed7870b246023070": 2, "e51bf03ec92f64fe8b36834ce99f8a74": 2, "f28170d8f1034d97eaa2a08dcecddb16": 3};
+class DCLogic { constructor(){ this.state = {}; } setState(p){ Object.assign(this.state, p || {}); schedule(); } }
+window.DCLogic = DCLogic;
+class Component extends DCLogic {
+  gen(p) {
+    const rows = [];
+    let sw = 0, high = 0;
+    for (let i = 0; i < 6; i++) {
+      let s = Math.random() < 0.6 ? 0 : 1;
+      const cells = [];
+      for (let t = 0; t < 40; t++) {
+        if (t > 0 && Math.random() > p) { s = 1 - s; sw++; }
+        if (s === 0) high++;
+        cells.push({ bg: s === 0 ? '#EDCE76' : '#695D4F' });
+      }
+      rows.push({ n: i + 1, cells: cells });
+    }
+    return { rows: rows, sw: sw, high: high };
+  }
+  econVals() {
+    const s = this.state || {};
+    const aO = s.aO != null ? s.aO : 0.8;
+    const rho = s.rho != null ? s.rho : 1;
+    const p = s.p != null ? s.p : 0.9;
+    if (!this._sim) this._sim = this.gen(0.9);
+    const sim = s.sim || this._sim;
+    const q = s.q || '';
+    const filter = s.filter || 'all';
+
+    const aF = 0.95, chi = 0.10, pO = 0.10;
+    const uF = 1 - chi - (1 - aF) * rho;
+    const uO = 1 - chi - (1 - aO) * rho;
+    const v = (aF - aO) * rho;
+    const worth = pO <= uO;
+    const ceil = Math.max(uF - Math.max(uO - pO, 0), 0);
+    const keep = Math.max(uF - ceil, 0);
+    const pct = (x) => Math.max(0, Math.min(1, x)) * 100 + '%';
+    const f = (x) => x.toFixed(2);
+    const code =
+      '>>> u_F = 1 − 0.10 − (1 − 0.95)·' + f(rho) + ' = ' + f(uF) + '\n' +
+      '>>> u_O = 1 − 0.10 − (1 − ' + f(aO) + ')·' + f(rho) + ' = ' + f(uO) + '\n' +
+      '>>> v   = (0.95 − ' + f(aO) + ')·' + f(rho) + ' = ' + f(v) + '\n' +
+      '>>> p̄   = u_F − (u_O − p_O)⁺ = ' + f(ceil);
+    const verdict = worth
+      ? '# cheaper model is worth using → frontier can charge at most 10¢ + its edge v.'
+      : '# cheaper model not worth using → frontier can charge its full value u_F.';
+
+    const all = [
+      { cat: 'paper', isAI: true, tag: 'working paper', year: '2026', title: 'Competition and the Cost of Supplying Artificial Intelligence', meta: 'Senior thesis working paper · advised by Professor Atif Mian · Princeton University', blurb: 'How much can AI suppliers collect when buyers have cheaper alternatives? Where a cheaper model is worth using, a frontier developer can charge a premium only to the extent that its better result reduces the buyer’s expected costs of checking and repair. Aggregating these price limits bounds supplier revenue and identifies the pricing power needed to cover the annual cost of AI infrastructure in 2030.', link: 'mailto:isabelletseng@princeton.edu?subject=Paper%20request%3A%20Competition%20and%20the%20Cost%20of%20Supplying%20AI', cta: 'request a copy' },
+      { cat: 'fed', isBattery: true, tag: 'Dallas Fed Economics', year: 'Mar 2026', title: 'U.S. Battery Industry Cuts Losses, Shifts to New Ventures Amid EV Bust', meta: 'with M. Plante, K. Patel and A. Abimbola', blurb: 'Covered by Fort Worth Inc. and WBUR Here & Now.', link: 'https://www.dallasfed.org/research/economics/2026/0303', cta: 'read on dallasfed.org' },
+      { cat: 'fed', isLi: true, tag: 'Dallas Fed Economics', year: 'Oct 2025', title: 'Rush for U.S. Lithium Production Encounters Tough Economics', meta: 'with M. Plante', blurb: 'Covered by Business Insider, Fortune, Financial Times, Oklahoma Energy Today and WBUR Here & Now.', link: 'https://www.dallasfed.org/research/economics/2025/1014-plante-lithium', cta: 'read on dallasfed.org' },
+      { cat: 'paper', isSpline: true, tag: 'junior paper', year: '2025', title: 'Fourier Analysis, Splines, and Approximation of Smooth Curves', meta: 'Junior independent work · advised by Mark McConnell', blurb: 'Compares Fourier and spline approximations of smooth curves.', link: 'mailto:isabelletseng@princeton.edu?subject=Paper%20request%3A%20Fourier%20Analysis%2C%20Splines%2C%20and%20Approximation', cta: 'request a copy' },
+      { cat: 'paper', isRL: true, tag: 'ICML 2026 workshop', year: '2026', title: 'Quantifying Empirical Compute-Supervision Tradeoffs in RLVR', meta: 'with R. Mitsuhashi, P. Chen, J. Cekinmez and A. J. Wu · CTB Workshop, ICML 2026', blurb: 'Post-trains Qwen2.5 with GRPO under controlled verifier noise. The accuracy gap from imperfect supervision persists under substantial compute scaling: verifier quality and training compute are not interchangeable.', link: 'https://arxiv.org/abs/2605.25252', cta: 'read on arXiv' }
+    ];
+    const ql = q.toLowerCase();
+    const works = all.map((w) => Object.assign({}, w, { hasLink: !!w.link })).filter((w) => (filter === 'all' || w.cat === filter) &&
+      (!ql || (w.title + ' ' + w.meta + ' ' + w.blurb + ' ' + w.tag).toLowerCase().indexOf(ql) >= 0));
+    const chips = [['all', 'all'], ['paper', 'papers'], ['fed', 'Dallas Fed']].map((c) => ({
+      label: c[1], bg: filter === c[0] ? '#465A33' : '#FBFDF8', fg: filter === c[0] ? '#FDF6E9' : '#465A33',
+      pick: () => this.setState({ filter: c[0] })
+    }));
+
+    const mcode =
+      '>>> switches   = ' + sim.sw + ' across 240 firm-quarters\n' +
+      '>>> mean spell = 1 / (1 − p) = ' + (1 / (1 - p)).toFixed(1) + ' quarters\n' +
+      '>>> share high = ' + (sim.high / 240).toFixed(2);
+
+    return {
+      aO: aO, rho: rho, p: p, q: q,
+      aOs: f(aO), rhos: f(rho), ps: f(p),
+      uFs: f(uF), ceils: f(ceil), keeps: f(keep),
+      uFw: pct(uF), ceilw: pct(ceil), keepw: pct(keep),
+      code: code, verdict: verdict, rows: sim.rows, mcode: mcode,
+      works: works, chips: chips,
+      countLine: works.length + (works.length === 1 ? ' result' : ' results'),
+      setAO: (e) => this.setState({ aO: parseFloat(e.target.value) }),
+      setRho: (e) => this.setState({ rho: parseFloat(e.target.value) }),
+      setP: (e) => { const np = parseFloat(e.target.value); this.setState({ p: np, sim: this.gen(np) }); },
+      resim: () => this.setState({ sim: this.gen(p) }),
+      setQ: (e) => this.setState({ q: e.target.value })
+    };
+  }
+
+
+  presets() {
+    return {
+      bird: { label: 'songbird', f0: 3000, L: 8, note: 'Tweet, tweet, then a trill: short chirps around 3 kHz. The beak follows the pitch, and the tract length decides which overtone rings: about 8 cm puts a resonance right on the note, so it sounds almost pure; shorter or longer makes it reedier or duller.' },
+      cat: { label: 'cat', f0: 380, L: 13, note: 'Lips closed and nose open for a low “m” hum, then the lips open and the pitch rises and falls while the mouth cavity opens and closes: m-ee-ow.' },
+      frog: { label: 'frog', f0: 160, L: 24, note: 'A valve gates the airflow about 30 times a second into two-part croaks; a long throat tract keeps the resonances low.' },
+      owl: { label: 'owl', f0: 300, L: 30, note: 'Two soft hoots from a near-pure source; the long folded resonator puts F1 near the pitch.' }
+    };
+  }
+  ctx() {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    if (!this._ac) this._ac = new AC();
+    if (this._ac.state === 'suspended') this._ac.resume();
+    return this._ac;
+  }
+  playVoice(kind, f0, amps, L) {
+    const ac = this.ctx(); if (!ac) return;
+    this.voice(ac, ac.destination, ac.currentTime + 0.03, kind, f0, (L || 15) / 100);
+  }
+  // Source–filter synthesis: a harmonic source (reed) excited by the bellows,
+  // shaped by three tract resonances at F_m = (2m − 1)·c / 4L (tube closed at the reed).
+  voice(ac, dest, t, kind, f0, Lm) {
+    const c = 343, F = [1, 3, 5].map((m) => (m * c) / (4 * Lm));
+    const out = ac.createGain(); out.gain.value = ({ bird: 0.36, cat: 1.0, frog: 1.35, owl: 0.32 })[kind] || 1; out.connect(dest);
+    const env = ac.createGain(); env.gain.value = 0; env.connect(out);
+    // tract: three parallel resonances plus a small direct path (the 0.06 floor in H)
+    const tract = ac.createGain(); tract.gain.value = 1;
+    const oral = ac.createGain(); oral.gain.value = 1; oral.connect(env);
+    const direct = ac.createGain(); direct.gain.value = 0.06; tract.connect(direct); direct.connect(oral);
+    const bands = F.map((Fj) => {
+      const bp = ac.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = Fj; bp.Q.value = Fj / (0.12 * Fj + 60);
+      const g = ac.createGain(); g.gain.value = 1.6; tract.connect(bp); bp.connect(g); g.connect(oral); return bp;
+    });
+    const src = ac.createOscillator(); if (kind === 'bird') { /* a few weak overtones, so the tract has something to colour */ src.setPeriodicWave(ac.createPeriodicWave(new Float32Array([0, 0, 0, 0, 0, 0]), new Float32Array([0, 1, 0.3, 0.12, 0.05, 0.02]))); } else src.type = kind === 'owl' ? 'triangle' : 'sawtooth';
+    const pre = ac.createGain(); pre.gain.value = 0.32; src.connect(pre); pre.connect(tract);
+    const fq = src.frequency, setF = (k, at, ramp) => bands.forEach((bp, i) => ramp ? bp.frequency.linearRampToValueAtTime(F[i] * k, at) : bp.frequency.setValueAtTime(F[i] * k, at));
+    let dur = 1;
+    if (kind === 'bird') {
+      // tweet, tweet, then a fast trill: short chirps at songbird pitch (2–5 kHz); the resonances glide with the pitch, but the tract length sets where they sit
+      const notes = [[0, 0.11, 0.85, 1.3, 0.72], [0.19, 0.11, 0.85, 1.3, 0.72], [0.42, 0.045, 1.15, 1.18, 1.05], [0.49, 0.045, 0.98, 1.0, 0.9], [0.56, 0.045, 1.15, 1.18, 1.05], [0.63, 0.045, 0.98, 1.0, 0.9], [0.70, 0.045, 1.15, 1.18, 1.05], [0.77, 0.07, 1.0, 1.08, 0.78]];
+      dur = 0.86;
+      const tune = (hz, at, ramp) => setF(hz / f0, at, ramp); // the beak follows the pitch glide; tract length L sets where the resonances sit
+      env.gain.setValueAtTime(0, t);
+      notes.forEach((n) => { const a = t + n[0], d = n[1], p0 = f0 * n[2], pk = f0 * n[3], p1 = f0 * n[4];
+        fq.setValueAtTime(p0, a); fq.exponentialRampToValueAtTime(pk, a + d * 0.3); fq.exponentialRampToValueAtTime(p1, a + d);
+        tune(p0, a); tune(pk, a + d * 0.3, true); tune(p1, a + d, true);
+        env.gain.setValueAtTime(0, a); env.gain.linearRampToValueAtTime(1, a + 0.006); env.gain.setValueAtTime(0.85, a + d * 0.7); env.gain.linearRampToValueAtTime(0, a + d); });
+    } else if (kind === 'cat') {
+      // "m-ee-ow": lips closed and nose open first (a low nasal hum with a dip from the closed mouth cavity),
+      // then the lips open and the nose closes while the pitch rises and falls and the mouth cavity opens and closes
+      const m = 0.13; dur = 1.2 + m;
+      const nas = ac.createGain(); nas.gain.value = 0; nas.connect(env);
+      const hum = ac.createBiquadFilter(); hum.type = 'bandpass'; hum.frequency.value = F[0] * 0.45; hum.Q.value = 2;
+      const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = F[0] * 1.2;
+      const dip = ac.createBiquadFilter(); dip.type = 'notch'; dip.frequency.value = F[0] * 2.2; dip.Q.value = 3;
+      tract.connect(hum); hum.connect(lp); lp.connect(dip); dip.connect(nas);
+      nas.gain.setValueAtTime(0, t); nas.gain.linearRampToValueAtTime(0.36, t + 0.02); nas.gain.setValueAtTime(0.36, t + m - 0.03); nas.gain.linearRampToValueAtTime(0, t + m + 0.04);
+      oral.gain.setValueAtTime(0, t); oral.gain.setValueAtTime(0, t + m - 0.03); oral.gain.linearRampToValueAtTime(1, t + m + 0.05);
+      fq.setValueAtTime(f0 * 0.85, t); fq.exponentialRampToValueAtTime(f0 * 0.9, t + m); fq.exponentialRampToValueAtTime(f0 * 1.3, t + m + 0.45); fq.exponentialRampToValueAtTime(f0 * 0.75, t + dur);
+      setF(0.6, t); setF(0.7, t + m); setF(1.35, t + m + 0.5, true); setF(0.75, t + dur, true);
+      env.gain.setValueAtTime(0, t); env.gain.linearRampToValueAtTime(1, t + 0.02); env.gain.setValueAtTime(1, t + m + 0.8); env.gain.linearRampToValueAtTime(0, t + dur);
+    } else if (kind === 'owl') {
+      // two soft hoots, "hoo — hoooo": near-sinusoidal source, slow onset, slight fall in pitch
+      dur = 1.7;
+      fq.setValueAtTime(f0, t); fq.setValueAtTime(f0, t + 0.5); fq.exponentialRampToValueAtTime(f0 * 0.93, t + dur);
+      [[0, 0.32], [0.55, 1.1]].forEach((h) => { const a = t + h[0], d = h[1];
+        env.gain.setValueAtTime(0, a); env.gain.linearRampToValueAtTime(1, a + 0.12); env.gain.setValueAtTime(1, a + d - 0.2); env.gain.linearRampToValueAtTime(0, a + d); });
+    } else if (kind === 'frog') {
+      // "rib-bit, rib-bit": the valve gates the airflow ~30 times a second inside each croak; pitch drops through each croak
+      dur = 1.25;
+      fq.setValueAtTime(f0, t);
+      const gate = ac.createGain(); gate.gain.value = 0; pre.disconnect(); pre.connect(gate); gate.connect(tract);
+      const lfo = ac.createOscillator(); lfo.type = 'square'; lfo.frequency.value = 32; const depth = ac.createGain(); depth.gain.value = 0.5;
+      lfo.connect(depth); depth.connect(gate.gain);
+      if (ac.createConstantSource) { const bias = ac.createConstantSource(); bias.offset.value = 0.5; bias.connect(gate.gain); bias.start(t); bias.stop(t + dur); } else { gate.gain.value = 0.5; }
+      lfo.start(t); lfo.stop(t + dur);
+      env.gain.setValueAtTime(0, t);
+      [[0, 0.15], [0.2, 0.22], [0.72, 0.15], [0.92, 0.24]].forEach((k) => { const a = t + k[0], d = k[1];
+        fq.setValueAtTime(f0 * 1.12, a); fq.exponentialRampToValueAtTime(f0 * 0.82, a + d);
+        env.gain.setValueAtTime(0, a); env.gain.linearRampToValueAtTime(1, a + 0.012); env.gain.setValueAtTime(0.9, a + d * 0.6); env.gain.linearRampToValueAtTime(0, a + d); });
+    }
+    src.start(t); src.stop(t + dur + 0.05);
+    return dur;
+  }
+
+  tubeAreas(lips, vel, tongue) {
+    const N = 44, M = 28;
+    const shape = (kind) => Array.from({ length: N }, (_, i) => {
+      const x = (i + 0.5) / N; if (i < 3) return 1.1;
+      const g = (c, w) => Math.exp(-0.5 * Math.pow((x - c) / w, 2));
+      if (kind === 'i') return Math.max(0.25, 1.6 + 4.8 * g(0.3, 0.12) - 1.5 * g(0.8, 0.07));
+      if (kind === 'a') return Math.max(0.45, 4.2 - 3.7 * g(0.3, 0.08) + 2.2 * g(0.72, 0.13));
+      if (i >= N - 3) return 0.25;
+      return Math.max(0.3, 3.0 + 1.5 * g(0.3, 0.12) - 2.7 * g(0.55, 0.06) + 3 * g(0.82, 0.08));
+    });
+    const I = shape('i'), A = shape('a'), U = shape('u');
+    const mix = (P, Q, k) => P.map((v, i) => v + (Q[i] - v) * k);
+    const T = tongue <= 0.5 ? mix(I, A, tongue * 2) : mix(A, U, (tongue - 0.5) * 2);
+    const lipA = Math.max(1e-4, lips * 3.2);
+    T[N - 1] = Math.min(T[N - 1], lipA); T[N - 2] = Math.min(T[N - 2], Math.max(lipA, lips * 2 + 0.05));
+    const nas = Array.from({ length: M }, (_, j) => j === 0 ? Math.max(1e-4, vel * 1.4) : (j < 4 ? 1.6 : (j > M - 5 ? 1.0 : 2.4)));
+    return { oral: T, nas: nas };
+  }
+  tubeRender(sched, dur, raw, Lcm) {
+    const N = 44, M = 28, J = 20, L = Lcm || 15, c = 35000, fs = Math.round(c * N / L);
+    const n = Math.floor(dur * fs), out = new Float32Array(n);
+    let f = new Float64Array(N), b = new Float64Array(N), nf = new Float64Array(M), nb = new Float64Array(M);
+    let F2 = new Float64Array(N), B2 = new Float64Array(N), NF2 = new Float64Array(M), NB2 = new Float64Array(M);
+    const loss = 0.9989, nloss = 0.9975, rg = 0.95, rl = -0.9, rn = -0.9;
+    let lpo = 0, noi = 0, vib = 0;
+    let ph = 0, prev = 0, ar = null, last = -1, frames = [], SA = null, SN = null;
+    for (let k = 0; k < n; k++) {
+      const t = k / fs;
+      if (k - last >= 64 || ar === null) { last = k; const sp = sched(t); const first = ar === null; ar = this.tubeAreas(sp.lips, sp.vel, sp.tongue); ar.f0 = sp.f0; ar.amp = sp.amp; ar.pure = !!sp.pure; if (first) { SA = Float64Array.from(ar.oral); SN = Float64Array.from(ar.nas); } if (frames.length === 0 || t - frames[frames.length - 1].t >= 0.008) frames.push({ t: t, oral: Array.from(SA), nas: Array.from(SN) }); }
+      // glide every slice smoothly toward its target shape (no stepping between updates)
+      for (let i = 0; i < N; i++) SA[i] += 0.004 * (ar.oral[i] - SA[i]);
+      for (let j = 0; j < M; j++) SN[j] += 0.004 * (ar.nas[j] - SN[j]);
+      const A = SA, An = SN;
+      vib = Math.sin(2 * Math.PI * 5.3 * t) * (ar.pure ? 0.004 : 0.005);
+      ph += ar.f0 * (1 + vib) / fs; if (ph >= 1) ph -= 1;
+      const gl = ar.pure ? 0.5 * (1 - Math.cos(2 * Math.PI * ph)) : (ph < 0.48 ? 0.5 * (1 - Math.cos(Math.PI * ph / 0.48)) : (ph < 0.6 ? Math.cos(0.5 * Math.PI * (ph - 0.48) / 0.12) : 0));
+      noi += 0.01 * ((Math.random() - 0.5) - noi);
+      const u = ar.amp * (gl + (ar.pure ? 0 : 0.06 * noi * gl));
+      F2[0] = u + rg * b[0];
+      for (let i = 0; i < N - 1; i++) {
+        if (i === J) {
+          const a1 = A[i], a2 = A[i + 1], a3 = An[0], pj = 2 * (a1 * f[i] + a2 * b[i + 1] + a3 * nb[0]) / (a1 + a2 + a3);
+          F2[i + 1] = pj - b[i + 1]; B2[i] = pj - f[i]; NF2[0] = pj - nb[0];
+        } else {
+          const r = (A[i] - A[i + 1]) / (A[i] + A[i + 1]);
+          F2[i + 1] = (1 + r) * f[i] - r * b[i + 1]; B2[i] = r * f[i] + (1 - r) * b[i + 1];
+        }
+      }
+      B2[N - 1] = rl * f[N - 1];
+      for (let j = 0; j < M - 1; j++) { const r = (An[j] - An[j + 1]) / (An[j] + An[j + 1]); NF2[j + 1] = (1 + r) * nf[j] - r * nb[j + 1]; NB2[j] = r * nf[j] + (1 - r) * nb[j + 1]; }
+      NB2[M - 1] = rn * nf[M - 1];
+      const y = A[N - 1] * (1 + rl) * f[N - 1] + An[M - 1] * (1 + rn) * nf[M - 1];
+      const d = y - prev; prev = y; lpo += (ar.pure ? 0.6 : 0.7) * (d - lpo); out[k] = lpo;
+      for (let i = 0; i < N; i++) { F2[i] *= loss; B2[i] *= loss; }
+      for (let j = 0; j < M; j++) { NF2[j] *= nloss; NB2[j] *= nloss; }
+      let tmp = f; f = F2; F2 = tmp; tmp = b; b = B2; B2 = tmp; tmp = nf; nf = NF2; NF2 = tmp; tmp = nb; nb = NB2; NB2 = tmp;
+    }
+    if (raw) return { fs: fs, data: out, frames: frames };
+    this._tbG = this._tbG || {}; const gk = 'v5-' + L;
+    if (!this._tbG[gk]) { const ref = this.tubeRender(() => ({ lips: 1, vel: 0, tongue: 0.5, f0: L < 10 ? 3000 : 140, amp: 1, pure: L < 10 }), 0.3, true, L).data; let pk = 0; for (let k = Math.floor(ref.length / 3); k < ref.length; k++) pk = Math.max(pk, Math.abs(ref[k])); this._tbG[gk] = pk > 0 ? (L < 10 ? 0.16 : 0.28) / pk : 1; }
+    const g = this._tbG[gk]; for (let k = 0; k < n; k++) out[k] = 0.8 * Math.tanh(out[k] * g / 0.8);
+    return { fs: fs, data: out, frames: frames };
+  }
+  tubeDraw(oral, nas) {
+    const cv = document.getElementById('tubeCanvas'); if (!cv) return;
+    const dpr = window.devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight; if (!W) return;
+    if (cv.width !== Math.round(W * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
+    const x = cv.getContext('2d'); x.setTransform(dpr, 0, 0, dpr, 0, 0); x.clearRect(0, 0, W, H);
+    const N = oral.length, M = nas.length, J = 20, pad = 46, sw = (W - pad * 2) / N, k = 11;
+    const omid = H * 0.66, nmid = H * 0.25;
+    const tube = (areas, x0, step, mid, scale, fill, edge) => {
+      const pts = areas.map((A, i) => [x0 + (i + 0.5) * step, Math.max(0.6, Math.sqrt(A) * k * scale)]);
+      const path = (sign) => { x.moveTo(x0, mid + sign * pts[0][1]); pts.forEach((p, i) => { const nx = i < pts.length - 1 ? (p[0] + pts[i + 1][0]) / 2 : x0 + areas.length * step; const ny = i < pts.length - 1 ? mid + sign * (p[1] + pts[i + 1][1]) / 2 : mid + sign * p[1]; x.quadraticCurveTo(p[0], mid + sign * p[1], nx, ny); }); };
+      x.beginPath(); path(-1); for (let i = pts.length - 1; i >= 0; i--) x.lineTo(pts[i][0], mid + pts[i][1]); x.lineTo(x0, mid + pts[0][1]); x.closePath();
+      x.fillStyle = fill; x.fill();
+      x.beginPath(); path(-1); x.strokeStyle = edge; x.lineWidth = 1.5; x.stroke(); x.beginPath(); path(1); x.stroke();
+      x.strokeStyle = 'rgba(253,246,233,.22)'; x.lineWidth = 0.75;
+      for (let i = 1; i < areas.length; i++) { const r = Math.min(pts[i - 1][1], pts[i][1]); const xx = x0 + i * step; x.beginPath(); x.moveTo(xx, mid - r + 1); x.lineTo(xx, mid + r - 1); x.stroke(); }
+      return pts;
+    };
+    const op = tube(oral, pad, sw, omid, 1, '#5C7247', '#2E3B22');
+    // lips highlight
+    { const r = Math.max(1.5, Math.sqrt(oral[N - 1]) * k); x.fillStyle = '#B06A4E'; x.fillRect(W - pad - 3, omid - r - 2, 6, r * 2 + 4); }
+    // nasal branch
+    const nx0 = pad + (J + 1) * sw, nsw = (W - pad - nx0) / M;
+    const np = tube(nas.map((v, j) => j === 0 ? Math.max(v, 1e-4) : v), nx0, nsw, nmid, 0.75, '#8FC39C', '#3F7A4D');
+    // velum valve: connector whose width follows the port area
+    const port = Math.sqrt(Math.max(nas[0], 1e-4)) * k * 0.75, top = omid - op[J][1], bot = nmid + np[0][1];
+    x.fillStyle = nas[0] > 0.02 ? 'rgba(237,206,118,.9)' : 'rgba(185,172,150,.5)';
+    x.fillRect(nx0 - Math.max(1, port), bot, Math.max(2, port * 2), Math.max(0, top - bot));
+    x.strokeStyle = '#B9AC96'; x.setLineDash([3, 3]); x.beginPath(); x.moveTo(nx0, bot); x.lineTo(nx0, top); x.stroke(); x.setLineDash([]);
+    x.fillStyle = '#75685A'; x.font = '11px Roboto, sans-serif'; x.textAlign = 'left';
+    x.fillText('glottis', pad - 2, H - 8); x.textAlign = 'right'; x.fillText('lips', W - pad + 4, H - 8); x.fillText('nostrils', W - pad + 4, nmid - 18);
+    x.textAlign = 'right'; x.fillText(nas[0] > 0.02 ? 'velum open' : 'velum shut', nx0 - 10, (top + bot) / 2 + 4);
+    x.fillStyle = '#B9AC96'; x.font = '10px Roboto, sans-serif'; x.fillText('44 slices', pad + (J / 2) * sw, omid - Math.max(...op.slice(0, J).map((p) => p[1])) - 8);
+  }
+  tubePlay(sched, dur, note, Lcm) {
+    const ac = this.ctx(); if (!ac) return;
+    const r = this.tubeRender(sched, dur, false, Lcm);
+    const buf = ac.createBuffer(1, r.data.length, r.fs); buf.getChannelData(0).set(r.data);
+    const src = ac.createBufferSource(); src.buffer = buf; src.connect(ac.destination);
+    const t0 = ac.currentTime + 0.05; src.start(t0);
+    const fr = r.frames; let i = 0;
+    const tick = () => { const t = ac.currentTime - t0; while (i < fr.length - 1 && fr[i + 1].t <= t) i++; if (t >= 0) { const a = fr[i], b2 = fr[Math.min(i + 1, fr.length - 1)], w = b2.t > a.t ? Math.min(1, Math.max(0, (t - a.t) / (b2.t - a.t))) : 0; this.tubeDraw(a.oral.map((v, q) => v + w * (b2.oral[q] - v)), a.nas.map((v, q) => v + w * (b2.nas[q] - v))); } if (t < dur) requestAnimationFrame(tick); else this._tbAnim = 0; };
+    this._tbAnim = 1; requestAnimationFrame(tick);
+    if (note) this.setState({ tbNote: note });
+  }
+  playChord(freqs) {
+    const ac = this.ctx(); if (!ac) return;
+    const t = ac.currentTime + 0.02;
+    freqs.forEach((f) => {
+      const o = ac.createOscillator(); o.type = 'triangle'; o.frequency.value = f;
+      const g = ac.createGain();
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.09, t + 0.04); g.gain.exponentialRampToValueAtTime(0.0008, t + 1.6);
+      o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + 1.7);
+    });
+  }
+  wlinks(w) {
+    const out = w.links.map((l) => ({ t: l[0], h: l[1], i: /youtube|spotify|apple|bandcamp|podcast|trailer|video|soundcloud/i.test(l[0]) ? '▶' : '↗', b: '#7A6146', c: '#6A5440' }));
+    const ask = (what) => ({ t: 'request ' + what, h: 'mailto:isabelletsengmusic@gmail.com?subject=' + encodeURIComponent((what === 'score' ? 'Score request: ' : 'Recording request: ') + w.title), i: '✉', b: '#465A33', c: '#465A33' });
+    if (w.reqRec) out.push(ask('recording'));
+    if (w.cat !== 'stage' && w.id !== 'analog') out.push(ask('score'));
+    return out;
+  }
+  uptoData() { return [["Jan 2027", "music", "analog. — world premiere", "Composers Now Second Stage commission, premiering at the Americas Society in New York (Fri, Jan 15, 2027, 7 pm), written for flute, clarinet, trumpet, percussion with bolanggu, marimba, violin and cello.", [["Event & RSVP", "https://www.as-coa.org/events/composers-now-second-stage-commissions"], ["Composers Now", "https://www.composersnow.org/news/announcing-second-stage-2026-commissioned-composers"]]], ["Fall 2026", "music", "Forest of Animals", "An instrument design for an accordion whose bellows act as shared lungs for artificial animal voices: songbird, cat, frog and owl.", []], ["Fall 2026", "music", "Princeton University Orchestra", "Violin in the fall concerts at Richardson Auditorium, October 9–10 and November 20–21, 2026.", []], ["2026", "econ", "Competition and the Cost of Supplying AI", "Senior thesis working paper advised by Professor Atif Mian. How much can AI suppliers collect when buyers have cheaper alternatives? Where a cheaper model is worth using, a frontier developer can charge a premium only to the extent that its better result reduces the buyer’s expected costs of checking and repair. Aggregating these price limits bounds supplier revenue and identifies the pricing power needed to cover the annual cost of AI infrastructure in 2030.", [["Request a copy", "mailto:isabelletseng@princeton.edu?subject=Request%20a%20copy%3A%20Competition%20and%20the%20Cost%20of%20Supplying%20AI"]]], ["2026", "econ", "Federal Reserve Bank of New York", "Research intern in Labor and Product Markets.", []], ["2026", "econ", "Compute–supervision tradeoffs in RLVR", "Workshop paper at ICML 2026 with R. Mitsuhashi, P. Chen, J. Cekinmez and A. J. Wu.", [["Read on arXiv", "https://arxiv.org/abs/2605.25252"]], "Reinforcement learning"], ["Mar 2026", "music", "Gianni Schicchi — Princeton Opera Company", "As Assistant Music Director, prepared the transcription for the company’s production at Richardson Auditorium, March 27–28, 2026.", []], ["Mar 2026", "econ", "U.S. battery industry cuts losses", "Dallas Fed Economics article with M. Plante, K. Patel and A. Abimbola, covered by Fort Worth Inc. and WBUR Here & Now.", [["Read on dallasfed.org", "https://www.dallasfed.org/research/economics/2026/0303"]]], ["Mar 2026", "music", "Dies Irae with Patricia Kopatchinskaja", "Performed at the Princeton University Chapel, alongside the Bach Birthday Concert later that week.", [["Event page", "https://concerts.princeton.edu/events/25-26-dies-irae-patkop/"]]], ["Nov 2025", "music", "The Cunning Little Vixen", "Royal College of Music Opera Studio production at the Britten Theatre, London.", []], ["Oct 2025", "econ", "Rush for U.S. lithium production", "Dallas Fed Economics article with M. Plante, covered by Business Insider, Fortune, the Financial Times and others.", [["Read on dallasfed.org", "https://www.dallasfed.org/research/economics/2025/1014-plante-lithium"]]], ["2025", "music", "Jouska — Sounds of US (postponed)", "Commissioned by Jennifer Koh and the ARCO Collaborative for the Sounds of US festival; the performance has been postponed.", [["Sounds of US", "https://www.kennedy-center.org/whats-on/festivals-series/sounds-of-us/"]]], ["2025", "econ", "Federal Reserve Bank of Dallas", "Research intern in Energy, working with Dr. Michael Plante.", []], ["2025–26", "music", "Theater and film", "Music for the play Rhinoceros in Love and a score for the film Networking.", []]]; }
+
+  sealed() { return []; }
+  b64(u) { let s = ''; u = new Uint8Array(u); for (let i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
+  unb64(t) { const s = atob(t); const u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return u; }
+  async skey(pass, salt) {
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), 'PBKDF2', false, ['deriveKey']);
+    return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: salt, iterations: 600000, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+  }
+  async sUnlock() {
+    const s = this.state || {}; const pass = s.spw || ''; const list = this.sealed();
+    if (!pass) { this.setState({ serr: 'type the passphrase first.' }); return; }
+    if (!list.length) { this.setState({ serr: 'nothing has been sealed here yet.' }); return; }
+    this.setState({ sbusy: 1, serr: '' });
+    const out = [];
+    for (const x of list) {
+      try {
+        const k = await this.skey(pass, this.unb64(x.s));
+        const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: this.unb64(x.i) }, k, this.unb64(x.c));
+        out.push(JSON.parse(new TextDecoder().decode(pt)));
+      } catch (e) { }
+    }
+    if (!out.length) { this.setState({ sbusy: 0, serr: 'wrong passphrase. nothing happened.', spw: '' }); return; }
+    this.setState({ sbusy: 0, sopen: out, spw: '', serr: '' });
+  }
+  async sSeal() {
+    const s = this.state || {};
+    if (!s.swp || !(s.swb || '').trim()) { this.setState({ sout: '', scop: 'copy' }); return; }
+    const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+    const k = await this.skey(s.swp, salt);
+    const body = JSON.stringify({ d: s.swd || '', t: s.swt || '', b: s.swb });
+    const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, k, new TextEncoder().encode(body));
+    this.setState({ sout: JSON.stringify({ v: 1, s: this.b64(salt), i: this.b64(iv), c: this.b64(ct) }), scop: 'copy sealed block' });
+  }
+  secretVals() {
+    const s = this.state || {};
+    if (this._seal == null) this._seal = typeof location !== 'undefined' && /seal/.test(location.hash || '');
+    if (!this._noise) { const r = (typeof crypto !== 'undefined' && crypto.getRandomValues) ? crypto.getRandomValues(new Uint8Array(270)) : new Uint8Array(270).map(() => Math.random() * 256); this._noise = this.b64(r).replace(/(.{48})/g, '$1\n').trim(); }
+    const n = this.sealed().length, open = Array.isArray(s.sopen);
+    return {
+      status: open ? 'unsealed · ' + s.sopen.length + (s.sopen.length === 1 ? ' entry' : ' entries') : (s.sbusy ? 'deriving key…' : 'sealed · ' + n + (n === 1 ? ' entry' : ' entries') + ' · AES-256-GCM'),
+      locked: !open, open: open, noise: this._noise,
+      lockText: 'Encrypted in the browser with AES-256-GCM; the key is stretched from a passphrase with 600,000 rounds of PBKDF2-SHA-256. Without the passphrase, the text above is all anyone gets.',
+      pw: s.spw || '', setPw: (e) => this.setState({ spw: e.target.value }),
+      key: (e) => { if (e.key === 'Enter') this.sUnlock(); }, unlock: () => this.sUnlock(), btn: s.sbusy ? '…' : 'unlock', err: s.serr || '',
+      entries: open ? s.sopen.map((x) => ({ d: x.d || '', t: x.t || '', ps: String(x.b || '').split(/\n\s*\n/).map((p) => ({ p: p.trim() })).filter((p) => p.p) })) : [],
+      lock: () => this.setState({ sopen: null, serr: '' }),
+      seal: !!this._seal, wd: s.swd || '', wt: s.swt || '', wb: s.swb || '', wp: s.swp || '',
+      setWd: (e) => this.setState({ swd: e.target.value }), setWt: (e) => this.setState({ swt: e.target.value }), setWb: (e) => this.setState({ swb: e.target.value }), setWp: (e) => this.setState({ swp: e.target.value }),
+      doSeal: () => this.sSeal(), hasOut: !!s.sout, out: s.sout || '', copied: s.scop || 'copy sealed block',
+      copy: () => { try { navigator.clipboard.writeText(s.sout || ''); this.setState({ scop: 'copied ✓' }); } catch (e) { } }
+    };
+  }
+  upChips() {
+    const s = this.state || {}; const f = s.uf || 'all';
+    return [['all', 'All'], ['econ', 'Research'], ['music', 'Music'], ['secret', '(very secret blog)']].map((c) => { const sec = c[0] === 'secret'; return { label: c[1], on: f === c[0] ? 'true' : 'false', bg: f === c[0] ? '#2E3B22' : '#FBFDF8', fg: f === c[0] ? (sec ? '#EDCE76' : '#FDF6E9') : '#2E3B22', bd: sec ? '1px dashed #2E3B22' : '1px solid #2E3B22', ff: sec ? "'Roboto Mono', ui-monospace, monospace" : 'inherit', pick: () => this.setState({ uf: c[0] }) }; });
+  }
+  uptoVals(goEcon, goMusic) {
+    const s = this.state || {}; const f = s.uf || 'all'; const op = s.uo != null ? s.uo : -1;
+    return this.uptoData().map((d, i) => ({ d, i })).filter((x) => f !== 'secret' && (f === 'all' || x.d[1] === f)).map(({ d, i }) => {
+      const isOpen = op === i, econ = d[1] === 'econ';
+      return { when: d[0], tagl: d[5] || (econ ? 'Research' : 'Music'), c: econ ? '#465A33' : '#7A6146', title: d[2], text: d[3],
+        links: d[4].map((l) => ({ t: l[0], h: l[1] })), open: isOpen, exp: isOpen ? 'true' : 'false', sign: isOpen ? '−' : '+',
+        bg: isOpen ? '#FBFDF8' : 'transparent', side: econ ? 'research' : 'music', go: econ ? goEcon : goMusic, href: /^Forest of Animals/.test(d[2]) ? '#forest' : '#work',
+        toggle: () => this.setState({ uo: isOpen ? -1 : i }) };
+    });
+  }
+  works() {
+    return [{"id": "analog", "title": "analog.", "year": "2026", "cat": "chamber", "instr": "for flute, clarinet, trumpet, percussion (incl. bolanggu), marimba, violin and cello", "dur": "", "note": "", "cn": "", "rec": "Composers Now 2026 Second Stage Commission · world premiere Fri, Jan 15, 2027, 7 pm, Americas Society, New York", "perf": "", "links": [["event & RSVP", "https://www.as-coa.org/events/composers-now-second-stage-commissions"], ["Composers Now", "https://www.composersnow.org/news/announcing-second-stage-2026-commissioned-composers"]]}, {"id": "schicchi", "title": "Gianni Schicchi (Puccini)", "cn": "", "year": "2026", "cat": "stage", "instr": "transcription · as Assistant Music Director, Princeton Opera Company", "dur": "", "note": "", "rec": "", "perf": "Princeton Opera Company · staged by David Kellett, conducted by Yizhe Sun · Mar 27–28, 2026, Richardson Auditorium", "links": []}, {"dur": "", "note": "", "rec": "", "perf": "", "links": [], "cn": "恋爱的犀牛", "id": "rhino", "title": "Rhinoceros in Love", "year": "2025–26", "cat": "stage", "instr": "theater music · after Liao Yimei’s play"}, {"dur": "", "note": "", "rec": "", "perf": "", "links": [], "cn": "", "id": "networking", "title": "Networking", "year": "2025–26", "cat": "stage", "instr": "film score"}, {"id": "hall", "title": "Those Down the Hall", "year": "2025", "cat": "chamber", "instr": "for wind quintet and piano", "dur": "~13′15″", "note": "Those Down the Hall was composed Summer 2025, inspired by my first experience moving into a new apartment and the unfamiliar rhythms, sounds, and emotions that came with that transition. The piece reflects the process of departing a former place and identity, parallel to each movement’s inspiration and eventual derailment from traditional and familiar form: prelude, sarabande, and fugue. The piece takes the listener through my emotional adventure moving, encountering the mystery of new surroundings, and confronting the inescapable presence of life just beyond the walls.\n\nI. “Goodbye and Hello” serves as both a departure and an arrival. It draws on bygone themes and gestures from a previous musical and personal world, reintroduced and reshaped in a new context. The fluid, unfolding nature of the prelude reflects the overlapping emotions of leaving familiar habits behind while stepping into an unfamiliar world.\n\nII. “Enigma” explores the mystery of coexisting beside an unspecified number of neighbor(s). Seeing the trailing shadows of these neighbors walk into that door with various countenances and gaits, I can only piece together fragments of their lives. The piece utilizes a slower, more deliberate pacing that also mirrors a sarabande’s traditional gravity, while disjointed motifs and subtle harmonic shifts suggest listening, wondering, and observing without ever fully understanding the happenstances down the hall.\n\nIII. “Noise Complaint” is driven by persistent rhythmic figures and tightly woven contrapuntal lines. The fugal inspiration reinforces a sense of relentless motion, with motifs entering and re-entering like the repeated banging and sonic interruptions of daily life. The intense Shostakovichian irritation erupts at its cumulation into a veiled solace, with faint traces of what came before—a reminder that those down the hall could be your descent into where the wild things are, or maybe it’s all in your head…", "cn": "", "rec": "", "perf": "", "links": [], "reqRec": true}, {"id": "agave", "title": "From the Agave", "year": "2025", "cat": "chamber", "instr": "for violin and piano", "dur": "~11′15″", "note": "", "cn": "", "rec": "", "perf": "", "links": [], "audio": "assets/1d80f0816b1d783c7b527f7296aff217.mp4", "audLabel": "recording (2024 version)"}, {"id": "jouska", "title": "Jouska", "year": "2025", "cat": "chamber", "instr": "for violin and cello", "dur": "~3′", "rec": "Commissioned by Jenny Koh and the ARCO Collaborative", "note": "Jouska was written Winter 2025 for a commission from Jenny Koh and the ARCO Collaborative. The title refers to “a hypothetical conversation”, and the piece explores the shifting interaction between imagined dialogue and lived reality. Through its textures and the interaction between voices, you may hear semblances of speech; through its tonal language, the subtle pushes and pulls of dissonance evoke the unresolved anxiety—and lingering hope—of the conversations we choose to rehearse in our minds.\n\nSuch imagined dialogues can easily spiral inward, looping endlessly without resolution—a familiar trap in moments of doubt or anticipation. But the piece resists that spiral: instead of circling back on itself, it presses forward, leaning towards clarity and connection. In doing so, it offers an optimistic beacon of hope for what lies ahead.", "cn": "", "perf": "", "links": [["Kennedy Center · Sounds of US", "https://www.kennedy-center.org/whats-on/festivals-series/sounds-of-us/"], ["Jennifer Koh", "https://jenniferkoh.com/"]], "reqRec": true}, {"id": "lagidium", "title": "Lagidium", "year": "2024", "cat": "chamber", "instr": "for horn and piano", "dur": "~6′40″", "note": "Lagidium was written Fall 2024. It was inspired by a nature documentary featuring the viscacha, an endangered, grey-brown rodent species with short forelimbs, long hindlimbs, and a long bushy tail that lives in the mountains. Lagidium (the mountain viscacha genus) was first observed in 2005 in southern Ecuador, and has since been found in Peru, Bolivia, Chile, and Western Argentina. Known for its lethargic look and nonaggressive and gregarious nature, Lagidium is a tribute to the animal.\n\nThe piece is a musical documentary, outlining an average day of a viscacha – occasionally lively, but mostly grooming, sunning, and feeding on grass. Their habitat, the deep rock crevices and narrow stony tunnels of high mountains and their gait, is outlined from the horn’s line, with beautiful melodic outlines.", "cn": "", "rec": "", "perf": "", "links": [], "reqRec": true}, {"id": "psith", "title": "Psithurism", "year": "2024", "cat": "chamber", "instr": "for viola and harp", "dur": "~7′", "note": "Psithurism was written Winter 2024, inspired by a midnight walk, and the “psithurism” swirling around me. The word “psithurism” means “a rustling or whispering sound, such as leaves in the wind”. This piece is not traditional music nor disorganized sound. It is an abstract medium in between simply sounds and music—the aural manifestation of mood.\n\nThe audience should listen for the creeping in of the night in the beginning of the piece, then the active yet quiet bustle of the nocturnal animals, and the peaceful exit of the night, with the slight rustle of leaves from the wind. I utilize multiple techniques to achieve such a sound, such as prés de la table (PDLT) for a more muted sound and bisbigliando for a fluttering, rustling sound on the harp, or tremolo, the usage of the mute, and sul tasto on the viola for various timbre.", "cn": "", "rec": "", "perf": "", "links": [], "reqRec": true}, {"id": "siren", "title": "Siren", "year": "2024", "cat": "solo", "instr": "for piano", "dur": "~4′30″", "note": "", "cn": "", "rec": "", "perf": "", "links": []}, {"dur": "", "note": "", "rec": "Commissioned by Princeton Chinese Theater, as Composer-in-Residence · premiered April 26, 2024", "perf": "", "links": [], "cn": "棋王", "id": "chess", "title": "Chess King", "year": "2024", "cat": "stage", "instr": "theater music for Princeton Chinese Theater"}, {"id": "bumber", "title": "Bumbershoot", "year": "2023", "cat": "chamber", "instr": "for flute, clarinet, piano, violin and cello", "dur": "~5′30″", "rec": "Written for Luna Composition Lab · featured on ASCAP’s New Music Friday Spotify playlist (Sept 2023)", "perf": "Alice Jones, flute · Emmalie Tello, clarinet · Erika Dohi, piano · Leah Asher, violin · Meaghan Burke, cello", "links": [["Luna Composition Lab", "https://lunacompositionlab.org/?p=775"], ["YouTube", "https://www.youtube.com/watch?v=zCzpy_G6Ba4"], ["Spotify", "https://open.spotify.com/track/4QAeKSRfJtupPOmDcNTl7y"], ["Apple Music", "https://music.apple.com/us/album/bumbershoot/1706369231?i=1706369234"], ["NEW MOONS album", "https://lunacompositionlab.bandcamp.com/album/new-moons-i-music-from-luna-composition-lab-2023"]], "note": "Bumbershoot was written Spring 2023 for Luna Composition Lab, inspired by the frequent changes of weather in Florida and the changing sky perspective from under an umbrella. From the gloomy void before rain, to the rain showers amidst wind, to the blazing sun that comes out after, my piece experiments with fading and emerging textures to highlight each portion of the piece.\n\nThe audience should listen for the presence of wind with the rain and the insistency of the sun. Amidst the pitter-patter of the rain, the flute and clarinet swirl up with nothing but air, and in the blazing sun, each instrument sustains notes, cumulating upon each other to make blocks of ever-present sound. The use of extended techniques here should imitate timbres we usually just find in nature and color the landscape more clearly.", "cn": ""}, {"id": "happy", "title": "[happy].", "year": "2023", "cat": "chamber", "instr": "for flute quartet (3 flutes, alto flute)", "dur": "~6′30″", "perf": "Jessica Shand, flute", "note": "[happy]. was written Summer 2023 as a part of Quokka, inspired by the always-smiling trait of the quokka that make it “the happiest animal on Earth”.\n\nAlthough the cute animal may bring happiness to many, it is not smiling of joy, but rather survival. Smiling, for quokkas, is a survival mechanism to induce panting in the immense heat of Australia. Similar to a fool in medieval times, the joy brought to many veils the harshness of conditions.\n\nA musical documentary, the audience should listen for a continual presence of satire and irony, and hopefully walk away with a cool new fact in tow about quokkas as well as new thoughts about how things may not always be as simple as they appear.", "cn": "", "rec": "Written for the Flute New Music Consortium Call for Scores · part of the Quokka series", "links": [["Flute New Music Consortium", "https://flutenewmusicconsortium.com"]], "reqRec": true}, {"id": "bone", "title": "White Bone", "cn": "三打白骨精", "year": "2023", "cat": "orchestra", "instr": "for orchestra", "dur": "~10′", "perf": "Florida Symphony Youth Orchestras", "note": "White Bone was written in Spring 2023 for the Florida Symphony Youth Orchestras, inspired by the Tribulation of the White Bone Spirit (三打白骨精) in the broader setting of the popular Chinese novel Journey to the West (西遊記)—the legendary voyage of Monkey King Sun Wukong (孫悟空) and his master, the monk (唐三藏), in their journey to enlightenment.\n\nThe audience should listen for the contrasting voices of the shape-shifting white bone spirit and other characters on the voyage such as the pig (豬八戒), created through solo instrument features, as well as motivic shifts through harmonic and rhythmic setting.", "rec": "Written for the Florida Symphony Youth Orchestras", "links": [["Florida Symphony Youth Orchestras", "https://www.fsyo.org/"]], "reqRec": true}, {"id": "gardy", "title": "Gardyloo", "year": "2023", "cat": "solo", "instr": "for piano", "dur": "~5′45″", "rec": "2023 Winner, ASCAP Morton Gould Young Composer Awards · performed at Boston University Tanglewood Institute faculty concerts, summer 2023", "perf": "Thomas Weaver, piano", "links": [["ASCAP announcement", "https://newmusicusa.org/nmbx/2023-ascap-foundation-morton-gould-young-composer-awards-announced/"]], "note": "Gardyloo was written Winter 2023, inspired by the mounds of trash I see on the streets of New York City in the summers. The word “gardyloo” originated from Scotland as a warning for pedestrians when slops were about to be thrown from an upstairs window—similar to a yelling of timber—but with trash.\n\nThe piece follows the evolution of trash. In the first movement, portraying the phantosmia, or olfactory hallucination, from seeing a pile of trash that seems to emanate an odor, but does not definitively stink, the “con rubato” attempts to capture the lazy heat of a summer day, where all smells are more prevalent than usual. In the second, I present the point of view of a pedestrian hearing a shout of “gardyloo!” from above. In a paranoiac angst, pedestrians wander below, yet worry to aim their heads up at the sky with the risk of trash landing straight on their faces. After the trash lands, the third movement shows the festering of the trash stew on the sidewalk. In soaking chords, the overtones fester in the un-ending pedal. Finally, the fourth movement moves to the sloshing of trash and scurrying of rats.", "cn": "", "yt": "https://www.youtube.com/watch?v=qwt4IVTLV_c", "ytImg": "assets/14f39f1e2d8f6c2dac4a723184c15073.jpg", "ytLabel": "Tanglewood premiere, Thomas Weaver, piano"}, {"id": "tams", "title": "Travelers Among Mountains and Streams", "cn": "谿山行旅", "year": "2022", "cat": "solo", "instr": "for solo guqin", "dur": "", "note": "", "rec": "", "perf": "", "links": []}, {"id": "utopia", "title": "The Utopia", "year": "2022", "cat": "chamber", "instr": "for brass quintet (2 trumpets, horn, trombone, tuba)", "dur": "~4′", "note": "“It was a bright cold day in April, and the clocks were striking thirteen.” The piece starts like how the book 1984 by George Orwell starts — in clockwork — lively, yet rigid.\n\nJust how the thirteenth stroke of a clock symbolizes a need for change, just following the thirteenth measure of the piece, change happens. In expanding the tonal bank, flaws within this rigid system are seen. The interchanges between tonal and alien notes to the tonal harmony, as well as the frequent mutations, highlight an eccentric aspect of The Utopia, illustrating how utopia actually quite literally means not “perfect world”, as frequently misidentified as the eu-topia in Greek, but rather “no world”. The adventure lies primarily in the story told through the exploration of the flaws of The Utopia.", "cn": "", "rec": "", "perf": "", "links": [], "audio": "assets/b828e9e637531253ed7870b246023070.mp4", "audLabel": "recording"}, {"id": "ring", "title": "Ringlorn", "year": "2021", "cat": "chamber", "instr": "for violin and cello", "dur": "~9′30″", "rec": "2022 Honorable Mention, ASCAP Morton Gould Young Composer Awards · 2024 Winner, E4TT Call for Scores", "perf": "Alex Zhou, violin · Nathan Le, cello · Ensemble for These Times (2024)", "links": [["E4TT podcast on Ringlorn", "https://www.buzzsprout.com/1903729/episodes/16550212"], ["ASCAP 2022 announcement", "https://newmusicusa.org/nmbx/2022-ascap-foundation-morton-gould-awards-announced/"], ["E4TT live recording, mvt. II (SoundCloud)", "https://soundcloud.com/e4tt/isabelle-tseng-ringlord-movement-ii"], ["E4TT Quest trailer (YouTube)", "https://www.youtube.com/watch?v=9uJ2uRfnR7c"]], "note": "Ringlorn was written Summer 2021. The word ringlorn originates from the Dictionary of Obscure Sorrows, where it’s defined as an adjective, meaning, “the wish that the modern world felt as epic as the one depicted in old stories and folktales – a place of tragedy and transcendence, of oaths and omens and fates, where everyday life felt like a quest for glory…”.\n\nBoth movements move to present this emotional mood. The first movement, more explosive in sound, presents one’s interpretation of epic events, while the second movement, more lyrical in sound, presents one’s dream and wish that everyday life felt like a quest for glory.", "cn": "", "audio": "assets/f28170d8f1034d97eaa2a08dcecddb16.mp4", "audLabel": "Alex Zhou, violin · Nathan Le, cello"}, {"id": "shelley", "title": "The Grave of Shelley", "year": "2021", "cat": "chamber", "instr": "for solo bass and piano", "dur": "~4′15″", "note": "The Grave of Shelley was written Summer 2021, inspired by Oscar Wilde’s poem, The Grave of Shelley. The piece follows Wilde’s words, where Shelley, the poet in which Wilde is honoring, is not fully at peace. In metaphors, we hear about the grand power Shelley holds. Around the half-way point in the score, we hear a descent into the grave and the eerie echo of Shelley and Wilde’s words to him.", "cn": "", "rec": "", "perf": "", "links": [], "reqRec": true}, {"id": "scream", "title": "The Scream", "year": "2021", "cat": "solo", "instr": "for solo piano", "dur": "~2′", "note": "The Scream was written Spring 2021, inspired by Edvard Munch’s world-renowned painting, The Scream. Using continually distorted, yet similar material, the piece follows a moment of Munch’s day, and gradual decline in sanity and descent into madness, described in a journal entry written by Munch on January 22, 1892.\n\n“I was walking along a path with two friends – the sun was setting – suddenly the sky turned bloody red – I stopped, felt exhausted, and leaned on the fence – there was blood and tongues of fire above the blue-black fjord and the city – my friends walked on, and I stood there trembling with anxiety – and I sensed an infinite scream passing through nature.”\n— Edvard Munch, journal entry (1/22/1892)", "cn": "", "rec": "", "perf": "", "links": [], "audio": "assets/d6c9c7ddf97f116cc12549ebc93f84f3.mp4", "audLabel": "recording"}];
+  }
+  musicVals() {
+    const s = this.state || {};
+    const P = this.presets();
+    const kind = s.kind || 'bird';
+    const f0 = s.f0 != null ? s.f0 : P[kind].f0;
+    const L = s.L != null ? s.L : P[kind].L;
+    const c = 343;
+    const F = [1, 3, 5].map((m) => (m * c) / (4 * L / 100));
+    const H = (f) => {
+      let h = 0.06;
+      F.forEach((Fj) => { const bw = 0.12 * Fj + 60; h += 1 / (1 + Math.pow((f - Fj) / bw, 2)); });
+      return h;
+    };
+    // source spectrum per voice, matching what play voice actually uses
+    const srcAmp = (n) => kind === 'bird' ? ([1, 0.3, 0.12, 0.05, 0.02][n - 1] || 0) : (kind === 'owl' ? (n % 2 ? 1 / (n * n) : 0) : 1 / n);
+    const FMAX = 8000, DB0 = -40, DB1 = 8, pct = (db) => Math.max(0, Math.min(100, (db - DB0) / (DB1 - DB0) * 100));
+    const dB = (v) => 20 * Math.log10(Math.max(v, 1e-6));
+    const harms = []; const ref = 2.2;
+    for (let n = 1; n * f0 <= FMAX && n <= 60; n++) { const f = n * f0, a = srcAmp(n) * H(f) / ref; if (a <= 0) continue; const d = dB(a); harms.push({ x: (f / FMAX * 100) + '%', h: Math.max(pct(d), 0.8) + '%', bg: d > -8 ? '#7A6146' : d > -20 ? '#71AF7D' : '#EDCE76' }); }
+    const hcurve = []; for (let i = 0; i < 100; i++) { const f = (i + 0.5) / 100 * FMAX; hcurve.push({ x: i + '%', h: pct(dB(H(f) / ref)) + '%' }); }
+    const fmarks = F.filter((Fj) => Fj < FMAX).map((Fj, i) => ({ x: (Fj / FMAX * 100) + '%', t: 'F' + (i + 1) }));
+    const fticks = [0, 2, 4, 6, 8].map((k) => ({ x: (k / 8 * 100) + '%', t: k ? k + ' kHz' : '0', tx: k === 0 ? '0' : (k === 8 ? '-100%' : '-50%') }));
+    const code =
+      '>>> f_n = n · ' + Math.round(f0) + ' Hz\n' +
+      '>>> F1 = c / 4L = 343 / (4 · ' + (L / 100).toFixed(3) + ') = ' + Math.round(F[0]) + ' Hz\n' +
+      '>>> F2, F3 = ' + Math.round(F[1]) + ', ' + Math.round(F[2]) + ' Hz\n' +
+      '# the filter reshapes harmonics; their spacing stays ' + Math.round(f0) + ' Hz';
+    const animals = Object.keys(P).map((k) => ({
+      label: P[k].label, on: k === kind ? 'true' : 'false',
+      bg: k === kind ? '#7A6146' : '#FBFDF8', fg: k === kind ? '#FDF6E9' : '#7A6146',
+      pick: () => this.setState({ kind: k, f0: P[k].f0, L: P[k].L })
+    }));
+
+    const COLL = {
+      maj7: { label: 'Cmaj7 · C–E–G–B', pcs: [0, 4, 7, 11], nm: ['C', 'E', 'G', 'B'] },
+      dom7: { label: 'C7 · C–E–G–B♭', pcs: [0, 4, 7, 10], nm: ['C', 'E', 'G', 'B♭'] },
+      min7: { label: 'Cm7 · C–E♭–G–B♭', pcs: [0, 3, 7, 10], nm: ['C', 'E♭', 'G', 'B♭'] }
+    };
+    const ck = s.coll || 'maj7', CO = COLL[ck], sh = s.shift || 0;
+    const BASE = [0, 2, 5, 7];
+    const idx = BASE.map((i) => i + sh);
+    const midiOf = (i) => 48 + 12 * Math.floor(i / 4) + CO.pcs[((i % 4) + 4) % 4];
+    const mo2 = (CO2, i) => 48 + 12 * Math.floor(i / 4) + CO2.pcs[((i % 4) + 4) % 4];
+    const nameOf = (i) => CO.nm[((i % 4) + 4) % 4] + (3 + Math.floor(i / 4));
+    const hz = (m) => 440 * Math.pow(2, (m - 69) / 12);
+    const mids = idx.map(midiOf), freqs = mids.map(hz);
+    const lo = Math.log2(hz(43)), hi = Math.log2(hz(84));
+    const pianoLab = [48, 60, 72, 84].map((m, i) => ({ t: 'C' + (3 + i), x: ((Math.log2(hz(m)) - lo) / (hi - lo)) * 96 + 2 + '%' }));
+    const dots = freqs.map((f) => ({ x: ((Math.log2(f) - lo) / (hi - lo)) * 96 + 2 + '%' }));
+    const RX = (i) => 3 + (i + 2) * (94 / 14);
+    const rungs = Array.from({ length: 15 }, (_, j) => { const i = j - 2; const on = idx.indexOf(i) >= 0; return { x: RX(i) + '%', name: nameOf(i), sz: on ? '18px' : '11px', bg: on ? '#465A33' : '#FBFDF8', bd: on ? '#465A33' : '#B9AC96', fg: on ? '#2E3B22' : '#B9AC96', fw: on ? '600' : '400' }; });
+    const gaps = idx.slice(1).map((q, k) => { const p = idx[k]; return { l: RX(p) + '%', w: (RX(q) - RX(p)) + '%', c: (RX(p) + RX(q)) / 2 + '%', n: q - p }; });
+    const semiGaps = mids.slice(1).map((m, k) => m - mids[k]);
+    const go = (k, c2) => { const nk = Math.max(-2, Math.min(5, k)); const st = { shift: nk }; if (c2) st.coll = c2; this.setState(st);
+      const CO2 = COLL[c2 || ck]; const f2 = BASE.map((i) => i + nk).map((i) => hz(mo2(CO2, i))); this.playChord(f2); };
+    const colls = Object.keys(COLL).map((k) => ({ label: COLL[k].label, on: k === ck ? 'true' : 'false', bg: k === ck ? '#2E3B22' : '#FBFDF8', fg: k === ck ? '#FDF6E9' : '#2E3B22', pick: () => go(sh, k) }));
+    const stepWord = sh === 0 ? 'starting voicing' : (sh === 4 ? 'four steps up: the same chord, an octave higher' : Math.abs(sh) + (Math.abs(sh) === 1 ? ' step ' : ' steps ') + (sh > 0 ? 'up' : 'down') + ' the scale');
+    const chordNote = sh === 0
+      ? 'An open voicing: the voices sit 2, 3 and 2 steps apart on the chord’s own scale, skipping the chord tones in between. Press “up a step” to move every voice to its next chord tone.'
+      : 'Every voice moved ' + Math.abs(sh) + (Math.abs(sh) === 1 ? ' step ' : ' steps ') + (sh > 0 ? 'up' : 'down') + ' along ' + CO.nm.join('–') + '. The bass is now ' + nameOf(idx[0]) + ', the piano gaps are ' + semiGaps.join(' + ') + ' instead of ' + BASE.slice(1).map((q, k) => midiOf(q) - midiOf(BASE[k])).join(' + ') + ', yet the voicing is still (2, 3, 2).';
+    const tbL = s.tbLips != null ? s.tbLips : 1, tbV = s.tbVel != null ? s.tbVel : 0, tbT = s.tbTongue != null ? s.tbTongue : 0.5;
+    if (!this._tbAnim) setTimeout(() => { if (!this._tbAnim) { const a = this.tubeAreas(tbL, tbV, tbT); this.tubeDraw(a.oral, a.nas); } }, 0);
+    if (!this._tbRs && typeof window !== 'undefined') { this._tbRs = 1; window.addEventListener('resize', () => { const st = this.state || {}; const a = this.tubeAreas(st.tbLips != null ? st.tbLips : 1, st.tbVel || 0, st.tbTongue != null ? st.tbTongue : 0.5); this.tubeDraw(a.oral, a.nas); }); }
+    const ease = (a, b2, t0, t1, t) => t <= t0 ? a : (t >= t1 ? b2 : a + (b2 - a) * (t - t0) / (t1 - t0));
+    const tongueName = tbT < 0.2 ? '“ee” (front)' : (tbT < 0.4 ? 'ee → ah' : (tbT < 0.6 ? '“ah” (low back)' : (tbT < 0.8 ? 'ah → oo' : '“oo” (back, lips rounded)')));
+    const tubeVals = {
+      tbLips: tbL, tbVel: tbV, tbTongue: tbT,
+      tbLipsS: tbL < 0.02 ? 'closed' : Math.round(tbL * 100) + '% open', tbVelS: tbV < 0.02 ? 'shut' : Math.round(tbV * 100) + '% open', tbTongueS: tongueName,
+      tbSetLips: (e) => this.setState({ tbLips: +e.target.value }), tbSetVel: (e) => this.setState({ tbVel: +e.target.value }), tbSetTongue: (e) => this.setState({ tbTongue: +e.target.value }),
+      tbNote: s.tbNote || 'Try it: drag the lips to closed and play. Silence. Now open the velum: the same closed mouth hums through the nose.',
+      tbPlayHold: () => this.tubePlay((t) => ({ lips: tbL, vel: tbV, tongue: tbT, f0: 150, amp: ease(0, 1, 0, 0.04, t) * ease(1, 0, 0.7, 0.8, t) }), 0.8,
+        tbL < 0.02 && tbV < 0.02 ? 'Lips closed and velum shut: the tube is sealed at both exits, so almost nothing comes out. Open either one.' : (tbL < 0.02 ? 'Lips closed, velum open: the only way out is the nose. That dull, low hum is an “m” (or “n”, “ng”, depending on where the mouth is closed).' : 'Open lips: the 44 areas set the resonances. Move the tongue and listen to the vowel change.')),
+      tbBa: () => this.tubePlay((t) => ({ lips: ease(0, 1, 0.1, 0.15, t), vel: 0, tongue: 0.5, f0: ease(120, 135, 0, 0.3, t), amp: 0.6 * ease(0, 1, 0, 0.03, t) * ease(1, 0, 0.6, 0.7, t) }), 0.7,
+        '“ba”: lips closed, velum shut. The voice runs but nothing escapes until the lips pop open into “ah”.'),
+      tbMa: () => this.tubePlay((t) => ({ lips: ease(0, 1, 0.16, 0.22, t), vel: ease(1, 0, 0.17, 0.26, t), tongue: 0.5, f0: ease(120, 135, 0, 0.3, t), amp: 0.9 * ease(0, 1, 0, 0.03, t) * ease(1, 0, 0.66, 0.76, t) }), 0.76,
+        '“ma”: the same closed lips, but the velum is open, so you hear the hum through the nose first; then the lips open as the velum closes.'),
+      tbBird: () => { const NT = [[0, 0.11, 0.85, 1.3, 0.72], [0.19, 0.11, 0.85, 1.3, 0.72], [0.42, 0.045, 1.15, 1.18, 1.05], [0.49, 0.045, 0.98, 1.0, 0.9], [0.56, 0.045, 1.15, 1.18, 1.05], [0.63, 0.045, 0.98, 1.0, 0.9], [0.70, 0.045, 1.15, 1.18, 1.05], [0.77, 0.07, 1.0, 1.08, 0.78]];
+        const at = (t) => { for (const n of NT) { if (t >= n[0] && t < n[0] + n[1]) { const u = (t - n[0]) / n[1]; const k = u < 0.3 ? n[2] + (n[3] - n[2]) * u / 0.3 : n[3] + (n[4] - n[3]) * (u - 0.3) / 0.7; const e = Math.min(1, u / 0.06, (1 - u) / 0.3); return { k: k, a: Math.max(0, e) }; } } return { k: 1, a: 0 }; };
+        this.tubePlay((t) => { const q = at(t); return { lips: Math.min(1, 0.15 + 0.7 * (q.k - 0.7) / 0.6), vel: 0, tongue: 0.5, f0: 3000 * q.k, amp: q.a, pure: true }; }, 0.86,
+          'Songbird, in the full model: a short 4.5 cm tube, syrinx to beak. The beak opens wider on higher notes, which pulls the tube’s resonance up with the pitch, so each chirp stays bright and almost pure: tweet, tweet, trill.', 4.5); },
+      tbMeow: () => this.tubePlay((t) => ({ lips: t < 0.13 ? 0 : (t < 0.2 ? ease(0, 1, 0.13, 0.2, t) : ease(1, 0.45, 0.85, 1.15, t)), vel: ease(1, 0, 0.13, 0.22, t), tongue: t < 0.45 ? 0 : (t < 0.8 ? ease(0, 0.5, 0.45, 0.8, t) : ease(0.5, 1, 0.8, 1.15, t)),
+        f0: t < 0.13 ? 330 : (t < 0.58 ? ease(340, 494, 0.13, 0.58, t) : ease(494, 285, 0.58, 1.3, t)), amp: 0.4 * ease(0, 1, 0, 0.02, t) * ease(1, 0, 1.15, 1.3, t) }), 1.3,
+        'Cat, in the full model: lips shut and velum open for “m”, lips open and velum closes, tongue forward for “ee”, back and down for “ow”, lips rounding at the end.')
+    };
+    const WS = this.works();
+    const wf = s.wf || 'all';
+    const openId = s.open !== undefined ? s.open : null;
+    const catalog = WS.filter((w) => wf === 'all' || w.cat === wf).map((w) => {
+      const isOpen = openId === w.id;
+      return Object.assign({}, w, {
+        open: isOpen, exp: isOpen ? 'true' : 'false', sign: isOpen ? '−' : '+',
+        bg: isOpen ? '#FDF6E9' : '#FBFDF8',
+        hasNote: !!w.note, noNote: !w.note, hasRec: !!w.rec, hasPerf: !!w.perf,
+        hasLinks: true, hasScore: false, score: '', hasYt: !!w.yt, yt: w.yt || '', ytImg: w.ytImg || '', ytLabel: w.ytLabel || '', hasVideo: !!w.video, video: w.video || '', hasAudio: !!w.audio, audio: w.audio || '', audLabel: w.audLabel || 'recording', links: this.wlinks(w),
+        toggle: () => this.setState({ open: isOpen ? null : w.id })
+      });
+    });
+    const wchips = [['all', 'all'], ['chamber', 'chamber'], ['orchestra', 'orchestra'], ['solo', 'solo'], ['stage', 'theater, opera & film']].map((c) => {
+      const n = c[0] === 'all' ? WS.length : WS.filter((w) => w.cat === c[0]).length;
+      return { label: c[1] + ' (' + n + ')', on: wf === c[0] ? 'true' : 'false', bg: wf === c[0] ? '#465A33' : '#FBFDF8', fg: wf === c[0] ? '#FDF6E9' : '#465A33', pick: () => this.setState({ wf: c[0] }) };
+    });
+
+    return {
+      catalog: catalog, wchips: wchips,
+      animals: animals, note: P[kind].note, f0: f0, L: L,
+      f0s: Math.round(f0) + ' Hz', Ls: L.toFixed(1) + ' cm', harms: harms, hcurve: hcurve, fmarks: fmarks, fticks: fticks, sfcode: code,
+      setF0: (e) => this.setState({ kind: kind, f0: parseFloat(e.target.value) }),
+      setL: (e) => this.setState({ kind: kind, L: parseFloat(e.target.value) }),
+      play: () => this.playVoice(kind, f0, null, L),
+      colls: colls, pianoLab: pianoLab, ...tubeVals, dots: dots, chordNote: chordNote, chordPat: '(2, 3, 2)', coll: CO.nm.join('–'), semi: semiGaps.join(' + '), rungs: rungs, gaps: gaps, chordLabel: idx.map(nameOf).join(' – '), chordSub: stepWord, shUp: () => go(sh + 1), shDown: () => go(sh - 1)
+    };
+  }
+
+  sharedVals() {
+    const s = this.state || {};
+    if (this._deep == null) {
+      const h = (typeof location !== 'undefined' && location.hash || '').slice(1);
+      const MAP = { forest: 'music', catalog: 'music', events: 'music', upcoming: 'music', activities: 'music', research: 'econ', upto: 'works' };
+      this._deep = MAP[h] ? h : '';
+      if (this._deep) { s.side = MAP[h]; this.state = Object.assign({}, this.state || {}, { side: MAP[h] }); }
+    }
+    const side = s.side || 'home';
+    const isEcon = side === 'econ'; const isHomeV = side === 'home';
+    const walk = () => { const cb = document.querySelector('.chickbar'); if (cb) cb.classList.remove('on'); this.setState({ walk: 1 }); clearTimeout(this._wt); this._wt = setTimeout(() => { this.setState({ walk: 0 }); if (window.__cbOn) window.__cbOn(); }, 1150); };
+    const goEcon = () => { this.setState({ side: 'econ' }); walk(); };
+    const goMusic = () => { this.setState({ side: 'music' }); walk(); };
+    const goHome = () => { this.setState({ side: 'home' }); };
+    const goWorks = () => { this.setState({ side: 'works' }); walk(); };
+    if (!this._sw && typeof window !== 'undefined') {
+      this._sw = true; let last = window.scrollY, idle = 0;
+      if (this._deep) { const id = this._deep; [120, 600, 2300].forEach((ms) => setTimeout(() => { const el = document.getElementById(id); if (el && Math.abs(el.getBoundingClientRect().top - 84) > 40) el.scrollIntoView({ behavior: ms < 2000 ? 'auto' : 'smooth', block: 'start' }); }, ms)); }
+      window.__cbOn = () => { const cb = document.querySelector('.chickbar'); if (!cb) return; cb.classList.add('on', 'pop'); clearTimeout(window.__cbp); window.__cbp = setTimeout(() => cb.classList.remove('pop'), 700); };
+      setTimeout(() => window.__cbOn(), 2100);
+      if (!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { clearInterval(window.__hsI); window.__hsI = setInterval(() => this.setState({ hs: (((this.state || {}).hs || 0) + 1) % 3 }), 7000); }
+      (() => {
+        const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+        let pos = null, last = performance.now(), v = 0, hold = 0, el = null, down = null, moved = 0;
+        const BASE = 34;
+        const bind = (r) => {
+          if (r._bound) return; r._bound = 1;
+          const poke = () => { hold = performance.now() + 1600; };
+          r.addEventListener('wheel', poke, { passive: true });
+          r.addEventListener('touchstart', poke, { passive: true });
+          r.addEventListener('touchmove', poke, { passive: true });
+          r.addEventListener('mouseenter', () => { r._hov = 1; });
+          r.addEventListener('mouseleave', () => { r._hov = 0; });
+          r.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse' || e.button !== 0) return; down = { x: e.clientX, s: r.scrollLeft }; moved = 0; poke(); });
+          window.addEventListener('pointermove', (e) => { if (!down) return; const dx = e.clientX - down.x; if (Math.abs(dx) > 4) { moved = 1; r.classList.add('dragging'); } if (moved) { r.scrollLeft = down.s - dx; pos = r.scrollLeft; poke(); } });
+          window.addEventListener('pointerup', () => { if (!down) return; down = null; setTimeout(() => r.classList.remove('dragging'), 0); poke(); });
+          r.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = 0; } }, true);
+          r.addEventListener('dragstart', (e) => e.preventDefault());
+        };
+        const step = (now) => {
+          const dt = Math.min(0.05, (now - last) / 1000); last = now;
+          const r = document.querySelector('.reel');
+          if (r) {
+            if (r !== el) { el = r; pos = r.scrollLeft; bind(r); }
+            const half = r.scrollWidth / 2;
+            if (pos == null || Math.abs(r.scrollLeft - pos) > 2) pos = r.scrollLeft;
+            const target = reduce || down || now < hold ? 0 : (r._hov ? BASE * 0.35 : BASE);
+            v += (target - v) * Math.min(1, dt * 1.8);
+            pos += v * dt;
+            if (half > 0) { if (pos >= half) pos -= half; else if (pos < 1 && !down) pos += half; }
+            if (Math.abs(r.scrollLeft - pos) >= 0.5) r.scrollLeft = pos;
+          }
+          requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      })();
+      const fit = () => {
+        const small = window.innerWidth <= 640;
+        document.querySelectorAll('h1, h2').forEach((h) => {
+          if (!small) { if (h._fit) { h.style.removeProperty('font-size'); h.style.removeProperty('white-space'); h.style.removeProperty('letter-spacing'); h._fit = 0; } return; }
+          const want = h.textContent + '|' + h.clientWidth;
+          if (h._fit === want && h.style.whiteSpace === 'nowrap') return;
+          h.style.removeProperty('font-size'); h.style.removeProperty('letter-spacing'); h.style.setProperty('white-space', 'nowrap', 'important');
+          if (h.tagName === 'H1') h.querySelectorAll('br').forEach((b) => { b.style.display = 'none'; });
+          const cs = getComputedStyle(h); let fs = parseFloat(cs.fontSize); const ls = parseFloat(cs.letterSpacing) || 0;
+          const w = h.clientWidth;
+          if (h.scrollWidth > w && ls > 0) { h.style.setProperty('letter-spacing', (ls / fs * 0.6) + 'em', 'important'); }
+          for (let i = 0; i < 4 && h.scrollWidth > w + 0.5; i++) { fs = fs * w / h.scrollWidth * 0.995; h.style.setProperty('font-size', fs + 'px', 'important'); }
+          h._fit = want;
+        });
+      };
+      window.addEventListener('resize', fit); setInterval(fit, 250); setTimeout(fit, 50);
+      const tick = () => {
+        const c = document.querySelector('.chickbar .chick');
+        const y = window.pageYOffset || document.documentElement.scrollTop || 0;
+        if (c && y !== last) {
+          if (Math.abs(y - last) > 0.5) { const back = y < last; if (back !== c.classList.contains('back')) { const bar = c.closest('.chickbar'); if (bar && bar.classList.contains('on')) { bar.classList.remove('pop', 'turn'); void bar.offsetWidth; bar.classList.add('turn'); clearTimeout(window.__tt); window.__tt = setTimeout(() => bar.classList.remove('turn'), 520); } } c.classList.toggle('back', back); c.style.transform = back ? 'scaleX(-1)' : 'scaleX(1)'; }
+          last = y; c.classList.add('walk'); clearTimeout(idle); idle = setTimeout(() => c.classList.remove('walk'), 200);
+        }
+        window.requestAnimationFrame(tick);
+      };
+      window.requestAnimationFrame(tick);
+    }
+    const cbDown = (e) => {
+      const el = e.currentTarget; if (!el) return; e.preventDefault();
+      const de = document.scrollingElement || document.documentElement;
+      const y0 = e.clientY, s0 = de.scrollTop;
+      const x0 = e.clientX, span = Math.max(1, de.scrollHeight - window.innerHeight), track = Math.max(1, window.innerWidth);
+      const move = (ev) => { de.scrollTop = s0 + (ev.clientX - x0) * span / track; };
+      const up = () => { window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', up); };
+      window.addEventListener('pointermove', move); window.addEventListener('pointerup', up);
+    };
+    const E = { tag: 'Research', c: '#465A33', href: '#work', go: goEcon, bg: '#FBFDF8', fit: 'cover', al: 'flex-start' };
+    const Mu = { tag: 'Music', c: '#7A6146', href: '#work', go: goMusic, bg: '#FBFDF8', fit: 'cover', al: 'flex-start' };
+    const t = (b, o) => { const r = Object.assign({}, b, o); r.play = /watch|listen/.test(r.tag); r.tgt = /^https?:/.test(r.href || '') ? '_blank' : '_self'; return r; };
+    const b = (id) => 'assets/' + id + (window.__EXT[id] || '');
+    const tiles = [
+      t(E, { src: b('f8505b18c33b1f51dad7c681dbe23206'), w: '300px', title: 'Competition and the Cost of Supplying AI', alt: 'First page of the paper' }),
+      t(Mu, { src: b('c93f771ac017a833692a936bf55951e4'), href: '#forest', w: '420px', fit: 'contain', title: 'Forest of Animals — sketch', alt: 'Accordion sketch' }),
+      t(E, { tag: 'Reinforcement learning', src: b('82bf0de9465371f935aa5f0313b089e9'), w: '340px', title: 'Compute–Supervision Tradeoffs in RLVR', alt: 'First page of the RLVR paper' }),
+      t(Mu, { src: b('2224f10fc0b161f3932c403febd2d929'), w: '400px', bg: '#2E3B22', tag: 'Music · watch', href: 'https://www.youtube.com/watch?v=zCzpy_G6Ba4', go: () => {}, title: 'Bumbershoot — performance', alt: 'Bumbershoot performance video' }),
+      t(Mu, { src: b('14f39f1e2d8f6c2dac4a723184c15073'), w: '400px', bg: '#2E3B22', tag: 'Music · watch', href: 'https://www.youtube.com/watch?v=qwt4IVTLV_c', go: null, title: 'Gardyloo — Tanglewood premiere', alt: 'Watch Gardyloo at Tanglewood' }),
+      t(Mu, { src: b('cfbe620977f62133cc431e4b81aef8bc'), w: '210px', bg: '#2E3B22', fit: 'contain', title: 'Gianni Schicchi', alt: 'Poster' }),
+      t(E, { src: b('5f6cca44c8279539524c86e9d0b8bdb5'), w: '400px', title: 'U.S. lithium, Dallas Fed', alt: 'Dallas Fed article' }),
+      t(Mu, { src: b('5756bbf548760956d291ac9a2d071fa3'), w: '400px', bg: '#2E3B22', tag: 'Music · watch', href: 'https://www.youtube.com/watch?v=9uJ2uRfnR7c', go: () => {}, title: 'Quest — E4TT concert trailer', alt: 'Quest concert video' }),
+      t(Mu, { src: b('094e97cc8544772c7c2218e16e9d63a2'), w: '400px', bg: '#2E3B22', tag: 'Music · watch', href: 'https://www.youtube.com/watch?v=dW59bgLhQcw', go: () => {}, title: 'The Cunning Little Vixen — trailer', alt: 'Vixen trailer' }),
+      t(E, { src: b('8540f1c2dd44e943fec6fa2f68284513'), w: '400px', title: 'U.S. battery industry, Dallas Fed', alt: 'Dallas Fed article' }),
+      t(Mu, { src: b('3bc26ae78182947ae6a47c36de05ebbb'), w: '190px', bg: '#2E3B22', fit: 'contain', title: 'Bach for Solo Strings', alt: 'Poster' }),
+      t(Mu, { src: b('551c71a408f9c3396765aec2e13179e0'), w: '260px', bg: '#2E3B22', fit: 'contain', tag: 'Interview · watch', href: 'https://www.youtube.com/watch?v=oCAXe7PwJVQ', go: () => {}, title: 'For Good Measure podcast', alt: 'Podcast interview video' }),
+      t(E, { src: b('f71239262f1f2380188c6733c02211c9'), w: '380px', fit: 'contain', title: 'What AI infrastructure must earn', alt: 'Chart' }),
+      t(Mu, { src: b('5cb41c9deb01d9a03dfc14d9d723d4af'), href: '#forest', w: '340px', fit: 'contain', title: 'Four voice cartridges', alt: 'Sketch' }),
+      t(E, { src: b('87cfa9c4adcba89a820d4a28263a174a'), w: '400px', fit: 'contain', title: 'Mapping U.S. lithium projects', alt: 'Map' })
+    ];
+    const on = '#2E3B22', off = '#7A6D5E';
+    return {
+      tiles: tiles, walk: walk, walkCls: (this.state || {}).walk ? 'walk' : '', isWalking: !!(this.state || {}).walk, isEcon: isEcon, isMusic: side === 'music', isHome: isHomeV, notHome: !isHomeV, goEcon: goEcon, goMusic: goMusic, goHome: goHome, goWorks: goWorks, cbDown: cbDown, isWorks: side === 'works', isSide: isEcon || side === 'music', navW: side === 'works' ? '#465A33' : on, upto: this.uptoVals(goEcon, goMusic), upChips: this.upChips(), hsOp1: ((this.state || {}).hs || 0) === 0 ? 1 : 0, hsOp2: ((this.state || {}).hs || 0) === 1 ? 1 : 0, hsOp3: ((this.state || {}).hs || 0) === 2 ? 1 : 0, hsHid1: ((this.state || {}).hs || 0) === 0 ? 'false' : 'true', hsHid2: ((this.state || {}).hs || 0) === 1 ? 'false' : 'true', hsHid3: ((this.state || {}).hs || 0) === 2 ? 'false' : 'true', isSecret: (this.state || {}).uf === 'secret', upBorder: (this.state || {}).uf === 'secret' ? '0' : '1px solid #2E3B22', sx: this.secretVals(),
+      selE: isEcon ? 'true' : 'false', selM: isEcon ? 'false' : 'true',
+      tabE: isEcon ? '#465A33' : off, tabM: isEcon ? off : '#7A6146',
+      barE: isEcon ? '#465A33' : 'transparent', barM: isEcon ? 'transparent' : '#7A6146',
+      navE: isEcon ? '#465A33' : on, navM: side === 'music' ? '#7A6146' : on
+    };
+  }
+  renderVals() {
+    return Object.assign({}, this.econVals(), this.musicVals(), this.sharedVals());
+  }
+}
+
+const comp = new Component();
+const tpl = document.getElementById('tpl');
+const root = document.getElementById('root');
+const HOLE = /\{\{\s*([\w$.]+)\s*\}\}/g, ONLY = /^\s*\{\{\s*([\w$.]+)\s*\}\}\s*$/;
+function look(path, scope){ let v = scope; for (const k of path.split('.')) { if (v == null) return ''; v = v[k]; } return v; }
+function interp(str, scope){ return str.replace(HOLE, (m, p) => { const v = look(p, scope); return v == null ? '' : String(v); }); }
+
+const NL = [
+ ['International Contemporary Ensemble','https://www.iceorg.org'],
+ ['Boston University Tanglewood Institute','https://www.bu.edu/cfa/tanglewood/'],
+ ['BUTI Young Artists Orchestra','https://www.bu.edu/cfa/tanglewood/'],
+ ['American Composers Orchestra','https://www.americancomposers.org'],
+ ['Ensemble for These Times','https://www.e4tt.org'],
+ ['Mannes School of Music','https://www.newschool.edu/mannes/'],
+ ['All-National Symphony Orchestra','https://nafme.org'],
+ ['Honor Orchestra of America','https://www.musicforall.org'],
+ ['Princeton University Orchestra','https://orchestra.princeton.edu'],
+ ['Princeton Opera Company','https://opera.princeton.edu'],
+ ['Princeton Chinese Theater','https://princetonchinesetheatre.com'],
+ ['Princeton Chinese Theatre','https://princetonchinesetheatre.com'],
+ ['Luna Composition Lab','https://lunacompositionlab.org'],
+ ['Patricia Kopatchinskaja','https://www.patriciakopatchinskaja.com'],
+ ['Federal Reserve Bank of Dallas','https://www.dallasfed.org'],
+ ['Federal Reserve Bank of New York','https://www.newyorkfed.org'],
+ ['Kronos Quartet','https://kronosquartet.org'],
+ ['Imani Winds','https://www.imaniwinds.com'],
+ ['Sō Percussion','https://www.sopercussion.com'],
+ ['Clara Warnaar','https://www.ithaca.edu/faculty/cwarnaar'],
+ ['Whitney George','https://www.whitneygeorge.com'],
+ ['Veronika Krausas','https://veronikakrausas.com'],
+ ['Thomas Weaver','https://www.thomaseweaver.com'],
+ ['Seunghee Lee','https://www.seungheeclarinet.com'],
+ ['Edwin Hillier','https://rcm.ac.uk/composition/professors/details?id=94929'],
+ ['Steven Mackey','https://www.stevenmackey.com'],
+ 
+ ['Reena Esmail','https://www.reenaesmail.com'],
+ ['Missy Mazzoli','https://www.missymazzoli.com'],
+ ['Ellen Reid','https://ellenreidmusic.com'],
+ ['Michael Plante','https://www.dallasfed.org/research/economists/plante'],
+ ['M. Plante','https://www.dallasfed.org/research/economists/plante'],
+ ['Kunal Patel','https://www.dallasfed.org/research/economists/patel'],
+ ['K. Patel','https://www.dallasfed.org/research/economists/patel'],
+ ['Atif Mian','https://atif.scholar.princeton.edu'],
+ ['Aleksei Oskolkov','https://www.alekseioskolkov.com'],
+ ['Ryo Mitsuhashi','https://rm-3284.github.io/'],
+ ['R. Mitsuhashi','https://rm-3284.github.io/'],
+ ['Patrick Chen','https://patrickchen.me/'],
+ ['P. Chen','https://patrickchen.me/'],
+ ['Jasin Cekinmez','https://jasincekinmez.github.io/'],
+ ['J. Cekinmez','https://jasincekinmez.github.io/'],
+ ['Addison J. Wu','https://addisonwu05.github.io/'],
+ ['Addison Wu','https://addisonwu05.github.io/'],
+ ['A. J. Wu','https://addisonwu05.github.io/'],
+ ['Composers Now','https://www.composersnow.org'],
+ ['E4TT','https://www.e4tt.org'],
+ ['ASCAP','https://www.ascap.com'],
+];
+const NLRE = new RegExp('(' + NL.map((x) => x[0].replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'g');
+const NLMAP = Object.fromEntries(NL);
+const NOLINK = 'a,button,script,style,textarea,select,option,header,nav,h1,svg,title,[aria-hidden="true"]';
+function linkText(str, tnode, out){
+  const par = tnode.parentNode;
+  if (!str || !par || !par.closest || par.closest(NOLINK)) { out.push(document.createTextNode(str)); return; }
+  let last = 0; NLRE.lastIndex = 0; let m;
+  while ((m = NLRE.exec(str))) {
+    if (m.index > last) out.push(document.createTextNode(str.slice(last, m.index)));
+    const a = document.createElement('a'); a.className = 'nl'; a.href = NLMAP[m[1]]; a.target = '_blank'; a.rel = 'noopener'; a.textContent = m[1]; a._h = {};
+    out.push(a); last = m.index + m[1].length;
+  }
+  if (last < str.length || last === 0) out.push(document.createTextNode(str.slice(last)));
+}
+const EV = { onclick: ['click'], onchange: ['input'], oninput: ['input'], onkeydown: ['keydown'] };
+function build(node, scope, out){
+  if (node.nodeType === 3) { linkText(interp(node.data, scope), node, out); return; }
+  if (node.nodeType !== 1) return;
+  const tag = node.nodeName.toLowerCase();
+  if (tag === 'sc-for') {
+    const list = look((node.getAttribute('list').match(ONLY) || [])[1] || '', scope) || [];
+    const as = node.getAttribute('as');
+    list.forEach((it) => { const sc = Object.create(scope); sc[as] = it; node.childNodes.forEach((c) => build(c, sc, out)); });
+    return;
+  }
+  if (tag === 'sc-if') {
+    const v = look((node.getAttribute('value').match(ONLY) || [])[1] || '', scope);
+    if (v && v !== 'false') node.childNodes.forEach((c) => build(c, scope, out));
+    return;
+  }
+  const el = node.namespaceURI && node.namespaceURI !== 'http://www.w3.org/1999/xhtml' ? document.createElementNS(node.namespaceURI, node.nodeName) : document.createElement(tag);
+  el._h = {};
+  for (const a of node.attributes) {
+    const n = a.name;
+    if (n.startsWith('hint-')) continue;
+    if (EV[n]) { const m = a.value.match(ONLY); const fn = m && look(m[1], scope); if (typeof fn === 'function') EV[n].forEach((t) => el._h[t] = fn); continue; }
+    el.setAttribute(n, interp(a.value, scope));
+  }
+  if ((tag === 'audio' || tag === 'video') && el.getAttribute('src')) {
+    const m = el.getAttribute('src').match(/assets\/([0-9a-f]{32})\.(\w+)$/);
+    if (m && window.__SPLIT[m[1]]) { el.setAttribute('data-split', m[1] + '.' + m[2]); el.removeAttribute('src'); }
+  }
+  const kids = []; ((node.content && node.content.childNodes) ? node.content : node).childNodes.forEach((c) => build(c, scope, kids));
+  kids.forEach((k) => el.appendChild(k));
+  out.push(el);
+}
+function morph(parent, nodes){
+  for (let i = 0; i < nodes.length; i++) {
+    const nw = nodes[i], old = parent.childNodes[i];
+    if (!old) { parent.appendChild(nw); continue; }
+    if (old.nodeType !== nw.nodeType || old.nodeName !== nw.nodeName) { parent.replaceChild(nw, old); continue; }
+    if (nw.nodeType === 3) { if (old.data !== nw.data) old.data = nw.data; continue; }
+    for (const a of Array.from(old.attributes)) if (!nw.hasAttribute(a.name) && !(a.name === 'src' && old.hasAttribute('data-split'))) old.removeAttribute(a.name);
+    for (const a of Array.from(nw.attributes)) if (old.getAttribute(a.name) !== a.value) old.setAttribute(a.name, a.value);
+    old._h = nw._h;
+    if ((old.tagName === 'INPUT' || old.tagName === 'TEXTAREA') && nw.hasAttribute('value') && document.activeElement !== old) old.value = nw.getAttribute('value');
+    morph(old, Array.from(nw.childNodes));
+  }
+  while (parent.childNodes.length > nodes.length) parent.removeChild(parent.lastChild);
+}
+const cache = {};
+function joined(key){
+  if (!cache[key]) { const id = key.split('.')[0], n = window.__SPLIT[id];
+    cache[key] = Promise.all(Array.from({length: n}, (_, i) => fetch('assets/' + key + '.part' + (i + 1)).then((r) => r.blob())))
+      .then((parts) => URL.createObjectURL(new Blob(parts, { type: key.endsWith('.mp4') ? 'video/mp4' : 'application/octet-stream' }))); }
+  return cache[key];
+}
+function hydrate(){ root.querySelectorAll('[data-split]').forEach((el) => { if (el.src || el._loading) return; el._loading = true; joined(el.getAttribute('data-split')).then((u) => { el.src = u; }); }); }
+function render(){ const vals = comp.renderVals(); const out = []; tpl.content.childNodes.forEach((c) => build(c, vals, out)); morph(root, out); hydrate(); }
+let queued = false;
+function schedule(){ if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; render(); }); }
+['click', 'input', 'change', 'keydown'].forEach((t) => root.addEventListener(t, (e) => {
+  let el = e.target;
+  let a = null;
+  while (el && el !== root) { if (el._h && el._h[t]) el._h[t].call(el, e); if (!a && el.tagName === 'A') a = el; el = el.parentNode; }
+  if (t === 'click' && a && (a.getAttribute('href') || '').startsWith('#') && a.getAttribute('href').length > 1) {
+    e.preventDefault(); const id = a.getAttribute('href').slice(1);
+    const go = () => { const tgt = document.getElementById(id); if (tgt) { tgt.scrollIntoView({ behavior: 'smooth', block: 'start' }); history.replaceState(null, '', '#' + id); } };
+    requestAnimationFrame(() => requestAnimationFrame(go));
+  }
+}));
+const cb = document.querySelector('.chickbar');
+if (cb) {
+  document.documentElement.classList.add('js-prog');
+  const FOOT = 0.387; let drag = null;
+  const span = () => Math.max(1, document.documentElement.scrollHeight - innerHeight);
+  const place = () => {
+    const h = document.querySelector('header'); if (!h) return;
+    const p = Math.min(1, Math.max(0, scrollY / span()));
+    document.documentElement.style.setProperty('--p', p);
+    const r = h.getBoundingClientRect();
+    cb.style.top = '0px';
+    cb.style.transform = 'translate(' + (r.left + r.width * p - FOOT * cb.offsetWidth) + 'px,' + (r.bottom - cb.offsetHeight) + 'px)';
+  };
+  const ck = cb.querySelector('.chick'); let lastY = -1, idle = 0, dir = 1;
+  const tick = () => {
+    const y = window.pageYOffset || document.documentElement.scrollTop || 0;
+    if (y !== lastY) {
+      if (lastY >= 0 && Math.abs(y - lastY) > 0.5) { const nd = y < lastY ? -1 : 1; if (nd !== dir) { if (dir !== 0 && cb.classList.contains('on')) { cb.classList.remove('pop', 'turn'); void cb.offsetWidth; cb.classList.add('turn'); clearTimeout(window.__tt); window.__tt = setTimeout(() => cb.classList.remove('turn'), 520); } dir = nd; ck.style.transform = dir < 0 ? 'scaleX(-1)' : 'scaleX(1)'; ck.classList.toggle('back', dir < 0); } }
+      lastY = y; place(); ck.classList.add('walk'); clearTimeout(idle); idle = setTimeout(() => ck.classList.remove('walk'), 200);
+    }
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+  addEventListener('scroll', place, { passive: true });
+  addEventListener('resize', place); new ResizeObserver(place).observe(document.body); place(); setTimeout(place, 600);
+  cb.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, s: scrollY }; cb.setPointerCapture(e.pointerId); e.preventDefault(); e.stopPropagation(); });
+  cb.addEventListener('pointermove', (e) => { if (!drag) return; scrollTo(0, drag.s + (e.clientX - drag.x) * span() / document.documentElement.clientWidth); });
+  const end = () => { drag = null; }; cb.addEventListener('pointerup', end); cb.addEventListener('pointercancel', end);
+}
+if (location.hash.length > 1) setTimeout(() => { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }, 300);
+render();
+})();
+</script>
+</body>
+</html>
