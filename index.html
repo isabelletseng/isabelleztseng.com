@@ -1193,7 +1193,7 @@ class Component extends DCLogic {
       if (/w[ai]sab[ie]/.test(low)) {
         clr(); this._wrong = 0; this.setState({ sbusy: 0, serr: '', stok: 0, spw: '', swas: 1 });
         (this._roastT || []).forEach(clearTimeout);
-        this._roastT = [at(1550, { swas: 2 }), at(2500, { swas: 0, sroast: 1, serr: 'Did the chicken or the egg come first?' }), at(4900, { sroast: 2 }), at(7000, { sroast: 3 }), at(7900, { sroast: 0 })];
+        this._roastT = [at(1550, { swas: 2 }), at(2500, { swas: 0, sroast: 1, serr: 'Did the chicken or the egg come first?' }), at(4900, { sroast: 2 }), at(7000, { sroast: 3 }), at(7900, { sroast: 0, serr: '' })];
         return;
       }
       if (low.includes('unicorn')) {
@@ -1207,7 +1207,7 @@ class Component extends DCLogic {
       setTimeout(() => { const c = document.querySelector('.door .patrol .chick'); if (!c) return; c.classList.remove('hurt'); void c.offsetWidth; c.classList.add('hurt'); clearTimeout(this._hurtT); this._hurtT = setTimeout(() => c.classList.remove('hurt'), 520); }, 0);
       if (third) {
         this._wrong = 0; (this._roastT || []).forEach(clearTimeout);
-        this._roastT = [at(480, { sroast: 1 }), at(2900, { sroast: 2 }), at(5000, { sroast: 3 }), at(5900, { sroast: 0 })];
+        this._roastT = [at(480, { sroast: 1 }), at(2900, { sroast: 2 }), at(5000, { sroast: 3 }), at(5900, { sroast: 0, serr: '' })];
       }
       return;
     }
