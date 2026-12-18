@@ -103,8 +103,30 @@ h2{font-size:clamp(26px,7.5vw,34px)!important}
 article > div[style*="92px"],article > div[style*="234px"]{padding-left:12px!important}
 #root input[type=search]{width:100%!important;box-sizing:border-box}
 pre{white-space:pre-wrap!important;overflow-wrap:anywhere}
+section > div[style*="padding: 96px"],section > div[style*="padding: 80px"]{padding-top:56px!important;padding-bottom:56px!important}
+.hero-tx{padding:36px 20px 56px!important;align-items:center!important;text-align:center!important}
+.hero-tx .lbl{font-size:10px!important;letter-spacing:.14em!important}
+.jump{display:flex!important}
+section[id]{scroll-margin-top:160px}
+#upcoming > div{gap:20px!important}
+#upcoming [style*="padding: 20px 0"]{padding:12px 0!important;flex-wrap:nowrap!important;gap:14px!important}
+#upcoming [style*="flex: 0 0 120px"]{flex:0 0 84px!important;font-size:17px!important}
+#catalog article > button{padding:14px 4px!important;gap:0 12px!important;flex-wrap:wrap!important}
+#catalog article > button > span:nth-child(1){flex:0 0 38px!important;font-size:12px!important}
+#catalog article > button > span:nth-child(2){flex:1 1 0!important;font-size:17px!important;order:1}
+#catalog article > button > span:nth-child(5){order:2}
+#catalog article > button > span:nth-child(3){flex:1 0 100%!important;order:3;padding-left:50px;box-sizing:border-box;font-size:12px!important;line-height:1.5}
+#catalog article > button > span:nth-child(4){display:none!important}
+#catalog article > div{padding:0 4px 24px 4px!important}
+#events h2{margin-bottom:20px!important}
+#events [style*="grid-template-columns"]{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px!important;margin:0 -20px;padding:0 20px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#events [style*="grid-template-columns"]::-webkit-scrollbar{display:none}
+#events [style*="grid-template-columns"] > article{flex:0 0 82%;scroll-snap-align:center}
+.swipe-hint{display:block!important}
 }
 [style*="grid-template-columns"] > *{min-width:0}
+
+.jump{display:none}.swipe-hint{display:none}
 a.nl{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#71AF7D;text-underline-offset:3px;transition:color .15s,text-decoration-color .15s}a.nl:hover{color:#465A33;text-decoration-color:#465A33}
 .hs{transition:opacity 1.4s ease-in-out}
 </style>
@@ -136,7 +158,7 @@ a.nl{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-
 <div class="hs hs2" aria-hidden="{{hsHid2}}" style="position: absolute; inset: 0; opacity: {{hsOp2}}"><img src="/_blob/798c9b35d034c798695e5e4e1efd0db5" alt="Isabelle Tseng in a stone chapel, photographed by Emily Zhou" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 32%; -webkit-mask-image: linear-gradient(to right, #000 62%, transparent 100%); mask-image: linear-gradient(to right, #000 62%, transparent 100%)"><p style="position: absolute; left: 16px; bottom: 12px; margin: 0; padding: 3px 8px; font-size: 11px; letter-spacing: .06em; color: #FDF6E9; background: rgba(46,59,34,.55)">Photo: Emily Zhou</p></div>
 <div class="hs hs3" aria-hidden="{{hsHid3}}" style="position: absolute; inset: 0; opacity: {{hsOp3}}"><img src="/_blob/6f70aa8ab4fa0acb38a257914ee32ed5" alt="Isabelle Tseng in a park in autumn, photographed by Eddie Kong" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; -webkit-mask-image: linear-gradient(to right, #000 62%, transparent 100%); mask-image: linear-gradient(to right, #000 62%, transparent 100%)"><p style="position: absolute; left: 16px; bottom: 12px; margin: 0; padding: 3px 8px; font-size: 11px; letter-spacing: .06em; color: #FDF6E9; background: rgba(46,59,34,.55)">Photo: Eddie Kong</p></div>
 </div>
-<div style="flex: 1 1 400px; min-width: 0; position: relative; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right; padding: 96px 6vw 140px 32px; box-sizing: border-box">
+<div class="hero-tx" style="flex: 1 1 400px; min-width: 0; position: relative; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right; padding: 96px 6vw 140px 32px; box-sizing: border-box">
 <h1 class="disp in1" style="margin: 0; font-size: clamp(34px, 4.2vw, 60px); line-height: 1.15; letter-spacing: .2em; color: #2E3B22; font-weight: 400">Isabelle <br>Tseng</h1>
 <p class="lbl in2" style="margin: 22px 0 0; font-size: 12px; letter-spacing: .26em; line-height: 2; color: #75685A"><span style="color: #465A33">/</span> Mathematics &amp; economics @ Princeton<br>Composer · Violinist<span class="caret" aria-hidden="true"></span></p>
 </div>
@@ -271,6 +293,9 @@ a.nl{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-
 
 </sc-if>
 <sc-if value="{{isMusic}}" hint-placeholder-val="{{ false }}">
+<nav class="jump lbl" aria-label="On this page" style="position: sticky; top: 121px; z-index: 9; gap: 18px; overflow-x: auto; white-space: nowrap; padding: 10px 20px; background: #EAF2E5; border-bottom: 1px solid #CFDEC6; font-size: 10px; letter-spacing: .16em; scrollbar-width: none">
+<a href="#upcoming" style="color: #465A33">Concerts</a><a href="#catalog" style="color: #465A33">Works</a><a href="#events" style="color: #465A33">Media</a><a href="#forest" style="color: #465A33">Forest of Animals</a><a href="#activities" style="color: #465A33">Activities</a>
+</nav>
 <!-- MUSIC INTRO -->
 <section class="pane">
 <div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
@@ -378,6 +403,7 @@ a.nl{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-
 <div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px">
 <p style="margin: 0; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: #465A33"><span style="color: #465A33">/</span> Media</p>
 <h2 style="margin: 10px 0 40px; font-size: 40px">Commissions, premieres &amp; press</h2>
+<p class="swipe-hint lbl" style="margin: -8px 0 14px; font-size: 10px; letter-spacing: .18em; color: #75685A">swipe →</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr)); gap: 24px">
 <article style="background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; flex-direction: column"><a href="https://www.as-coa.org/events/composers-now-second-stage-commissions" class="lp" style="width: 100%; aspect-ratio: 16 / 9; min-width: 0; overflow: hidden; overflow-wrap: break-word; background: #937858; color: #FBFDF8; display: flex; flex-direction: column; justify-content: space-between; padding: 16px 20px; box-sizing: border-box; text-decoration: none"><span class="mono" style="font-size: 11px; letter-spacing: .04em; opacity: .85; display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #EDCE76; display: inline-block"></span>as-coa.org/events</span><span style="display: block"><span style="display: block; font-family: Lora, Georgia, serif; font-weight: 700; font-size: 18px; line-height: 1.2">Composers Now: Second Stage Commissions</span><span class="lbl" style="display: block; margin-top: 8px; font-size: 10px; letter-spacing: .22em; opacity: .85">Americas Society · Jan 15, 2027</span></span></a><div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #465A33">2026 commission</p><h3 style="margin: 0; font-size: 19px; line-height: 1.3">Composers Now Second Stage Commission</h3><p style="margin: 0; font-size: 13px; color: #544C3E">One of three composers selected for 2026 · <em>analog.</em> premieres Fri, Jan 15, 2027, 7 pm, at the Americas Society, New York</p><div style="display: flex; flex-wrap: wrap; gap: 2px 18px"><a href="https://www.as-coa.org/events/composers-now-second-stage-commissions" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">event &amp; RSVP →</a><a href="https://www.composersnow.org/news/announcing-second-stage-2026-commissioned-composers" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">announcement →</a><a href="https://www.composersnow.org/programs-initiatives-type/second-stage" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">Second Stage →</a><a href="https://www.composersnow.org/" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">composersnow.org →</a></div></div></article>
 <article style="background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; flex-direction: column"><a href="https://www.kennedy-center.org/whats-on/festivals-series/sounds-of-us/" class="lp" style="width: 100%; aspect-ratio: 16 / 9; min-width: 0; overflow: hidden; overflow-wrap: break-word; display: block; overflow: hidden; background: #fff; position: relative"><img src="/_blob/c6613d8ba2d0c8039e39bf13ad536857" alt="Sounds of US festival page, Kennedy Center" style="width: 100%; height: 100%; object-fit: cover; object-position: left center; display: block"><span class="mono" style="position: absolute; left: 10px; bottom: 8px; font-size: 11px; background: rgba(255,255,255,.9); color: #2E3B22; padding: 2px 8px">kennedy-center.org</span></a><div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #465A33">Kennedy Center · Fortas Chamber Music</p><h3 style="margin: 0; font-size: 19px; line-height: 1.3"><em>Jouska</em> for <em>Sounds of US</em></h3><p style="margin: 0; font-size: 13px; color: #544C3E">Commissioned by Jennifer Koh and the ARCO Collaborative · performance postponed, date TBD</p><div style="display: flex; flex-wrap: wrap; gap: 2px 18px"><a href="https://www.kennedy-center.org/whats-on/festivals-series/sounds-of-us/" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">Sounds of US →</a><a href="https://isabelleztseng.com/wp-content/uploads/2026/03/fortas-season-announcement-25-26-final.pdf" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">season (pdf) →</a></div></div></article>
@@ -402,6 +428,18 @@ a.nl{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-
 <a href="mailto:isabelletsengmusic@gmail.com?subject=Proposal%20request%3A%20Forest%20of%20Animals" style="display: inline-block; margin-top: 16px; font-size: 13px; padding: 6px 0">request the proposal →</a>
 </div>
 <figure style="flex: 1 1 520px; min-width: 0; margin: 0"><img src="/_blob/c93f771ac017a833692a936bf55951e4" alt="Isabelle&#39;s sketch of the Forest of Animals accordion" style="width: 100%; height: auto; display: block; mix-blend-mode: multiply"><figcaption style="font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #75685A; margin-top: 6px">/ the bellows as shared lungs</figcaption></figure>
+</div>
+
+<!-- ocarina 3d -->
+<div style="margin-top: 56px; display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0; background: #FBFDF8; border: 1px solid #C2D3B8">
+<div style="display: flex; gap: 8px; align-items: center; padding: 12px 16px; border-bottom: 1px solid #C2D3B8; font-size: 12px; color: #75685A"><span style="width: 10px; height: 10px; border-radius: 50%; background: #EDCE76"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #EDCE76"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #71AF7D"></span><span style="margin-left: 8px">ocarina.stl · drag to turn it</span></div>
+<div style="position: relative; aspect-ratio: 4 / 3; background: #EAF2E5"><canvas id="ocCanvas" aria-label="3D model of the ocarina; drag to rotate" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: pan-y"></canvas><span id="ocMsg" style="position: absolute; left: 16px; bottom: 12px; font-size: 11px; color: #75685A; pointer-events: none">drag to turn</span></div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0">
+<p class="lbl" style="margin: 0; font-size: 11px; letter-spacing: .22em; color: #7A6146">from the class · 3D-printed ocarina</p>
+<p style="margin: 12px 0 0; color: #3D3A2E">An ocarina we designed and printed in STC 204, with Groh and Giesen. It is a vessel flute: the pitch depends on how much finger-hole area is open, not on where the holes sit, so the holes are free to go anywhere on the body.</p>
+</div>
 </div>
 
 <!-- synth -->
@@ -843,6 +881,46 @@ class Component extends DCLogic {
     const g = this._tbG[gk]; for (let k = 0; k < n; k++) out[k] = 0.8 * Math.tanh(out[k] * g / 0.8);
     return { fs: fs, data: out, frames: frames };
   }
+  ocInit() {
+    const cv = typeof document !== 'undefined' && document.getElementById('ocCanvas');
+    if (!cv || cv._oc) return; cv._oc = 1;
+    const msg = document.getElementById('ocMsg');
+    const tjs = new URL('/_blob/601207b2ea654b7343d3de4938548f4a', location.href).href;
+    Promise.all([import(tjs), fetch('/_blob/3620465d3beaa1855a400548544e1695').then((r) => r.arrayBuffer())]).then(([T, buf]) => {
+      const dv = new DataView(buf), n = dv.getUint32(80, true), pos = new Float32Array(n * 9);
+      for (let i = 0; i < n; i++) for (let k = 0; k < 9; k++) pos[i * 9 + k] = dv.getFloat32(84 + i * 50 + 12 + k * 4, true);
+      const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(pos, 3));
+      g.computeVertexNormals(); g.center(); g.rotateX(-Math.PI / 2); g.computeBoundingSphere();
+      const R = g.boundingSphere.radius;
+      const r = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true }); r.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+      r.toneMapping = T.ACESFilmicToneMapping; r.outputColorSpace = T.SRGBColorSpace;
+      const sc = new T.Scene(), pivot = new T.Group(); sc.add(pivot);
+      pivot.add(new T.Mesh(g, new T.MeshPhysicalMaterial({ color: 0x8fb8e6, roughness: 0.55, clearcoat: 0.2, sheen: 0.3 })));
+      sc.add(new T.HemisphereLight(0xffffff, 0x9fae95, 1.2));
+      const key = new T.DirectionalLight(0xffffff, 2.2); key.position.set(-60, 160, -220); sc.add(key);
+      const rim = new T.DirectionalLight(0xffffff, 0.7); rim.position.set(120, 60, 150); sc.add(rim);
+      const cam = new T.PerspectiveCamera(28, 4 / 3, 1, 4000);
+      const d = R / Math.sin(14 * Math.PI / 180) * 1.05; cam.position.set(0, d * Math.sin(0.26), -d * Math.cos(0.26)); cam.lookAt(0, 0, 0);
+      let yaw = 0.35, pitch = 0, vy = 0, drag = null, lastT = 0, idleAt = 0, vis = true;
+      const size = () => { const w = cv.clientWidth, h = cv.clientHeight; if (!w || !h) return; r.setSize(w, h, false); r.setViewport(0, 0, w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+      size(); if (window.ResizeObserver) new ResizeObserver(size).observe(cv);
+      if (window.IntersectionObserver) new IntersectionObserver((es) => { vis = es[0].isIntersecting; }).observe(cv);
+      cv.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, yaw, pitch, t: performance.now() }; vy = 0; cv.style.cursor = 'grabbing'; try { cv.setPointerCapture(e.pointerId); } catch (_) {} });
+      cv.addEventListener('pointermove', (e) => { if (!drag) return; const ny = drag.yaw + (e.clientX - drag.x) * 0.012; vy = (ny - yaw); yaw = ny; pitch = Math.max(-0.5, Math.min(0.6, drag.pitch + (e.clientY - drag.y) * 0.006)); });
+      const up = () => { if (!drag) return; drag = null; idleAt = performance.now(); cv.style.cursor = 'grab'; };
+      cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+      const loop = (t) => {
+        requestAnimationFrame(loop);
+        if (!vis || !cv.isConnected) return;
+        const dt = Math.min(0.05, (t - (lastT || t)) / 1000); lastT = t;
+        if (!drag) { if (Math.abs(vy) > 0.0005) { yaw += vy; vy *= 0.92; } else if (t - idleAt > 2500) yaw += dt * 0.35; pitch *= 0.97; }
+        const pr = r.getPixelRatio(), want = Math.round(cv.clientWidth * pr);
+        if (cv.width !== want || cv.height !== Math.round(cv.clientHeight * pr)) size();
+        pivot.rotation.set(pitch, yaw, 0); r.render(sc, cam);
+      };
+      requestAnimationFrame(loop);
+    }).catch(() => { if (msg) msg.textContent = 'the 3D model could not load here'; });
+  }
   tubeDraw(oral, nas) {
     const cv = document.getElementById('tubeCanvas'); if (!cv) return;
     const dpr = window.devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight; if (!W) return;
@@ -1104,6 +1182,7 @@ class Component extends DCLogic {
     const goWorks = () => { this.setState({ side: 'works' }); walk(); };
     if (!this._sw && typeof window !== 'undefined') {
       this._sw = true; let last = window.scrollY, idle = 0;
+      setInterval(() => this.ocInit(), 800);
       if (this._deep) { const id = this._deep; [120, 600, 2300].forEach((ms) => setTimeout(() => { const el = document.getElementById(id); if (el && Math.abs(el.getBoundingClientRect().top - 84) > 40) el.scrollIntoView({ behavior: ms < 2000 ? 'auto' : 'smooth', block: 'start' }); }, ms)); }
       window.__cbOn = () => { const cb = document.querySelector('.chickbar'); if (!cb) return; cb.classList.add('on', 'pop'); clearTimeout(window.__cbp); window.__cbp = setTimeout(() => cb.classList.remove('pop'), 700); };
       setTimeout(() => window.__cbOn(), 2100);
