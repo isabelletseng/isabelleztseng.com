@@ -146,8 +146,9 @@ function morph(parent, nodes){
     if (!old) { parent.appendChild(nw); continue; }
     if (old.nodeType !== nw.nodeType || old.nodeName !== nw.nodeName) { parent.replaceChild(nw, old); continue; }
     if (nw.nodeType === 3) { if (old.data !== nw.data) old.data = nw.data; continue; }
-    for (const a of Array.from(old.attributes)) if (!nw.hasAttribute(a.name) && !(a.name === 'src' && old.hasAttribute('data-split'))) old.removeAttribute(a.name);
-    for (const a of Array.from(nw.attributes)) if (old.getAttribute(a.name) !== a.value) old.setAttribute(a.name, a.value);
+    const keepStyle = old._fit && (old._fitSrc === nw.getAttribute('style'));
+    for (const a of Array.from(old.attributes)) if (!nw.hasAttribute(a.name) && !(a.name === 'src' && old.hasAttribute('data-split')) && !(keepStyle && a.name === 'style')) old.removeAttribute(a.name);
+    for (const a of Array.from(nw.attributes)) { if (keepStyle && a.name === 'style') continue; if (old.getAttribute(a.name) !== a.value) old.setAttribute(a.name, a.value); }
     old._h = nw._h;
     if ((old.tagName === 'INPUT' || old.tagName === 'TEXTAREA') && nw.hasAttribute('value') && document.activeElement !== old) old.value = nw.getAttribute('value');
     morph(old, Array.from(nw.childNodes));
@@ -162,7 +163,7 @@ function joined(key){
   return cache[key];
 }
 function hydrate(){ root.querySelectorAll('[data-split]').forEach((el) => { if (el.src || el._loading) return; el._loading = true; joined(el.getAttribute('data-split')).then((u) => { el.src = u; }); }); }
-function render(){ const vals = comp.renderVals(); const out = []; tpl.content.childNodes.forEach((c) => build(c, vals, out)); morph(root, out); hydrate(); }
+function render(){ const cbe = window.__cbEl; if (cbe && cbe.parentNode && root.contains(cbe)) cbe.parentNode.removeChild(cbe); const vals = comp.renderVals(); const out = []; tpl.content.childNodes.forEach((c) => build(c, vals, out)); morph(root, out); hydrate(); if (window.__cbPlace) window.__cbPlace(); }
 let queued = false;
 function schedule(){ if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; render(); }); }
 ['click', 'input', 'change', 'keydown'].forEach((t) => root.addEventListener(t, (e) => {
@@ -179,15 +180,19 @@ const cb = document.querySelector('.chickbar');
 if (cb) {
   document.documentElement.classList.add('js-prog');
   const FOOT = 0.387; let drag = null;
+  const cbw = document.createElement('div'); cbw.setAttribute('aria-hidden', 'true'); cbw.style.cssText = 'position:absolute;left:0;right:0;bottom:-1px;height:64px;overflow:hidden;pointer-events:none;z-index:25';
+  cb.style.pointerEvents = 'auto';
   const span = () => Math.max(1, document.documentElement.scrollHeight - innerHeight);
   const place = () => {
     const h = document.querySelector('header'); if (!h) return;
     const p = Math.min(1, Math.max(0, scrollY / span()));
     document.documentElement.style.setProperty('--p', p);
-    const r = h.getBoundingClientRect();
-    cb.style.top = '0px';
-    cb.style.transform = 'translate(' + (r.left + r.width * p - FOOT * cb.offsetWidth) + 'px,' + (r.bottom - cb.offsetHeight) + 'px)';
+    if (cbw.parentNode !== h) h.appendChild(cbw);
+    if (cb.parentNode !== cbw) cbw.appendChild(cb);
+    cb.style.position = 'absolute'; cb.style.top = 'auto'; cb.style.bottom = '0px';
+    cb.style.transform = 'translateX(' + (h.clientWidth * p - FOOT * cb.offsetWidth) + 'px)';
   };
+  window.__cbPlace = place; window.__cbEl = cbw;
   const ck = cb.querySelector('.chick'); let lastY = -1, idle = 0, dir = 1;
   const tick = () => {
     const y = window.pageYOffset || document.documentElement.scrollTop || 0;
