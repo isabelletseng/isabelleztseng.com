@@ -1174,7 +1174,7 @@ class Component extends DCLogic {
   }
   async sUnlock() {
     const s = this.state || {}; const pass = s.spw || ''; const list = this.sealed();
-    if (s.sroast || s.sride || s.swas) return;
+    if (s.sroast || s.sride || s.swas || (this._seqUntil && Date.now() < this._seqUntil)) return;
     if (!pass) { this.setState({ serr: '' }); return; }
     if (!list.length) { this.setState({ serr: 'Nothing here yet.' }); return; }
     this.setState({ sbusy: 1, serr: '' });
@@ -1189,26 +1189,28 @@ class Component extends DCLogic {
     const clr = () => { try { const i = document.querySelector('.door input'); if (i) i.value = ''; } catch (e) { } };
     if (!out.length) {
       const low = pass.toLowerCase();
-      const at = (ms, st) => setTimeout(() => this.setState(st), ms);
-      if (/w[ai]sab[ie]/.test(low)) {
-        clr(); this._wrong = 0; this.setState({ sbusy: 0, serr: '', stok: 0, spw: '', swas: 1 });
-        (this._roastT || []).forEach(clearTimeout);
-        this._roastT = [at(1550, { swas: 2 }), at(2500, { swas: 0, sroast: 1, serr: 'Did the chicken or the egg come first?' }), at(4900, { sroast: 2 }), at(7000, { sroast: 3 }), at(7900, { sroast: 0, serr: '' })];
-        return;
-      }
-      if (low.includes('unicorn')) {
-        clr(); this.setState({ sbusy: 0, serr: 'Nice try, buddy.', stok: 0, spw: '' });
-        (this._rideT || []).forEach(clearTimeout);
-        this._rideT = [at(30, { sride: 1 }), at(2800, { sride: 2 }), at(4800, { sride: 3 }), at(6350, { sride: 0 })];
-        return;
-      }
-      this._wrong = (this._wrong || 0) + 1; const third = this._wrong >= 3 || low.includes('whitman');
-      clr(); this.setState({ sbusy: 0, serr: third ? 'Did the chicken or the egg come first?' : 'Nice try, buddy.', stok: 0, spw: '' });
-      setTimeout(() => { const c = document.querySelector('.door .patrol .chick'); if (!c) return; c.classList.remove('hurt'); void c.offsetWidth; c.classList.add('hurt'); clearTimeout(this._hurtT); this._hurtT = setTimeout(() => c.classList.remove('hurt'), 520); }, 0);
-      if (third) {
-        this._wrong = 0; (this._roastT || []).forEach(clearTimeout);
-        this._roastT = [at(480, { sroast: 1 }), at(2900, { sroast: 2 }), at(5000, { sroast: 3 }), at(5900, { sroast: 0, serr: '' })];
-      }
+      const EGG = 'Did the chicken or the egg come first?';
+      const uni = low.includes('unicorn'), was = /w[ai]sab[ie]/.test(low);
+      if (!uni && !was && !low.includes('whitman')) this._wrong = (this._wrong || 0) + 1; else this._wrong = 0;
+      const die = was ? 'wasabi' : ((low.includes('whitman') || this._wrong >= 3) ? 'roast' : '');
+      if (die) this._wrong = 0;
+      (this._roastT || []).forEach(clearTimeout); (this._rideT || []).forEach(clearTimeout); this._roastT = [];
+      const at = (ms, fn) => this._roastT.push(setTimeout(fn, ms));
+      const set = (ms, st) => at(ms, () => this.setState(st));
+      const hurt = (ms) => at(ms, () => { const c = document.querySelector('.door .patrol .chick'); if (!c) return; c.classList.remove('hurt'); void c.offsetWidth; c.classList.add('hurt'); clearTimeout(this._hurtT); this._hurtT = setTimeout(() => c.classList.remove('hurt'), 520); });
+      clr(); this.setState({ sbusy: 0, stok: 0, spw: '', serr: uni ? 'Nice try, buddy.' : (die === 'wasabi' ? '' : (die ? EGG : 'Nice try, buddy.')) });
+      let t = 0;
+      if (uni) { set(30, { sride: 1 }); set(2800, { sride: 2 }); set(4800, { sride: 3 }); set(6350, { sride: 0 }); t = 6450; }
+      if (die === 'wasabi') {
+        set(t, { swas: 1, serr: '' }); set(t + 1550, { swas: 2 }); set(t + 2500, { swas: 0, sroast: 1, serr: EGG });
+        set(t + 4900, { sroast: 2 }); set(t + 7000, { sroast: 3 }); set(t + 7900, { sroast: 0, serr: '' });
+      } else if (die === 'roast') {
+        if (t) set(t, { serr: EGG });
+        hurt(t + 10); set(t + 480, { sroast: 1 }); set(t + 2900, { sroast: 2 }); set(t + 5000, { sroast: 3 }); set(t + 5900, { sroast: 0, serr: '' });
+      } else if (!uni) hurt(0);
+      // keep the door busy until everything has played
+      const total = die === 'wasabi' ? t + 7900 : (die === 'roast' ? t + 5900 : t);
+      if (total) { this._seqUntil = Date.now() + total + 50; }
       return;
     }
     this._wrong = 0; this._spend = out; clr(); this.setState({ sbusy: 0, stok: 1, spw: '', serr: '' });
@@ -1241,7 +1243,7 @@ class Component extends DCLogic {
       cards: open ? s.sopen.map((x, i) => { const xs = x.x || [], sb = x.sub || (xs.find((q) => q.sub) || {}).sub || '', cv = x.cv || (x.cvi != null && xs[x.cvi] ? xs[x.cvi].img : ''); return { d: x.d || '', t: x.t || '', sub: sb, cv: cv, hasCv: !!cv, noCv: !cv, n: 'No. ' + String(s.sopen.length - i).padStart(2, '0'), read: () => this.sRead(i) }; }) : [],
       entries: open && s.sread != null && s.sopen[s.sread] ? [((x, i) => ({ d: x.d || '', t: x.t || '', bl: this.blogBlocks(x, i) }))(s.sopen[s.sread], s.sread)] : [],
       back: () => this.sRead(null),
-      lock: () => { this._spend = null; (this._roastT || []).forEach(clearTimeout); (this._rideT || []).forEach(clearTimeout); this._wrong = 0; this.setState({ sopen: null, sread: null, stok: 0, serr: '', sroast: 0, sride: 0, swas: 0 }); },
+      lock: () => { this._spend = null; (this._roastT || []).forEach(clearTimeout); (this._rideT || []).forEach(clearTimeout); this._wrong = 0; this._seqUntil = 0; this.setState({ sopen: null, sread: null, stok: 0, serr: '', sroast: 0, sride: 0, swas: 0 }); },
       seal: !!this._seal, wd: s.swd || '', wt: s.swt || '', wb: s.swb || '', wp: s.swp || '',
       setWd: (e) => this.setState({ swd: e.target.value }), setWt: (e) => this.setState({ swt: e.target.value }), setWb: (e) => this.setState({ swb: e.target.value }), setWp: (e) => this.setState({ swp: e.target.value }),
       doSeal: () => this.sSeal(), hasOut: !!s.sout, out: s.sout || '', copied: s.scop || 'copy sealed block',
