@@ -103,8 +103,30 @@ h2{font-size:clamp(26px,7.5vw,34px)!important}
 article > div[style*="92px"],article > div[style*="234px"]{padding-left:12px!important}
 #root input[type=search]{width:100%!important;box-sizing:border-box}
 pre{white-space:pre-wrap!important;overflow-wrap:anywhere}
+section > div[style*="padding: 96px"],section > div[style*="padding: 80px"]{padding-top:56px!important;padding-bottom:56px!important}
+.hero-tx{padding:36px 20px 56px!important;align-items:center!important;text-align:center!important}
+.hero-tx .lbl{font-size:10px!important;letter-spacing:.14em!important}
+.jump{display:flex!important}
+section[id]{scroll-margin-top:160px}
+#upcoming > div{gap:20px!important}
+#upcoming [style*="padding: 20px 0"]{padding:12px 0!important;flex-wrap:nowrap!important;gap:14px!important}
+#upcoming [style*="flex: 0 0 120px"]{flex:0 0 84px!important;font-size:17px!important}
+#catalog article > button{padding:14px 4px!important;gap:0 12px!important;flex-wrap:wrap!important}
+#catalog article > button > span:nth-child(1){flex:0 0 38px!important;font-size:12px!important}
+#catalog article > button > span:nth-child(2){flex:1 1 0!important;font-size:17px!important;order:1}
+#catalog article > button > span:nth-child(5){order:2}
+#catalog article > button > span:nth-child(3){flex:1 0 100%!important;order:3;padding-left:50px;box-sizing:border-box;font-size:12px!important;line-height:1.5}
+#catalog article > button > span:nth-child(4){display:none!important}
+#catalog article > div{padding:0 4px 24px 4px!important}
+#events h2{margin-bottom:20px!important}
+#events [style*="grid-template-columns"]{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px!important;margin:0 -20px;padding:0 20px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#events [style*="grid-template-columns"]::-webkit-scrollbar{display:none}
+#events [style*="grid-template-columns"] > article{flex:0 0 82%;scroll-snap-align:center}
+.swipe-hint{display:block!important}
 }
 [style*="grid-template-columns"] > *{min-width:0}
+
+.jump{display:none}.swipe-hint{display:none}
 a.nl{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#71AF7D;text-underline-offset:3px;transition:color .15s,text-decoration-color .15s}a.nl:hover{color:#465A33;text-decoration-color:#465A33}
 .hs{transition:opacity 1.4s ease-in-out}
 </style>
@@ -140,7 +162,7 @@ a.nl{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-
 <div class="hs hs2" aria-hidden="{{hsHid2}}" style="position: absolute; inset: 0; opacity: {{hsOp2}}"><img src="assets/798c9b35d034c798695e5e4e1efd0db5.jpg" alt="Isabelle Tseng in a stone chapel, photographed by Emily Zhou" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 32%; -webkit-mask-image: linear-gradient(to right, #000 62%, transparent 100%); mask-image: linear-gradient(to right, #000 62%, transparent 100%)"><p style="position: absolute; left: 16px; bottom: 12px; margin: 0; padding: 3px 8px; font-size: 11px; letter-spacing: .06em; color: #FDF6E9; background: rgba(46,59,34,.55)">Photo: Emily Zhou</p></div>
 <div class="hs hs3" aria-hidden="{{hsHid3}}" style="position: absolute; inset: 0; opacity: {{hsOp3}}"><img src="assets/6f70aa8ab4fa0acb38a257914ee32ed5.jpg" alt="Isabelle Tseng in a park in autumn, photographed by Eddie Kong" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; -webkit-mask-image: linear-gradient(to right, #000 62%, transparent 100%); mask-image: linear-gradient(to right, #000 62%, transparent 100%)"><p style="position: absolute; left: 16px; bottom: 12px; margin: 0; padding: 3px 8px; font-size: 11px; letter-spacing: .06em; color: #FDF6E9; background: rgba(46,59,34,.55)">Photo: Eddie Kong</p></div>
 </div>
-<div style="flex: 1 1 400px; min-width: 0; position: relative; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right; padding: 96px 6vw 140px 32px; box-sizing: border-box">
+<div class="hero-tx" style="flex: 1 1 400px; min-width: 0; position: relative; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right; padding: 96px 6vw 140px 32px; box-sizing: border-box">
 <h1 class="disp in1" style="margin: 0; font-size: clamp(34px, 4.2vw, 60px); line-height: 1.15; letter-spacing: .2em; color: #2E3B22; font-weight: 400">Isabelle <br>Tseng</h1>
 <p class="lbl in2" style="margin: 22px 0 0; font-size: 12px; letter-spacing: .26em; line-height: 2; color: #75685A"><span style="color: #465A33">/</span> Mathematics &amp; economics @ Princeton<br>Composer · Violinist<span class="caret" aria-hidden="true"></span></p>
 </div>
@@ -275,6 +297,9 @@ a.nl{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-
 
 </sc-if>
 <sc-if value="{{isMusic}}" hint-placeholder-val="{{ false }}">
+<nav class="jump lbl" aria-label="On this page" style="position: sticky; top: 121px; z-index: 9; gap: 18px; overflow-x: auto; white-space: nowrap; padding: 10px 20px; background: #EAF2E5; border-bottom: 1px solid #CFDEC6; font-size: 10px; letter-spacing: .16em; scrollbar-width: none">
+<a href="#upcoming" style="color: #465A33">Concerts</a><a href="#catalog" style="color: #465A33">Works</a><a href="#events" style="color: #465A33">Media</a><a href="#forest" style="color: #465A33">Forest of Animals</a><a href="#activities" style="color: #465A33">Activities</a>
+</nav>
 <!-- MUSIC INTRO -->
 <section class="pane">
 <div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
@@ -382,6 +407,7 @@ a.nl{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-
 <div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px">
 <p style="margin: 0; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: #465A33"><span style="color: #465A33">/</span> Media</p>
 <h2 style="margin: 10px 0 40px; font-size: 40px">Commissions, premieres &amp; press</h2>
+<p class="swipe-hint lbl" style="margin: -8px 0 14px; font-size: 10px; letter-spacing: .18em; color: #75685A">swipe →</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr)); gap: 24px">
 <article style="background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; flex-direction: column"><a href="https://www.as-coa.org/events/composers-now-second-stage-commissions" class="lp" style="width: 100%; aspect-ratio: 16 / 9; min-width: 0; overflow: hidden; overflow-wrap: break-word; background: #937858; color: #FBFDF8; display: flex; flex-direction: column; justify-content: space-between; padding: 16px 20px; box-sizing: border-box; text-decoration: none"><span class="mono" style="font-size: 11px; letter-spacing: .04em; opacity: .85; display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #EDCE76; display: inline-block"></span>as-coa.org/events</span><span style="display: block"><span style="display: block; font-family: Lora, Georgia, serif; font-weight: 700; font-size: 18px; line-height: 1.2">Composers Now: Second Stage Commissions</span><span class="lbl" style="display: block; margin-top: 8px; font-size: 10px; letter-spacing: .22em; opacity: .85">Americas Society · Jan 15, 2027</span></span></a><div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #465A33">2026 commission</p><h3 style="margin: 0; font-size: 19px; line-height: 1.3">Composers Now Second Stage Commission</h3><p style="margin: 0; font-size: 13px; color: #544C3E">One of three composers selected for 2026 · <em>analog.</em> premieres Fri, Jan 15, 2027, 7 pm, at the Americas Society, New York</p><div style="display: flex; flex-wrap: wrap; gap: 2px 18px"><a href="https://www.as-coa.org/events/composers-now-second-stage-commissions" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">event &amp; RSVP →</a><a href="https://www.composersnow.org/news/announcing-second-stage-2026-commissioned-composers" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">announcement →</a><a href="https://www.composersnow.org/programs-initiatives-type/second-stage" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">Second Stage →</a><a href="https://www.composersnow.org/" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">composersnow.org →</a></div></div></article>
 <article style="background: #FBFDF8; border: 1px solid #C2D3B8; display: flex; flex-direction: column"><a href="https://www.kennedy-center.org/whats-on/festivals-series/sounds-of-us/" class="lp" style="width: 100%; aspect-ratio: 16 / 9; min-width: 0; overflow: hidden; overflow-wrap: break-word; display: block; overflow: hidden; background: #fff; position: relative"><img src="assets/c6613d8ba2d0c8039e39bf13ad536857.jpg" alt="Sounds of US festival page, Kennedy Center" style="width: 100%; height: 100%; object-fit: cover; object-position: left center; display: block"><span class="mono" style="position: absolute; left: 10px; bottom: 8px; font-size: 11px; background: rgba(255,255,255,.9); color: #2E3B22; padding: 2px 8px">kennedy-center.org</span></a><div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #465A33">Kennedy Center · Fortas Chamber Music</p><h3 style="margin: 0; font-size: 19px; line-height: 1.3"><em>Jouska</em> for <em>Sounds of US</em></h3><p style="margin: 0; font-size: 13px; color: #544C3E">Commissioned by Jennifer Koh and the ARCO Collaborative · performance postponed, date TBD</p><div style="display: flex; flex-wrap: wrap; gap: 2px 18px"><a href="https://www.kennedy-center.org/whats-on/festivals-series/sounds-of-us/" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">Sounds of US →</a><a href="https://isabelleztseng.com/wp-content/uploads/2026/03/fortas-season-announcement-25-26-final.pdf" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 0">season (pdf) →</a></div></div></article>
@@ -406,6 +432,18 @@ a.nl{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-
 <a href="mailto:isabelletsengmusic@gmail.com?subject=Proposal%20request%3A%20Forest%20of%20Animals" style="display: inline-block; margin-top: 16px; font-size: 13px; padding: 6px 0">request the proposal →</a>
 </div>
 <figure style="flex: 1 1 520px; min-width: 0; margin: 0"><img src="assets/c93f771ac017a833692a936bf55951e4.png" alt="Isabelle&#39;s sketch of the Forest of Animals accordion" style="width: 100%; height: auto; display: block; mix-blend-mode: multiply"><figcaption style="font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #75685A; margin-top: 6px">/ the bellows as shared lungs</figcaption></figure>
+</div>
+
+<!-- ocarina 3d -->
+<div style="margin-top: 56px; display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0; background: #FBFDF8; border: 1px solid #C2D3B8">
+<div style="display: flex; gap: 8px; align-items: center; padding: 12px 16px; border-bottom: 1px solid #C2D3B8; font-size: 12px; color: #75685A"><span style="width: 10px; height: 10px; border-radius: 50%; background: #EDCE76"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #EDCE76"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #71AF7D"></span><span style="margin-left: 8px">ocarina.stl · drag to turn it</span></div>
+<div style="position: relative; aspect-ratio: 4 / 3; background: #EAF2E5"><canvas id="ocCanvas" aria-label="3D model of the ocarina; drag to rotate" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: pan-y"></canvas><span id="ocMsg" style="position: absolute; left: 16px; bottom: 12px; font-size: 11px; color: #75685A; pointer-events: none">drag to turn</span></div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0">
+<p class="lbl" style="margin: 0; font-size: 11px; letter-spacing: .22em; color: #7A6146">from the class · 3D-printed ocarina</p>
+<p style="margin: 12px 0 0; color: #3D3A2E">An ocarina we designed and printed in STC 204, with Groh and Giesen. It is a vessel flute: the pitch depends on how much finger-hole area is open, not on where the holes sit, so the holes are free to go anywhere on the body.</p>
+</div>
 </div>
 
 <!-- synth -->
@@ -619,7 +657,7 @@ a.nl{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-
 </template>
 <script>
 (function(){
-window.__EXT = {"094e97cc8544772c7c2218e16e9d63a2": ".jpg", "11ab973e16dff008ad7f36ba890bebe4": ".png", "14f39f1e2d8f6c2dac4a723184c15073": ".jpg", "1d80f0816b1d783c7b527f7296aff217": ".mp4", "1f94bfbebe4247bf96bdbbfbdddd07c7": ".jpg", "2224f10fc0b161f3932c403febd2d929": ".jpg", "2c19dbbbd5b567060bafb008394edcb9": ".png", "3bc26ae78182947ae6a47c36de05ebbb": ".jpg", "3bfe26b7cb9e5f302b8b8f6a185d1aa4": ".jpg", "551c71a408f9c3396765aec2e13179e0": ".jpg", "5756bbf548760956d291ac9a2d071fa3": ".jpg", "5cb41c9deb01d9a03dfc14d9d723d4af": ".png", "5f6cca44c8279539524c86e9d0b8bdb5": ".jpg", "67dbd32f32b384ae410edd136904e04e": ".png", "82bf0de9465371f935aa5f0313b089e9": ".jpg", "8540f1c2dd44e943fec6fa2f68284513": ".jpg", "87cfa9c4adcba89a820d4a28263a174a": ".png", "b828e9e637531253ed7870b246023070": ".mp4", "c6613d8ba2d0c8039e39bf13ad536857": ".jpg", "c93f771ac017a833692a936bf55951e4": ".png", "cfbe620977f62133cc431e4b81aef8bc": ".jpg", "d33ae433e5f948cc7a769ae3a6aacfac": ".jpg", "d6c9c7ddf97f116cc12549ebc93f84f3": ".mp4", "e51bf03ec92f64fe8b36834ce99f8a74": ".mp4", "e9ee733ef6c7a14cb38f828d143b2197": ".png", "f28170d8f1034d97eaa2a08dcecddb16": ".mp4", "f71239262f1f2380188c6733c02211c9": ".png", "f8505b18c33b1f51dad7c681dbe23206": ".jpg", "138111009aa0e2205d11950ed58fe0d0": ".jpg", "6ff701897c5fddda21aa41b7a00d769d": ".png", "7136345e3492e10f344ffdc5f5b01121": ".png", "595afc778ad4bb0fed5340365d59e9ad": ".png", "112ef4c5a5b914532887d6aad173c747": ".png", "86efac8f7df0a33c9281d3bf7bc4da76": ".png", "cccbc7a43d2e0fcf9491029af974e399": ".png", "73fc521e08eb4e6fa0f2aae8b8d728e6": ".png", "6f70aa8ab4fa0acb38a257914ee32ed5": ".jpg", "798c9b35d034c798695e5e4e1efd0db5": ".jpg", "712f7ec4cc27381e829c561b3013ca57": ".png", "aae9218c8943a1b37cf478e5d205de9c": ".png", "9e3876bb0fe4670df3ba65f528227efb": ".png", "620e2da56efb63d365457349be886a08": ".png"};
+window.__EXT = {"094e97cc8544772c7c2218e16e9d63a2": ".jpg", "11ab973e16dff008ad7f36ba890bebe4": ".png", "14f39f1e2d8f6c2dac4a723184c15073": ".jpg", "1d80f0816b1d783c7b527f7296aff217": ".mp4", "1f94bfbebe4247bf96bdbbfbdddd07c7": ".jpg", "2224f10fc0b161f3932c403febd2d929": ".jpg", "2c19dbbbd5b567060bafb008394edcb9": ".png", "3bc26ae78182947ae6a47c36de05ebbb": ".jpg", "3bfe26b7cb9e5f302b8b8f6a185d1aa4": ".jpg", "551c71a408f9c3396765aec2e13179e0": ".jpg", "5756bbf548760956d291ac9a2d071fa3": ".jpg", "5cb41c9deb01d9a03dfc14d9d723d4af": ".png", "5f6cca44c8279539524c86e9d0b8bdb5": ".jpg", "67dbd32f32b384ae410edd136904e04e": ".png", "82bf0de9465371f935aa5f0313b089e9": ".jpg", "8540f1c2dd44e943fec6fa2f68284513": ".jpg", "87cfa9c4adcba89a820d4a28263a174a": ".png", "b828e9e637531253ed7870b246023070": ".mp4", "c6613d8ba2d0c8039e39bf13ad536857": ".jpg", "c93f771ac017a833692a936bf55951e4": ".png", "cfbe620977f62133cc431e4b81aef8bc": ".jpg", "d33ae433e5f948cc7a769ae3a6aacfac": ".jpg", "d6c9c7ddf97f116cc12549ebc93f84f3": ".mp4", "e51bf03ec92f64fe8b36834ce99f8a74": ".mp4", "e9ee733ef6c7a14cb38f828d143b2197": ".png", "f28170d8f1034d97eaa2a08dcecddb16": ".mp4", "f71239262f1f2380188c6733c02211c9": ".png", "f8505b18c33b1f51dad7c681dbe23206": ".jpg", "138111009aa0e2205d11950ed58fe0d0": ".jpg", "6ff701897c5fddda21aa41b7a00d769d": ".png", "7136345e3492e10f344ffdc5f5b01121": ".png", "595afc778ad4bb0fed5340365d59e9ad": ".png", "112ef4c5a5b914532887d6aad173c747": ".png", "86efac8f7df0a33c9281d3bf7bc4da76": ".png", "cccbc7a43d2e0fcf9491029af974e399": ".png", "73fc521e08eb4e6fa0f2aae8b8d728e6": ".png", "6f70aa8ab4fa0acb38a257914ee32ed5": ".jpg", "798c9b35d034c798695e5e4e1efd0db5": ".jpg", "712f7ec4cc27381e829c561b3013ca57": ".png", "aae9218c8943a1b37cf478e5d205de9c": ".png", "9e3876bb0fe4670df3ba65f528227efb": ".png", "620e2da56efb63d365457349be886a08": ".png", "3620465d3beaa1855a400548544e1695": ".stl", "601207b2ea654b7343d3de4938548f4a": ".js"};
 window.__SPLIT = {"1d80f0816b1d783c7b527f7296aff217": 4, "b828e9e637531253ed7870b246023070": 2, "e51bf03ec92f64fe8b36834ce99f8a74": 2, "f28170d8f1034d97eaa2a08dcecddb16": 3};
 class DCLogic { constructor(){ this.state = {}; } setState(p){ Object.assign(this.state, p || {}); schedule(); } }
 window.DCLogic = DCLogic;
@@ -851,6 +889,46 @@ class Component extends DCLogic {
     if (!this._tbG[gk]) { const ref = this.tubeRender(() => ({ lips: 1, vel: 0, tongue: 0.5, f0: L < 10 ? 3000 : 140, amp: 1, pure: L < 10 }), 0.3, true, L).data; let pk = 0; for (let k = Math.floor(ref.length / 3); k < ref.length; k++) pk = Math.max(pk, Math.abs(ref[k])); this._tbG[gk] = pk > 0 ? (L < 10 ? 0.16 : 0.28) / pk : 1; }
     const g = this._tbG[gk]; for (let k = 0; k < n; k++) out[k] = 0.8 * Math.tanh(out[k] * g / 0.8);
     return { fs: fs, data: out, frames: frames };
+  }
+  ocInit() {
+    const cv = typeof document !== 'undefined' && document.getElementById('ocCanvas');
+    if (!cv || cv._oc) return; cv._oc = 1;
+    const msg = document.getElementById('ocMsg');
+    const tjs = new URL('assets/601207b2ea654b7343d3de4938548f4a.js', location.href).href;
+    Promise.all([import(tjs), fetch('assets/3620465d3beaa1855a400548544e1695.stl').then((r) => r.arrayBuffer())]).then(([T, buf]) => {
+      const dv = new DataView(buf), n = dv.getUint32(80, true), pos = new Float32Array(n * 9);
+      for (let i = 0; i < n; i++) for (let k = 0; k < 9; k++) pos[i * 9 + k] = dv.getFloat32(84 + i * 50 + 12 + k * 4, true);
+      const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(pos, 3));
+      g.computeVertexNormals(); g.center(); g.rotateX(-Math.PI / 2); g.computeBoundingSphere();
+      const R = g.boundingSphere.radius;
+      const r = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true }); r.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+      r.toneMapping = T.ACESFilmicToneMapping; r.outputColorSpace = T.SRGBColorSpace;
+      const sc = new T.Scene(), pivot = new T.Group(); sc.add(pivot);
+      pivot.add(new T.Mesh(g, new T.MeshPhysicalMaterial({ color: 0x8fb8e6, roughness: 0.55, clearcoat: 0.2, sheen: 0.3 })));
+      sc.add(new T.HemisphereLight(0xffffff, 0x9fae95, 1.2));
+      const key = new T.DirectionalLight(0xffffff, 2.2); key.position.set(-60, 160, -220); sc.add(key);
+      const rim = new T.DirectionalLight(0xffffff, 0.7); rim.position.set(120, 60, 150); sc.add(rim);
+      const cam = new T.PerspectiveCamera(28, 4 / 3, 1, 4000);
+      const d = R / Math.sin(14 * Math.PI / 180) * 1.05; cam.position.set(0, d * Math.sin(0.26), -d * Math.cos(0.26)); cam.lookAt(0, 0, 0);
+      let yaw = 0.35, pitch = 0, vy = 0, drag = null, lastT = 0, idleAt = 0, vis = true;
+      const size = () => { const w = cv.clientWidth, h = cv.clientHeight; if (!w || !h) return; r.setSize(w, h, false); r.setViewport(0, 0, w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+      size(); if (window.ResizeObserver) new ResizeObserver(size).observe(cv);
+      if (window.IntersectionObserver) new IntersectionObserver((es) => { vis = es[0].isIntersecting; }).observe(cv);
+      cv.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, yaw, pitch, t: performance.now() }; vy = 0; cv.style.cursor = 'grabbing'; try { cv.setPointerCapture(e.pointerId); } catch (_) {} });
+      cv.addEventListener('pointermove', (e) => { if (!drag) return; const ny = drag.yaw + (e.clientX - drag.x) * 0.012; vy = (ny - yaw); yaw = ny; pitch = Math.max(-0.5, Math.min(0.6, drag.pitch + (e.clientY - drag.y) * 0.006)); });
+      const up = () => { if (!drag) return; drag = null; idleAt = performance.now(); cv.style.cursor = 'grab'; };
+      cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+      const loop = (t) => {
+        requestAnimationFrame(loop);
+        if (!vis || !cv.isConnected) return;
+        const dt = Math.min(0.05, (t - (lastT || t)) / 1000); lastT = t;
+        if (!drag) { if (Math.abs(vy) > 0.0005) { yaw += vy; vy *= 0.92; } else if (t - idleAt > 2500) yaw += dt * 0.35; pitch *= 0.97; }
+        const pr = r.getPixelRatio(), want = Math.round(cv.clientWidth * pr);
+        if (cv.width !== want || cv.height !== Math.round(cv.clientHeight * pr)) size();
+        pivot.rotation.set(pitch, yaw, 0); r.render(sc, cam);
+      };
+      requestAnimationFrame(loop);
+    }).catch(() => { if (msg) msg.textContent = 'the 3D model could not load here'; });
   }
   tubeDraw(oral, nas) {
     const cv = document.getElementById('tubeCanvas'); if (!cv) return;
@@ -1113,6 +1191,7 @@ class Component extends DCLogic {
     const goWorks = () => { this.setState({ side: 'works' }); walk(); };
     if (!this._sw && typeof window !== 'undefined') {
       this._sw = true; let last = window.scrollY, idle = 0;
+      setInterval(() => this.ocInit(), 800);
       if (this._deep) { const id = this._deep; [120, 600, 2300].forEach((ms) => setTimeout(() => { const el = document.getElementById(id); if (el && Math.abs(el.getBoundingClientRect().top - 84) > 40) el.scrollIntoView({ behavior: ms < 2000 ? 'auto' : 'smooth', block: 'start' }); }, ms)); }
       window.__cbOn = () => { const cb = document.querySelector('.chickbar'); if (!cb) return; cb.classList.add('on', 'pop'); clearTimeout(window.__cbp); window.__cbp = setTimeout(() => cb.classList.remove('pop'), 700); };
       setTimeout(() => window.__cbOn(), 2100);
@@ -1241,8 +1320,6 @@ const NL = [
  ['Honor Orchestra of America','https://www.musicforall.org'],
  ['Princeton University Orchestra','https://orchestra.princeton.edu'],
  ['Princeton Opera Company','https://opera.princeton.edu'],
- ['Princeton Chinese Theater','https://princetonchinesetheatre.com'],
- ['Princeton Chinese Theatre','https://princetonchinesetheatre.com'],
  ['Luna Composition Lab','https://lunacompositionlab.org'],
  ['Patricia Kopatchinskaja','https://www.patriciakopatchinskaja.com'],
  ['Federal Reserve Bank of Dallas','https://www.dallasfed.org'],
@@ -1250,7 +1327,7 @@ const NL = [
  ['Kronos Quartet','https://kronosquartet.org'],
  ['Imani Winds','https://www.imaniwinds.com'],
  ['Sō Percussion','https://www.sopercussion.com'],
- ['Clara Warnaar','https://www.ithaca.edu/faculty/cwarnaar'],
+ ['Clara Warnaar','https://www.interlochen.org/person/clara-warnaar'],
  ['Whitney George','https://www.whitneygeorge.com'],
  ['Veronika Krausas','https://veronikakrausas.com'],
  ['Thomas Weaver','https://www.thomaseweaver.com'],
