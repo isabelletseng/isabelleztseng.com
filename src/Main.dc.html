@@ -142,9 +142,9 @@ html,body{overflow-anchor:none}
 .door .patrol.fed,.door .patrol.fed .pflip{animation-play-state:paused}
 .door .patrol.fed .chick{animation:fedHop .7s cubic-bezier(.3,.7,.4,1) 2}
 @keyframes fedHop{0%,100%{translate:0 0}40%{translate:0 -22px}}
-.pcake svg{display:block;pointer-events:none}.pcake{animation:cakeIn .5s cubic-bezier(.3,.7,.4,1) both;transition:opacity .4s}
-@keyframes cakeIn{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
-.pcake.back{transition:transform .35s cubic-bezier(.3,.7,.4,1),opacity .4s}
+.ptok svg{display:block;pointer-events:none}.ptok{animation:tokIn .5s cubic-bezier(.3,.7,.4,1) both;transition:opacity .4s}
+@keyframes tokIn{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
+.ptok.back{transition:transform .35s cubic-bezier(.3,.7,.4,1),opacity .4s}
 @media (prefers-reduced-motion: reduce){.door .patrol,.door .pflip{animation:none}}
 .jump{display:none}.swipe-hint{display:none}
 article.work[id]{scroll-margin-top:110px}
@@ -587,7 +587,7 @@ a.nl{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-
 </div>
 <p style="margin: 10px 0 0; min-height: 1.2em; font-family: Lora, Georgia, serif; font-style: italic; font-size: 13px; color: #9DB08F">{{sx.err}}</p>
 </div>
-<sc-if value="{{sx.cake}}" hint-placeholder-val="{{ false }}"><div class="pcake" role="button" aria-label="Cake: drag it to the chick" style="position: absolute; left: 50%; top: 104px; user-select: none; -webkit-user-select: none; margin-left: -27px; padding: 12px; z-index: 3; cursor: grab; touch-action: none"><svg viewBox="0 0 64 48" width="30" height="23" aria-hidden="true"><rect x="3" y="8" width="58" height="36" rx="7" fill="#B9802F"/><rect x="3" y="5" width="58" height="34" rx="7" fill="#DDA54A"/><rect x="8" y="9" width="48" height="5" rx="2.5" fill="#EDC377" opacity=".8"/><path d="M41 39 L61 23 L61 32 Q61 39 54 39 Z" fill="#F2C14E"/><path d="M41 39 L61 23" stroke="#B9802F" stroke-width="1.5"/></svg></div></sc-if>
+<sc-if value="{{sx.tok}}" hint-placeholder-val="{{ false }}"><div class="ptok" role="button" aria-label="Treat: drag it to the chick" style="position: absolute; left: 50%; top: 104px; user-select: none; -webkit-user-select: none; margin-left: -27px; padding: 12px; z-index: 3; cursor: grab; touch-action: none"><svg viewBox="0 0 64 48" width="30" height="23" aria-hidden="true"><rect x="3" y="8" width="58" height="36" rx="7" fill="#B9802F"/><rect x="3" y="5" width="58" height="34" rx="7" fill="#DDA54A"/><rect x="8" y="9" width="48" height="5" rx="2.5" fill="#EDC377" opacity=".8"/><path d="M41 39 L61 23 L61 32 Q61 39 54 39 Z" fill="#F2C14E"/><path d="M41 39 L61 23" stroke="#B9802F" stroke-width="1.5"/></svg></div></sc-if>
 <div class="patrol" aria-hidden="true"><span class="pflip"><span class="chick walk" style="width: 96px; height: 96px"><img class="bd" src="/_blob/e9ee733ef6c7a14cb38f828d143b2197" alt=""><img class="fl" src="/_blob/712f7ec4cc27381e829c561b3013ca57" alt=""><img class="fr" src="/_blob/aae9218c8943a1b37cf478e5d205de9c" alt=""></span></span></div>
 </div>
 </sc-if>
@@ -918,8 +918,8 @@ class Component extends DCLogic {
     const g = this._tbG[gk]; for (let k = 0; k < n; k++) out[k] = 0.8 * Math.tanh(out[k] * g / 0.8);
     return { fs: fs, data: out, frames: frames };
   }
-  cakeDrag(e) {
-    const el = (e.target && e.target.closest && e.target.closest('.pcake')) || (e.currentTarget && e.currentTarget.classList && e.currentTarget.classList.contains('pcake') ? e.currentTarget : null);
+  tokDrag(e) {
+    const el = (e.target && e.target.closest && e.target.closest('.ptok')) || (e.currentTarget && e.currentTarget.classList && e.currentTarget.classList.contains('ptok') ? e.currentTarget : null);
     if (!el || el._done) return;
     e.preventDefault && e.preventDefault();
     const x0 = e.clientX, y0 = e.clientY; el.classList.remove('back'); el.style.cursor = 'grabbing';
@@ -933,7 +933,7 @@ class Component extends DCLogic {
       if (!hit) { el.classList.add('back'); el.style.transform = ''; return; }
       el._done = 1; el.style.opacity = '0';
       const patrol = door.querySelector('.patrol'); if (patrol) patrol.classList.add('fed');
-      setTimeout(() => { const out = this._spend || []; this._spend = null; this.setState({ sopen: out, scake: 0 }); }, 1500);
+      setTimeout(() => { const out = this._spend || []; this._spend = null; this.setState({ sopen: out, stok: 0 }); }, 1500);
     };
     window.addEventListener('pointermove', move); window.addEventListener('pointerup', up); window.addEventListener('pointercancel', up);
   }
@@ -1027,7 +1027,7 @@ class Component extends DCLogic {
   ocInit() {
     this.patrolSync();
     if (typeof document === 'undefined') return;
-    document.querySelectorAll('.pcake').forEach((c) => { if (!c._b) { c._b = 1; c.addEventListener('pointerdown', (e) => this.cakeDrag(e)); c.addEventListener('dragstart', (e) => e.preventDefault()); } });
+    document.querySelectorAll('.ptok').forEach((c) => { if (!c._b) { c._b = 1; c.addEventListener('pointerdown', (e) => this.tokDrag(e)); c.addEventListener('dragstart', (e) => e.preventDefault()); } });
     document.querySelectorAll('canvas.ocv').forEach((cv) => { if (!cv._oc) { cv._oc = 1; this.ocView(cv); } });
   }
   ocView(cv) {
@@ -1174,11 +1174,11 @@ class Component extends DCLogic {
     }
     const clr = () => { try { const i = document.querySelector('.door input'); if (i) i.value = ''; } catch (e) { } };
     if (!out.length) {
-      clr(); this.setState({ sbusy: 0, serr: 'Nice try, buddy.', scake: 0, spw: '' });
+      clr(); this.setState({ sbusy: 0, serr: 'Nice try, buddy.', stok: 0, spw: '' });
       setTimeout(() => { const c = document.querySelector('.door .patrol .chick'); if (!c) return; c.classList.remove('hurt'); void c.offsetWidth; c.classList.add('hurt'); clearTimeout(this._hurtT); this._hurtT = setTimeout(() => c.classList.remove('hurt'), 520); }, 0);
       return;
     }
-    this._spend = out; clr(); this.setState({ sbusy: 0, scake: 1, spw: '', serr: '' });
+    this._spend = out; clr(); this.setState({ sbusy: 0, stok: 1, spw: '', serr: '' });
   }
   async sSeal() {
     const s = this.state || {};
@@ -1203,12 +1203,12 @@ class Component extends DCLogic {
       locked: !open, open: open, noise: this._noise,
       lockText: 'Encrypted in the browser with AES-256-GCM; the key is stretched from a passphrase with 600,000 rounds of PBKDF2-SHA-256. Without the passphrase, the text above is all anyone gets.',
       pw: s.spw || '', setPw: (e) => this.setState({ spw: e.target.value }),
-      key: (e) => { if (e.key === 'Enter') this.sUnlock(); }, unlock: () => this.sUnlock(), btn: s.sbusy ? '…' : '→', cake: !!s.scake && !Array.isArray(s.sopen), cakeDown: (e) => this.cakeDrag(e), err: s.serr || '',
+      key: (e) => { if (e.key === 'Enter') this.sUnlock(); }, unlock: () => this.sUnlock(), btn: s.sbusy ? '…' : '→', tok: !!s.stok && !Array.isArray(s.sopen), tokDown: (e) => this.tokDrag(e), err: s.serr || '',
       reading: open && s.sread != null, gallery: open && s.sread == null,
       cards: open ? s.sopen.map((x, i) => { const xs = x.x || [], sb = x.sub || (xs.find((q) => q.sub) || {}).sub || '', cv = x.cv || (x.cvi != null && xs[x.cvi] ? xs[x.cvi].img : ''); return { d: x.d || '', t: x.t || '', sub: sb, cv: cv, hasCv: !!cv, noCv: !cv, n: 'No. ' + String(s.sopen.length - i).padStart(2, '0'), read: () => this.sRead(i) }; }) : [],
       entries: open && s.sread != null && s.sopen[s.sread] ? [((x, i) => ({ d: x.d || '', t: x.t || '', bl: this.blogBlocks(x, i) }))(s.sopen[s.sread], s.sread)] : [],
       back: () => this.sRead(null),
-      lock: () => { this._spend = null; this.setState({ sopen: null, sread: null, scake: 0, serr: '' }); },
+      lock: () => { this._spend = null; this.setState({ sopen: null, sread: null, stok: 0, serr: '' }); },
       seal: !!this._seal, wd: s.swd || '', wt: s.swt || '', wb: s.swb || '', wp: s.swp || '',
       setWd: (e) => this.setState({ swd: e.target.value }), setWt: (e) => this.setState({ swt: e.target.value }), setWb: (e) => this.setState({ swb: e.target.value }), setWp: (e) => this.setState({ swp: e.target.value }),
       doSeal: () => this.sSeal(), hasOut: !!s.sout, out: s.sout || '', copied: s.scop || 'copy sealed block',
