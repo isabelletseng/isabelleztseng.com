@@ -151,6 +151,7 @@ function morph(parent, nodes){
     for (const a of Array.from(nw.attributes)) { if (keepStyle && a.name === 'style') continue; if (old.getAttribute(a.name) !== a.value) old.setAttribute(a.name, a.value); }
     old._h = nw._h;
     if ((old.tagName === 'INPUT' || old.tagName === 'TEXTAREA') && nw.hasAttribute('value') && document.activeElement !== old) old.value = nw.getAttribute('value');
+    if (old.hasAttribute('data-chick')) continue; // chicken parts are drawn from Component.CHICK, not the template
     morph(old, Array.from(nw.childNodes));
   }
   while (parent.childNodes.length > nodes.length) parent.removeChild(parent.lastChild);
@@ -163,7 +164,7 @@ function joined(key){
   return cache[key];
 }
 function hydrate(){ root.querySelectorAll('[data-split]').forEach((el) => { if (el.src || el._loading) return; el._loading = true; joined(el.getAttribute('data-split')).then((u) => { el.src = u; }); }); }
-function render(){ const cbe = window.__cbEl; if (cbe && cbe.parentNode && root.contains(cbe)) cbe.parentNode.removeChild(cbe); const vals = comp.renderVals(); const out = []; tpl.content.childNodes.forEach((c) => build(c, vals, out)); morph(root, out); hydrate(); if (window.__cbPlace) window.__cbPlace(); }
+function render(){ const cbe = window.__cbEl; if (cbe && cbe.parentNode && root.contains(cbe)) cbe.parentNode.removeChild(cbe); const vals = comp.renderVals(); const out = []; tpl.content.childNodes.forEach((c) => build(c, vals, out)); morph(root, out); hydrate(); if (window.__chickFill) window.__chickFill(); if (window.__cbPlace) window.__cbPlace(); }
 let queued = false;
 function schedule(){ if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; render(); }); }
 ['click', 'input', 'change', 'keydown'].forEach((t) => root.addEventListener(t, (e) => {
