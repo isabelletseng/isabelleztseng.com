@@ -1297,6 +1297,7 @@ class Component extends DCLogic {
         } catch (e) { }
         return { sfx: side, smf: flip ? 1 : 0 };
       };
+      if (vegk) this._lucky = true;
       if (vegk) { at(t + 20, () => this.setState(Object.assign({ sveg: 1 }, sideNow()))); set(t + 4300, { sveg: 0 }); t += 4350; }
       if (inv) { set(t + 20, { sinv: 1 }); set(t + 850, { sinv: 2 }); at(t + 1700, () => { if (this._pshift) this._pshift(5200); this.setState({ sinv: 3 }); }); set(t + 2550, { sinv: 4 }); set(t + 4300, { sinv: 0 }); t += 4350; }
       if (nug) { at(t + 20, () => this.setState(Object.assign({ snug: 1 }, sideNow()))); set(t + 1500, { snug: 2 }); set(t + 2200, { snug: 3 }); set(t + 4000, { snug: 4 }); set(t + 4800, { snug: 0 }); t += 4850; }
@@ -1304,7 +1305,7 @@ class Component extends DCLogic {
       if (mj) { at(t + 20, () => { let x = 200; try { const d = document.querySelector('.door'), dr = d.getBoundingClientRect(), off = d.querySelector('.patrol').offsetParent, orr = off.getBoundingClientRect(), cr = d.querySelector('.door .patrol .chick').getBoundingClientRect(); x = Math.max(112, Math.min(orr.width - 112, (cr.left + cr.right) / 2 - orr.left)); } catch (e) { } this.setState({ smj: 1, mjx: Math.round(x) }); }); set(t + 2050, { smj: 2 }); set(t + 4600, { smj: 0 }); t += 4650; }
       if (bubk) { set(t + 20, { sbub: 1 }); set(t + 2250, { sbub: 2 }); hurt(t + 2800); set(t + 3300, { sbub: 0 }); t += 3350; }
       if (orc) { at(t + 20, () => this.setState(Object.assign({ sorc: 1 }, sideNow()))); set(t + 3800, { sorc: 2 }); set(t + 5000, { sorc: 0 }); t += 5050; }
-      if (hbk) { at(t + 20, () => this.setState(Object.assign({ shb: 1, shbo: 1 + Math.floor(Math.random() * 4) }, sideNow()))); set(t + 900, { shb: 2 }); set(t + 2300, { shb: 3 }); set(t + 5600, { shb: 0 }); t += 5650; }
+      if (hbk) { at(t + 20, () => this.setState(Object.assign({ shb: 1, shbo: this._lucky ? 4 : 1 + Math.floor(Math.random() * 4) }, sideNow(), (this._lucky = false) || {}))); set(t + 900, { shb: 2 }); set(t + 2300, { shb: 3 }); set(t + 5600, { shb: 0 }); t += 5650; }
       if (ecn) { at(t + 20, () => this.setState(Object.assign({ secn: 1 }, sideNow()))); set(t + 4300, { secn: 0 }); t += 4350; }
       if (mth) { at(t + 20, () => this.setState(Object.assign({ smth: 1 }, sideNow()))); set(t + 5800, { smth: 0 }); t += 5850; }
       if (mus) { set(t + 20, { smus: 1 }); set(t + 4700, { smus: 0 }); t += 4750; }
